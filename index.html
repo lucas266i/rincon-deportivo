@@ -28,7 +28,8 @@ const sites=[
 ['FootballTips','https://www.footballtips.com/accumulator-tips/','FT','#dceaff',0],
 ['MightyTips','https://www.mightytips.com/football-predictions/accumulator/','MT','#efdeff',0],
 ['OLBG','https://www.olbg.com/accumulator-tips','OL','#ffedcd',0],
-['FootyBlazer','https://footyblazer.com/predictions-today','FB','#ccf4f5',0]]
+['FootyBlazer','https://footyblazer.com/predictions-today','FB','#ccf4f5',0],
+['Football Accumulators','https://footballaccumulators.com/za/','FA','#ffdfda',0]]
 const $=s=>document.querySelector(s),q=$('input'),grid=$('#grid'),fav=$('#fav'),order=$('#sort')
 let cat=0,az=false,saved=new Set()
 try{saved=new Set(JSON.parse(localStorage.rdLinks||'[]'))}catch{}
