@@ -2,6 +2,7 @@
 <html lang="es"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Rincón Deportivo</title>
 <style>
 *{box-sizing:border-box}body{margin:0;background:#f4f6f5;color:#112a29;font:16px system-ui}main,header{width:min(1140px,92%);margin:auto}header,section,article,aside{display:flex;align-items:center;justify-content:space-between;gap:12px}header{padding:24px 0;font-weight:900;font-style:italic;font-size:22px;letter-spacing:-1px}b{display:inline-block;background:#bafb50;padding:6px 10px;transform:skew(-9deg);margin-right:9px;color:#102829}button,input{font:600 14px system-ui;border:1px solid #ccd7d4;background:white;color:inherit;padding:12px 16px;border-radius:10px;cursor:pointer}nav{display:flex;gap:7px;flex-wrap:wrap;margin:0 0 24px}nav button{background:transparent;border:none;padding:10px}button:hover,[aria-pressed=true]{background:#103c36;color:white}section{background:linear-gradient(105deg,#082522,#125346);color:white;border-radius:20px;padding:clamp(22px,4vw,52px);position:relative;overflow:hidden}svg{position:absolute;right:-55px;width:44%;transform:rotate(-17deg);opacity:.55}section div{z-index:1}small{color:#bafb50;letter-spacing:3px;font-weight:700;font-size:11px}h1{font-size:clamp(32px,4vw,56px);letter-spacing:-.05em;margin:10px 0 23px;line-height:1.05}input{width:min(460px,75vw);cursor:text;color:#112a29}aside{margin:28px 0 15px;font-size:14px;color:#50635e}#grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(315px,100%),1fr));gap:16px;margin-bottom:44px}article{background:white;border:1px solid #dae2df;border-radius:15px;padding:22px;align-items:flex-start}article:hover{border-color:#689886}article button{padding:4px 9px;font-size:20px}a{flex:1;color:inherit;text-decoration:none}i{display:grid;place-items:center;width:46px;height:46px;border-radius:13px;font-weight:900;letter-spacing:-1px}h2{margin:16px 0 4px;font-size:21px}span{color:#61736f;font-size:14px}strong{display:block;margin-top:20px;color:#086e52;font-size:14px}@media(max-width:650px){svg{opacity:.17;width:80%}header{font-size:17px}header button{padding:9px}nav{gap:1px}nav button{font-size:13px;padding:8px}}
+i img{width:42px;height:42px;object-fit:contain;border-radius:9px}i:has(img){background:white!important;box-shadow:0 0 0 1px #dce6e4}
 </style>
 <header><div><b>RD</b> Rincón Deportivo</div><button id="fav" aria-pressed="false">☆ Favoritos</button></header>
 <main><nav></nav><section><div><small>DIRECTORIO DEPORTIVO</small><h1></h1><input type="search" aria-label="Buscar en esta sección" placeholder="Buscar por nombre o dominio"></div>
@@ -37,7 +38,16 @@ if(!rows.length)grid.textContent=all.length?'Sin coincidencias. Prueba con otro 
 for(let [n,u,m,c] of rows){
 let el=document.createElement('article'),yes=saved.has(u)
 el.innerHTML='<a target="_blank" rel="noopener noreferrer"><i></i><h2></h2><span></span><strong>Visitar sitio ↗</strong></a><button></button>'
-let a=el.firstChild,b=el.lastChild;a.href=u;a.firstChild.style.background=c;a.firstChild.textContent=m;a.querySelector('h2').textContent=n;a.querySelector('span').textContent=new URL(u).hostname.replace(/^www[.]/,'')
+let a=el.firstChild,b=el.lastChild;a.href=u;a.firstChild.style.background=c;a.firstChild.textContent=m
+const host=new URL(u).hostname,logo=new Image()
+logo.alt='Logo de '+n
+logo.referrerPolicy='no-referrer'
+const sources=['https://www.google.com/s2/favicons?sz=128&domain='+host,'https://icons.duckduckgo.com/ip3/'+host+'.ico',new URL('/favicon.ico',u).href]
+function nextLogo(){if(sources.length)logo.src=sources.shift()}
+logo.onerror=nextLogo
+logo.onload=()=>{if(logo.naturalWidth<24&&sources.length)nextLogo();else a.firstChild.replaceChildren(logo)}
+nextLogo()
+a.querySelector('h2').textContent=n;a.querySelector('span').textContent=new URL(u).hostname.replace(/^www[.]/,'')
 b.textContent=yes?'★':'☆';b.setAttribute('aria-label','Favorito '+n);b.setAttribute('aria-pressed',yes)
 b.onclick=()=>{yes?saved.delete(u):saved.add(u);try{localStorage.rdLinks=JSON.stringify([...saved])}catch{}render()}
 grid.append(el)
