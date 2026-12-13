@@ -3,11 +3,18 @@
 <style>
 *{box-sizing:border-box}body{margin:0;background:#f4f6f5;color:#112a29;font:16px system-ui}main,header{width:min(1140px,92%);margin:auto}header,section,article,aside{display:flex;align-items:center;justify-content:space-between;gap:12px}header{padding:24px 0;font-weight:900;font-style:italic;font-size:22px;letter-spacing:-1px}b{display:inline-block;background:#bafb50;padding:6px 10px;transform:skew(-9deg);margin-right:9px;color:#102829}button,input{font:600 14px system-ui;border:1px solid #ccd7d4;background:white;color:inherit;padding:12px 16px;border-radius:10px;cursor:pointer}nav{display:flex;gap:7px;flex-wrap:wrap;margin:0 0 24px}nav button{background:transparent;border:none;padding:10px}button:hover,[aria-pressed=true]{background:#103c36;color:white}section{background:linear-gradient(105deg,#082522,#125346);color:white;border-radius:20px;padding:clamp(22px,4vw,52px);position:relative;overflow:hidden}svg{position:absolute;right:-55px;width:44%;transform:rotate(-17deg);opacity:.55}section div{z-index:1}small{color:#bafb50;letter-spacing:3px;font-weight:700;font-size:11px}h1{font-size:clamp(32px,4vw,56px);letter-spacing:-.05em;margin:10px 0 23px;line-height:1.05}input{width:min(460px,75vw);cursor:text;color:#112a29}aside{margin:28px 0 15px;font-size:14px;color:#50635e}#grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(315px,100%),1fr));gap:16px;margin-bottom:44px}article{background:white;border:1px solid #dae2df;border-radius:15px;padding:22px;align-items:flex-start}article:hover{border-color:#689886}article button{padding:4px 9px;font-size:20px}a{flex:1;color:inherit;text-decoration:none}i{display:grid;place-items:center;width:46px;height:46px;border-radius:13px;font-weight:900;letter-spacing:-1px}h2{margin:16px 0 4px;font-size:21px}span{color:#61736f;font-size:14px}strong{display:block;margin-top:20px;color:#086e52;font-size:14px}@media(max-width:650px){svg{opacity:.17;width:80%}header{font-size:17px}header button{padding:9px}nav{gap:1px}nav button{font-size:13px;padding:8px}}
 i img{width:42px;height:42px;object-fit:contain;border-radius:9px}i:has(img){background:white!important;box-shadow:0 0 0 1px #dce6e4}
+
+#filters:not([hidden]){display:flex;flex-wrap:wrap;gap:12px;margin-top:22px;align-items:end}
+label{flex:1;min-width:148px;font-size:13px;font-weight:700}
+select{display:block;width:100%;background:white;color:inherit;font:15px system-ui;padding:11px;border:1px solid #bbcfc9;border-radius:10px;margin-top:6px}
+#filters p{margin:0;flex-basis:100%;font-size:14px;color:#48645d}
+article em{display:block;font:600 13px system-ui;color:#12644d;margin-top:12px}
+article a{min-width:0;overflow-wrap:anywhere}
 </style>
 <header><div><b>RD</b> Rincón Deportivo</div><button id="fav" aria-pressed="false">☆ Favoritos</button></header>
 <main><nav></nav><section><div><small>DIRECTORIO DEPORTIVO</small><h1></h1><input type="search" aria-label="Buscar en esta sección" placeholder="Buscar por nombre o dominio"></div>
 <svg viewBox="0 0 440 280" fill="none" stroke="#a3dfae" stroke-width="2" aria-hidden="true"><rect x="10" y="10" width="420" height="260"/><path d="M220 10V270M10 65H80V215H10M430 65H360V215H430M10 105H36V175H10M430 105H404V175H430"/><circle cx="220" cy="140" r="40"/><path stroke="#cef85f" stroke-dasharray="6 6" stroke-width="3" d="M77 196Q154 87 218 140T359 92"/><g fill="#caff52" stroke="none"><circle cx="77" cy="196" r="8"/><circle cx="218" cy="140" r="8"/><circle cx="359" cy="92" r="8"/></g></svg></section>
-<aside><output></output><button id="sort" aria-pressed="false">Orden A–Z</button></aside><div id="grid"></div></main>
+<div id="filters" hidden><button id="general">General</button><label>Continente<select id="cont"></select></label><label>Región<select id="reg"></select></label><label>País<select id="pais"></select></label><label>Tipo de medio<select id="tipo"></select></label><p>Un medio por país · Selección editorial por relevancia nacional y cobertura deportiva. El orden no indica audiencia.</p></div><aside><output></output><button id="sort" aria-pressed="false">Orden A–Z</button></aside><div id="grid"></div></main>
 <script>
 const categories=['Estadísticas deportivas','Noticias deportivas','Federaciones','Ligas deportivas','Noticias de fichajes','Top 50 últimos fichajes','Noticias por país']
 const sites=[
@@ -20,8 +27,148 @@ const sites=[
 const $=s=>document.querySelector(s),q=$('input'),grid=$('#grid'),fav=$('#fav'),order=$('#sort')
 let cat=0,az=false,saved=new Set()
 try{saved=new Set(JSON.parse(localStorage.rdLinks||'[]'))}catch{}
-function select(i){cat=i;q.value='';render()}
-categories.forEach((name,i)=>{let btn=document.createElement('button');btn.textContent=name;btn.onclick=()=>select(i);$('nav').append(btn)})
+
+let continent,region
+const types={D:'Prensa deportiva',P:'Portal o revista deportiva',S:'Sección de deportes',G:'Diario generalista'}
+const news=[]
+for(const line of `#América|América del Sur
+Argentina|Olé|www.ole.com.ar
+Brasil|Lance!|www.lance.com.br
+Colombia|Futbolred|www.futbolred.com|P
+Chile|El Deportivo • La Tercera|www.latercera.com/el-deportivo/|S
+Perú|Depor|depor.com
+Uruguay|Ovación • El País|www.elpais.com.uy/ovacion|S
+Paraguay|D10|d10.ultimahora.com|P
+Ecuador|El Futbolero Ecuador|www.elfutbolero.com.ec|P
+Venezuela|Meridiano|meridiano.net
+Bolivia|Diez • El Deber|eldeber.com.bo/diez|S
+#América|América del Norte
+Estados Unidos|USA Today Sports|www.usatoday.com/sports/|S
+Canadá|Toronto Star|www.thestar.com/sports/|S
+México|Récord|www.record.com.mx
+#América|América Central
+Costa Rica|La Teja|www.lateja.cr/deportes/|S
+Honduras|Diez|www.diez.hn
+Guatemala|Prensa Libre|www.prensalibre.com/deportes/|S
+El Salvador|El Gráfico|www.elgrafico.com
+Panamá|La Prensa|www.prensa.com/deportes/|S
+Nicaragua|La Prensa|www.laprensani.com/deportes|S
+#América|Caribe
+Cuba|JIT|www.jit.cu|P
+República Dominicana|Listín Diario|listindiario.com/el-deporte|S
+Jamaica|Jamaica Observer|www.jamaicaobserver.com/category/sports/|S
+Trinidad y Tobago|Newsday|newsday.co.tt/category/sports/|S
+#Europa|Europa meridional
+España|Marca|www.marca.com
+Italia|La Gazzetta dello Sport|www.gazzetta.it
+Portugal|A Bola|www.abola.pt
+Grecia|Sport24|www.sport24.gr|P
+Croacia|Sportske novosti|sportske.jutarnji.hr
+Serbia|Sportski žurnal|www.zurnal.rs
+Eslovenia|Ekipa|ekipa.svet24.si
+Bosnia y Herzegovina|SportSport|sportsport.ba|P
+Albania|Panorama Sport|www.panorama.com.al/sport/
+Montenegro|Vijesti|www.vijesti.me/sport|S
+Macedonia del Norte|SportSport.mk|sportsport.mk|P
+Malta|Times of Malta|timesofmalta.com/sport|S
+#Europa|Europa occidental
+Francia|L’Équipe|www.lequipe.fr
+Alemania|kicker|www.kicker.de
+Bélgica|La Dernière Heure|www.dhnet.be/sports/|S
+Países Bajos|Voetbal International|www.vi.nl|P
+Austria|Kronen Zeitung|www.krone.at/sport|S
+Suiza|Blick|www.blick.ch/sport/|S
+Luxemburgo|L’essentiel|www.lessentiel.lu/fr/sports|S
+#Europa|Europa septentrional
+Reino Unido|The Guardian|www.theguardian.com/sport|S
+Irlanda|Irish Independent|www.independent.ie/sport/|S
+Suecia|Sportbladet|www.aftonbladet.se/sportbladet|S
+Noruega|VG Sport|www.vg.no/sport|S
+Dinamarca|Tipsbladet|www.tipsbladet.dk
+Finlandia|Ilta-Sanomat|www.is.fi/urheilu/|S
+Islandia|Morgunblaðið|www.mbl.is/sport/|S
+Estonia|Postimees Sport|sport.postimees.ee|S
+Letonia|Sportacentrs|sportacentrs.com|P
+Lituania|Sportas.lt|www.sportas.lt|P
+#Europa|Europa oriental
+Polonia|Przegląd Sportowy|przegladsportowy.onet.pl
+Chequia|Deník Sport|isport.blesk.cz
+Eslovaquia|Šport|sport.aktuality.sk|P
+Hungría|Nemzeti Sport|www.nemzetisport.hu
+Rumania|Gazeta Sporturilor|www.gsp.ro
+Bulgaria|Sportal|sportal.bg|P
+Ucrania|Sport.ua|sport.ua|P
+Rusia|Sport-Express|www.sport-express.ru
+#Asia|Asia occidental
+Turquía|Fanatik|www.fanatik.com.tr
+Arabia Saudita|Arriyadiyah|arriyadiyah.com
+Catar|The Peninsula|thepeninsulaqatar.com/category/sports|S
+Emiratos Árabes Unidos|Al Bayan|www.albayan.ae/sports|S
+Israel|ONE|www.one.co.il|P
+Chipre|Sportime|sportime.sigmalive.com|P
+Georgia|Sportall|sportall.ge|P
+#Asia|Asia oriental
+Japón|Nikkan Sports|www.nikkansports.com
+Corea del Sur|Sports Chosun|sports.chosun.com
+China|Titan Sports|www.ttplus.cn|P
+#Asia|Asia meridional
+India|Sportstar|sportstar.thehindu.com|P
+Pakistán|Dawn|www.dawn.com/sport|S
+Bangladés|The Daily Star|www.thedailystar.net/sports|S
+Sri Lanka|ThePapare|www.thepapare.com|P
+Nepal|The Kathmandu Post|kathmandupost.com/sports|S
+#Asia|Sudeste asiático
+Indonesia|Bola.com|www.bola.com|P
+Malasia|The Star|www.thestar.com.my/sport|S
+Singapur|The Straits Times|www.straitstimes.com/sport|S
+Tailandia|Siam Sport|www.siamsport.co.th
+Vietnam|Bóng Đá|bongdaplus.vn
+Filipinas|Inquirer Sports|sports.inquirer.net|S
+#África|África del Norte
+Egipto|FilGoal|www.filgoal.com|P
+Marruecos|El Botola|www.elbotola.com|P
+Argelia|Compétition|www.competition.dz
+Túnez|Kawarji|www.kawarji.com|P
+#África|África occidental
+Nigeria|Complete Sports|www.completesports.com
+Ghana|GhanaSoccernet|ghanasoccernet.com|P
+Senegal|Wiwsport|wiwsport.com|P
+Costa de Marfil|Sport-Ivoire|www.sport-ivoire.ci|P
+#África|África oriental
+Kenia|Nation Sport|nation.africa/kenya/sports|S
+Tanzania|Mwanaspoti|www.mwanaspoti.co.tz
+Uganda|Daily Monitor|www.monitor.co.ug/uganda/sports|S
+Ruanda|The New Times|www.newtimes.co.rw/category/sports|S
+Zimbabue|The Herald|www.herald.co.zw/category/sport/|S
+#África|África austral
+Sudáfrica|Soccer Laduma|www.snl24.com/soccerladuma
+Namibia|The Namibian|www.namibian.com.na/category/sport/|S
+#África|África central
+Camerún|Camfoot|www.camfoot.com|P
+#Oceanía|Australia y Nueva Zelanda
+Australia|The Sydney Morning Herald|www.smh.com.au/sport|S
+Nueva Zelanda|NZ Herald|www.nzherald.co.nz/sport/|S
+#Oceanía|Melanesia
+Fiyi|The Fiji Times|www.fijitimes.com.fj/category/sport/|S`.split('\n')){
+if(line.startsWith('#')){[continent,region]=line.slice(1).split('|');continue}
+let [country,name,domain,type='D']=line.split('|')
+news.push([name,'https://'+domain,country.slice(0,2),'#dcf4ea',1,continent,region,country,types[type]])
+}
+sites.push(...news)
+const controls=['#cont','#reg','#pais','#tipo'].map($)
+function matches(row,end=4){return controls.slice(0,end).every((f,i)=>!f.value||row[5+i]===f.value)}
+function resetFrom(start){
+controls.forEach((f,i)=>{
+if(i<start)return
+let values=[...new Set(news.filter(r=>matches(r,i)).map(r=>r[i+5]))].sort((a,b)=>a.localeCompare(b,'es'))
+f.replaceChildren(new Option(['Todos','Todas','Todos','Todos'][i],''),...values.map(v=>new Option(v,v)))
+})
+}
+controls.forEach((f,i)=>f.onchange=()=>{resetFrom(i+1);render()})
+$('#general').onclick=()=>select(1)
+const clean=s=>s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'')
+function select(i){cat=i;resetFrom(0);if(i===6)az=false;q.value='';render()}
+categories.forEach((name,i)=>{let btn=document.createElement('button');btn.textContent=name;btn.onclick=()=>{history.replaceState(null,"",location.pathname+(i===1?"#noticias":i===6?"#paises":""));select(i)};$('nav').append(btn)})
 fav.onclick=()=>select(cat===-1?0:-1)
 order.onclick=()=>{az=!az;render()}
 q.oninput=render
@@ -29,16 +176,22 @@ function render(){
 $('h1').textContent=categories[cat]||'Mis favoritos'
 document.querySelectorAll('nav button').forEach((b,i)=>b.setAttribute('aria-pressed',i===cat))
 fav.setAttribute('aria-pressed',cat===-1);order.setAttribute('aria-pressed',az)
-let all=sites.filter(([n,u,m,c,k])=>cat===-1?saved.has(u):k===cat)
-let rows=all.filter(([n,u])=>(n+' '+u).toLowerCase().includes(q.value.trim().toLowerCase()))
+const isNews=cat===1||cat===6
+$('#filters').hidden=!isNews
+q.placeholder=isNews?'Buscar medio, país o región':'Buscar por nombre o dominio'
+let all=sites.filter(([n,u,m,c,k])=>cat===-1?saved.has(u):k===(isNews?1:cat))
+let rows=all.filter(r=>(!isNews||matches(r))&&clean([r[0],r[1],...r.slice(5)].join(' ')).includes(clean(q.value.trim())))
+if(cat===6&&!az)rows.sort((a,b)=>a[7].localeCompare(b[7],'es'))
+
 if(az)rows.sort((a,b)=>a[0].localeCompare(b[0],'es'))
 $('output').textContent=rows.length+(rows.length===1?' fuente':' fuentes')
 grid.replaceChildren()
 if(!rows.length)grid.textContent=all.length?'Sin coincidencias. Prueba con otro nombre.':cat===-1?'Pulsa ☆ en una fuente para guardarla aquí.':'Próximamente · Esta sección aún no tiene fuentes.'
-for(let [n,u,m,c] of rows){
+for(let [n,u,m,c,k,co,re,pa,ty] of rows){
 let el=document.createElement('article'),yes=saved.has(u)
 el.innerHTML='<a target="_blank" rel="noopener noreferrer"><i></i><h2></h2><span></span><strong>Visitar sitio ↗</strong></a><button></button>'
 let a=el.firstChild,b=el.lastChild;a.href=u;a.firstChild.style.background=c;a.firstChild.textContent=m
+if(pa){let tag=document.createElement('em');tag.textContent=pa+' · '+ty;a.querySelector('h2').before(tag);a.title=co+' / '+re+' / '+pa}
 const host=new URL(u).hostname,logo=new Image()
 logo.alt='Logo de '+n
 logo.referrerPolicy='no-referrer'
@@ -46,11 +199,16 @@ const sources=['https://www.google.com/s2/favicons?sz=128&domain='+host,'https:/
 function nextLogo(){if(sources.length)logo.src=sources.shift()}
 logo.onerror=nextLogo
 logo.onload=()=>{if(logo.naturalWidth<24&&sources.length)nextLogo();else a.firstChild.replaceChildren(logo)}
-nextLogo()
+if(rows.length>12&&'IntersectionObserver' in window){
+const observer=new IntersectionObserver(entries=>{if(entries[0].isIntersecting){observer.disconnect();nextLogo()}},{rootMargin:'300px'})
+observer.observe(a)
+}else nextLogo()
 a.querySelector('h2').textContent=n;a.querySelector('span').textContent=new URL(u).hostname.replace(/^www[.]/,'')
 b.textContent=yes?'★':'☆';b.setAttribute('aria-label','Favorito '+n);b.setAttribute('aria-pressed',yes)
 b.onclick=()=>{yes?saved.delete(u):saved.add(u);try{localStorage.rdLinks=JSON.stringify([...saved])}catch{}render()}
 grid.append(el)
 }}
-render()
+function route(){select(location.hash==='#noticias'?1:location.hash==='#paises'?6:0)}
+window.onhashchange=route
+route()
 </script></html>
