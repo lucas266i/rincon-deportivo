@@ -14,7 +14,7 @@ article a{min-width:0;overflow-wrap:anywhere}
 <header><div><b>RD</b> Rincón Deportivo</div><button id="fav" aria-pressed="false">☆ Favoritos</button></header>
 <main><nav></nav><section><div><small>DIRECTORIO DEPORTIVO</small><h1></h1><input type="search" aria-label="Buscar en esta sección" placeholder="Buscar por nombre o dominio"></div>
 <svg viewBox="0 0 440 280" fill="none" stroke="#a3dfae" stroke-width="2" aria-hidden="true"><rect x="10" y="10" width="420" height="260"/><path d="M220 10V270M10 65H80V215H10M430 65H360V215H430M10 105H36V175H10M430 105H404V175H430"/><circle cx="220" cy="140" r="40"/><path stroke="#cef85f" stroke-dasharray="6 6" stroke-width="3" d="M77 196Q154 87 218 140T359 92"/><g fill="#caff52" stroke="none"><circle cx="77" cy="196" r="8"/><circle cx="218" cy="140" r="8"/><circle cx="359" cy="92" r="8"/></g></svg></section>
-<div id="filters" hidden><button id="general">General</button><label>Continente<select id="cont"></select></label><label>Región<select id="reg"></select></label><label>País<select id="pais"></select></label><label>Tipo de medio<select id="tipo"></select></label><p>Un medio por país · Selección editorial por relevancia nacional y cobertura deportiva. El orden no indica audiencia.</p></div><aside><output></output><button id="sort" aria-pressed="false">Orden A–Z</button></aside><div id="grid"></div></main>
+<div id="filters" hidden><button id="general">General</button><label>Continente<select id="cont"></select></label><label>Región<select id="reg"></select></label><label>País<select id="pais"></select></label><label>Tipo de medio<select id="tipo"></select></label><p>Directorio internacional · Selección editorial por relevancia nacional y cobertura deportiva. El orden no indica audiencia.</p></div><aside><output></output><button id="sort" aria-pressed="false">Orden A–Z</button></aside><div id="grid"></div></main>
 <script>
 const categories=['Estadísticas deportivas','Noticias deportivas','Federaciones','Ligas deportivas','Noticias de fichajes','Top 50 últimos fichajes','Noticias por país']
 const sites=[
@@ -149,7 +149,126 @@ Camerún|Camfoot|www.camfoot.com|P
 Australia|The Sydney Morning Herald|www.smh.com.au/sport|S
 Nueva Zelanda|NZ Herald|www.nzherald.co.nz/sport/|S
 #Oceanía|Melanesia
-Fiyi|The Fiji Times|www.fijitimes.com.fj/category/sport/|S`.split('\n')){
+Fiyi|The Fiji Times|www.fijitimes.com.fj/category/sport/|S
+#América|América del Sur
+Colombia|El Tiempo|www.eltiempo.com/deportes|S
+Colombia|El Espectador|www.elespectador.com/deportes/|S
+Colombia|El Deportivo|eldeportivo.com.co|P
+Colombia|Deportes RCN|www.deportesrcn.com|P
+Colombia|Win Sports|www.winsports.co|P
+Argentina|TyC Sports|www.tycsports.com|P
+Argentina|La Nación|www.lanacion.com.ar/deportes/|S
+Argentina|Clarín|www.clarin.com/deportes/|S
+Brasil|ge|ge.globo.com|P
+Brasil|Gazeta Esportiva|www.gazetaesportiva.com|P
+Brasil|UOL Esporte|www.uol.com.br/esporte/|S
+Chile|RedGol|redgol.cl|P
+Chile|En Cancha|www.encancha.cl|P
+Perú|Líbero|libero.pe
+Perú|El Comercio|elcomercio.pe/deporte-total/|S
+Uruguay|FútbolUy|www.futbol.com.uy|P
+Paraguay|ABC Color|www.abc.com.py/deportes/|S
+Ecuador|El Universo|www.eluniverso.com/deportes/|S
+Venezuela|Líder en Deportes|www.liderendeportes.com
+Bolivia|Los Tiempos|www.lostiempos.com/deportes|S
+Guyana|Stabroek News|www.stabroeknews.com/sports/|S
+Uruguay|Tenfield|www.tenfield.com.uy|P
+#América|América del Norte
+México|Esto|esto.com.mx
+México|MedioTiempo|www.mediotiempo.com|P
+México|La Afición|www.milenio.com/deportes|S
+Estados Unidos|ESPN|www.espn.com|P
+Estados Unidos|Sports Illustrated|www.si.com|P
+Estados Unidos|CBS Sports|www.cbssports.com|P
+Canadá|Sportsnet|www.sportsnet.ca|P
+Canadá|TSN|www.tsn.ca|P
+#América|América Central
+Honduras|Deportes TVC|www.deportestvc.com|P
+Costa Rica|La Nación|www.nacion.com/puro-deporte/|S
+Belice|Breaking Belize News|www.breakingbelizenews.com/category/sports/|S
+#América|Caribe
+Bahamas|The Tribune|www.tribune242.com/news/sports/|S
+Barbados|Barbados Today|barbadostoday.bb/category/sports/|S
+Haití|Haiti-Tempo|haititempo.com|P
+Granada|NOW Grenada|nowgrenada.com/category/sports/|S
+Santa Lucía|St. Lucia Times|stluciatimes.com/category/sports/|S
+Antigua y Barbuda|Antigua Observer|antiguaobserver.com/category/sports/|S
+San Vicente y las Granadinas|Searchlight|www.searchlight.vc/category/sports/|S
+#Europa|Europa meridional
+España|AS|as.com
+España|Mundo Deportivo|www.mundodeportivo.com
+España|Sport|www.sport.es
+España|Estadio Deportivo|www.estadiodeportivo.com
+España|Superdeporte|www.superdeporte.es
+Italia|Corriere dello Sport|www.corrieredellosport.it
+Italia|Tuttosport|www.tuttosport.com
+Italia|Sky Sport Italia|sport.sky.it|P
+Portugal|Record|www.record.pt
+Portugal|O Jogo|www.ojogo.pt
+Grecia|Gazzetta Grecia|www.gazzetta.gr|P
+Serbia|Mozzart Sport|www.mozzartsport.com|P
+Andorra|Diari d’Andorra|www.diariandorra.ad/esports/|S
+San Marino|San Marino RTV|www.sanmarinortv.sm/sport|S
+#Europa|Europa occidental
+Alemania|Sport Bild|sportbild.bild.de|P
+Alemania|Sport1|www.sport1.de|P
+Francia|RMC Sport|rmcsport.bfmtv.com|P
+Francia|Foot Mercato|www.footmercato.net|P
+Países Bajos|VoetbalPrimeur|www.voetbalprimeur.nl|P
+Bélgica|Sporza|sporza.be|P
+Suiza|RTS Sport|www.rts.ch/sport/|S
+Austria|LAOLA1|www.laola1.at|P
+#Europa|Europa septentrional
+Reino Unido|BBC Sport|www.bbc.com/sport|S
+Reino Unido|Sky Sports|www.skysports.com|P
+Reino Unido|The Telegraph|www.telegraph.co.uk/sport/|S
+Reino Unido|talkSPORT|talksport.com|P
+Irlanda|The Irish Times|www.irishtimes.com/sport/|S
+Dinamarca|Bold|bold.dk|P
+#Europa|Europa oriental
+Moldavia|Moldfootball|moldfootball.com|P
+Bielorrusia|Pressball|pressball.by
+Polonia|Sport.pl|www.sport.pl|P
+Rumania|ProSport|www.prosport.ro
+#Asia|Asia occidental
+Armenia|NEWS.am Sport|sport.news.am|P
+Azerbaiyán|Azerisport|www.azerisport.com|P
+Baréin|Kooora|www.kooora.com|P
+Kuwait|Kuwait Times|kuwaittimes.com/sports|S
+Omán|Times of Oman|timesofoman.com/category/sports|S
+Líbano|El Sport|www.elsport.com|P
+Jordania|The Jordan Times|jordantimes.com/news/sports|S
+#Asia|Asia central
+Kazajistán|Sports.kz|www.sports.kz|P
+Uzbekistán|Championat Asia|championat.asia|P
+Kirguistán|Sport AKIpress|sport.akipress.org|P
+#Asia|Asia meridional
+Irán|Varzesh3|www.varzesh3.com|P
+India|ESPNcricinfo|www.espncricinfo.com|P
+#Asia|Asia oriental
+Japón|Sports Nippon|www.sponichi.co.jp
+Corea del Sur|Sports Seoul|www.sportsseoul.com
+#Asia|Sudeste asiático
+Camboya|Khmer Times|www.khmertimeskh.com/category/sports/|S
+Brunéi|Borneo Bulletin|borneobulletin.com.bn/category/sports/|S
+#África|África oriental
+Etiopía|Soccer Ethiopia|www.soccerethiopia.net|P
+Zambia|ZamFoot|zambianfootball.co.zm|P
+Malaui|Nyasa Times|www.nyasatimes.com/category/sports/|S
+#África|África occidental
+Sierra Leona|Football Sierra Leone|footballsierraleone.net|P
+Gambia|The Point|thepoint.gm/africa/gambia/sports|S
+Liberia|FrontPage Africa|frontpageafricaonline.com/category/sports/|S
+#África|África central
+República Democrática del Congo|FootRDC|footrdc.com|P
+#África|África austral
+Botsuana|Mmegi|www.mmegi.bw/sport|S
+#Oceanía|Melanesia
+Papúa Nueva Guinea|The National|www.thenational.com.pg/category/sports/|S
+Islas Salomón|Solomon Star|www.solomonstarnews.com/category/sports/|S
+#Oceanía|Polinesia
+Samoa|Samoa Observer|www.samoaobserver.ws|G
+Tonga|Matangi Tonga|matangitonga.to/topic/sports|S`.split('\n')){
 if(line.startsWith('#')){[continent,region]=line.slice(1).split('|');continue}
 let [country,name,domain,type='D']=line.split('|')
 news.push([name,'https://'+domain,country.slice(0,2),'#dcf4ea',1,continent,region,country,types[type]])
@@ -184,7 +303,8 @@ let rows=all.filter(r=>(!isNews||matches(r))&&clean([r[0],r[1],...r.slice(5)].jo
 if(cat===6&&!az)rows.sort((a,b)=>a[7].localeCompare(b[7],'es'))
 
 if(az)rows.sort((a,b)=>a[0].localeCompare(b[0],'es'))
-$('output').textContent=rows.length+(rows.length===1?' fuente':' fuentes')
+const totalCountries=new Set(rows.map(r=>r[7])).size
+$('output').textContent=rows.length+(rows.length===1?' fuente':' fuentes')+(isNews?' · '+totalCountries+(totalCountries===1?' país':' países'):'')
 grid.replaceChildren()
 if(!rows.length)grid.textContent=all.length?'Sin coincidencias. Prueba con otro nombre.':cat===-1?'Pulsa ☆ en una fuente para guardarla aquí.':'Próximamente · Esta sección aún no tiene fuentes.'
 for(let [n,u,m,c,k,co,re,pa,ty] of rows){
