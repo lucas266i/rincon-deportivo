@@ -30,7 +30,9 @@ const sites=[
 ['OLBG','https://www.olbg.com/accumulator-tips','OL','#ffedcd',0],
 ['FootyBlazer','https://footyblazer.com/predictions-today','FB','#ccf4f5',0],
 ['Football Accumulators','https://footballaccumulators.com/za/','FA','#ffdfda',0],
-['The Stats Don’t Lie','https://www.thestatsdontlie.com/football/','SD','#d3f9dc',0]]
+['The Stats Don’t Lie','https://www.thestatsdontlie.com/football/','SD','#d3f9dc',0],
+['StatsChecker','https://www.statschecker.com/bets/acca-generator','SC','#dceaff',0],
+['Acca Generator','https://www.accagenerator.com/football-accumulator/','AG','#efdeff',0]]
 const $=s=>document.querySelector(s),q=$('input'),grid=$('#grid'),fav=$('#fav'),order=$('#sort')
 let cat=0,az=false,saved=new Set()
 try{saved=new Set(JSON.parse(localStorage.rdLinks||'[]'))}catch{}
