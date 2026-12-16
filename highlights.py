@@ -1,35 +1,45 @@
 import json, re, urllib.request, datetime, xml.etree.ElementTree as ET
 from pathlib import Path
+
+# IDs permanentes de los canales oficiales: no depende del HTML de YouTube.
 channels = [
- ("Premier League","premierleague"), ("LaLiga","LaLiga"),
- ("Serie A","seriea"), ("Bundesliga","bundesliga"), ("Ligue 1","Ligue1")]
-ns={"a":"http://www.w3.org/2005/Atom","yt":"http://www.youtube.com/xml/schemas/2015"}
+    ("Premier League", "UCG5qGWdu8nIRZqJ_GgDwQ-w"),
+    ("LaLiga", "UCTv-XvfzLX3i4IGWAm4sbmA"),
+    ("Serie A", "UCBJeMCIeLQos7wacox4hmLQ"),
+    ("Bundesliga", "UC6UL29enLNe4mqwTfAyeNuw"),
+    ("Ligue 1", "UCQsH5XtIc9hONE1BQjucM0g"),
+]
+ns = {"a": "http://www.w3.org/2005/Atom", "yt": "http://www.youtube.com/xml/schemas/2015"}
+pattern = re.compile(r"highlights?|résumés?|res[uú]menes?|resumen|zusammenfassung|sintesi|all goals|every goal|todos los goles|tous les buts|goal collection|goals of the matchweek", re.I)
+
 def get(url):
-    req=urllib.request.Request(url,headers={"User-Agent":"Mozilla/5.0"})
-    with urllib.request.urlopen(req,timeout=25) as response:
+    req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
+    with urllib.request.urlopen(req, timeout=25) as response:
         return response.read()
-path=Path("highlights.json")
-old=json.loads(path.read_text()) if path.exists() else {}
-out=dict(old.get("leagues",{}))
-for league,handle in channels:
+
+path = Path("highlights.json")
+old = json.loads(path.read_text(encoding="utf-8")) if path.exists() else {}
+out = dict(old.get("leagues", {}))
+for league, channel_id in channels:
     try:
-        html=get("https://www.youtube.com/@"+handle).decode("utf-8")
-        match=re.search(r'<meta[^>]+itemprop="channelId"[^>]+content="(UC[\w-]{22})"',html)
-        if not match:
-            match=re.search(r'"externalId":"(UC[\w-]{22})"',html)
-        if not match:
-            raise ValueError("Canal no identificado")
-        root=ET.fromstring(get("https://www.youtube.com/feeds/videos.xml?channel_id="+match[1]))
-        items=[]
-        for e in root.findall("a:entry",ns):
-            title=e.findtext("a:title",default="",namespaces=ns)
-            vid=e.findtext("yt:videoId",default="",namespaces=ns)
-            if re.search(r"highlights?|résumé|resumen|zusammenfassung|extended highlights|all goals|tous les buts",title,re.I) and re.fullmatch(r"[\w-]{11}",vid):
-                items.append({"id":vid,"title":title,"published":e.findtext("a:published",namespaces=ns)})
-        if items:
-            out[league]=items[:8]
-        print(league,len(items))
+        root = ET.fromstring(get("https://www.youtube.com/feeds/videos.xml?channel_id=" + channel_id))
+        fresh = []
+        for e in root.findall("a:entry", ns):
+            title = e.findtext("a:title", default="", namespaces=ns)
+            vid = e.findtext("yt:videoId", default="", namespaces=ns)
+            if pattern.search(title) and re.fullmatch(r"[\w-]{11}", vid):
+                fresh.append({"id": vid, "title": title, "published": e.findtext("a:published", default="", namespaces=ns)})
+        if fresh:
+            # Conserva los resúmenes anteriores si el feed trae pocos nuevos.
+            merged = {v["id"]: v for v in out.get(league, [])}
+            for v in fresh:
+                merged[v["id"]] = v
+            out[league] = sorted(merged.values(), key=lambda v: v.get("published") or "", reverse=True)[:8]
+        print(league, len(fresh))
     except Exception as exc:
-        print(league,exc)
-if out:
-    path.write_text(json.dumps({"updated":datetime.datetime.now(datetime.timezone.utc).isoformat(),"leagues":out},ensure_ascii=False,indent=2))
+        print(league, "Se conservan los vídeos anteriores:", exc)
+
+if out and out != old.get("leagues", {}):
+    path.write_text(json.dumps({"updated": datetime.datetime.now(datetime.timezone.utc).isoformat(), "leagues": out}, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+else:
+    print("Sin cambios; se conserva la última actualización válida.")
