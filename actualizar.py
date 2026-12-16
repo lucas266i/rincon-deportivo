@@ -7,6 +7,16 @@ def label(cell):
     if img and img['alt'].strip() and img['alt'].lower() not in ('image','logo','player','team'):
         return img['alt'].strip()
     return next(cell.stripped_strings,'—')
+def country(cell):
+    # Only explicit country labels, never infer nationality from club.
+    for el in cell.select('[data-country], [class*="country"], img[alt]'):
+        v=el.get('data-country') or (el.get('alt') if el.name=='img' else el.get_text(' ',strip=True))
+        if v and ('country' in ' '.join(el.get('class',[])).lower() or el.has_attr('data-country') or 'flag' in str(el.get('src','')).lower()):
+            return v.strip()
+    return ''
+def fee(cell):
+    v=cell.get_text(' ',strip=True)
+    return v if re.search(r'[€$£]|\b(?:EUR|USD|GBP)\b',v,re.I) and re.search(r'\d',v) else ''
 rows=[]
 for tr in doc.select('tr'):
     cells=tr.select('td')
@@ -16,7 +26,7 @@ for tr in doc.select('tr'):
     name,origin,target=map(label,[cells[1],cells[2],cells[4]])
     kind=cells[3].get_text(' ',strip=True)
     if date>dt.datetime.now(dt.timezone.utc).date() or name=='—' or target.lower() in ('without club','—','free agent') or origin==target: continue
-    rows.append([date.isoformat(),name,origin,target,kind])
+    rows.append([date.isoformat(),name,origin,target,kind,country(cells[1]),country(cells[2]),country(cells[4]),fee(cells[5]) if len(cells)>5 else ""])
 print('Filas válidas',len(rows), 'tablas',len(doc.select('table')), 'ejemplo',rows[:2])
 if len(rows)<5: raise ValueError('Fuente incompleta, se conserva la última lista')
 path=pathlib.Path('fichajes.json')
