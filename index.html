@@ -548,8 +548,14 @@ let src=document.createElement('script');src.src='https://platform.twitter.com/w
 
 try{localStorage.removeItem('rdPress')}catch{}
 const hlLeagues=[['Premier League','premierleague'],['LaLiga','LaLiga'],['Serie A','seriea'],['Bundesliga','bundesliga'],['Ligue 1','Ligue1']];
-const hlSeed={"updated":"2026-12-16","leagues":{"Premier League":[{"id":"TFIhX9GYG6k","title":"Todos los goles · Jornada 15","published":"2026-12-13"},{"id":"NQlZ2ADavLQ","title":"Todos los goles · Jornada 14","published":"2026-12-06"}],"LaLiga":[{"id":"wCAOEtFQjXM","title":"Todos los goles · Jornada 16","published":"2026-12-15"},{"id":"6kxiTQhYCzk","title":"Málaga – Barcelona · Resumen","published":"2026-12-12"}],"Serie A":[{"id":"ygW1ZQFh_50","title":"Todos los goles · Jornada 15","published":"2026-12-15"},{"id":"v40Llh_RziQ","title":"Fiorentina – Cagliari · Resumen","published":"2026-12-07"}],"Bundesliga":[{"id":"EsIPLYDUkKg","title":"Todos los resúmenes · Jornada 13","published":"2026-12-13"},{"id":"XkcX_NBqIy8","title":"Todos los resúmenes · Jornada 12","published":"2026-12-06"}],"Ligue 1":[{"id":"IgGRny6jQNQ","title":"Todos los resúmenes · Jornada 14","published":"2026-12-14"}]}};
+const hlSeed={"updated":"2026-12-16","leagues":{"Premier League":[{"id":"TFIhX9GYG6k","title":"Todos los goles · Jornada 15","published":"2026-12-13"},{"id":"NQlZ2ADavLQ","title":"Todos los goles · Jornada 14","published":"2026-12-06"}],"LaLiga":[{"id":"Z6oFyzxDLpM","title":"Málaga – Barcelona · ESPN Deportes","published":"2026-12-12"},{"id":"vkVEGFQZEmc","title":"Real Madrid – Osasuna · ESPN FC","published":"2026-12-13"},{"id":"wCAOEtFQjXM","title":"Todos los goles · Jornada 16","published":"2026-12-15","externalOnly":true},{"id":"6kxiTQhYCzk","title":"Málaga – Barcelona · Resumen","published":"2026-12-12","externalOnly":true}],"Serie A":[{"id":"ygW1ZQFh_50","title":"Todos los goles · Jornada 15","published":"2026-12-15"},{"id":"v40Llh_RziQ","title":"Fiorentina – Cagliari · Resumen","published":"2026-12-07"}],"Bundesliga":[{"id":"EsIPLYDUkKg","title":"Todos los resúmenes · Jornada 13","published":"2026-12-13"},{"id":"XkcX_NBqIy8","title":"Todos los resúmenes · Jornada 12","published":"2026-12-06"}],"Ligue 1":[{"id":"4PriN7AocXk","title":"PSG – Paris FC · beIN SPORTS","published":"2026-12-12"},{"id":"rGB9-EadeCE","title":"PSG – Paris FC · resumen corto de beIN SPORTS","published":"2026-12-12"},{"id":"IgGRny6jQNQ","title":"Todos los resúmenes · Jornada 14","published":"2026-12-14","externalOnly":true}]}};
 let hlData=hlSeed.leagues,hlActive=-1,hlPaused=matchMedia('(prefers-reduced-motion: reduce)').matches,hlTimer=null,hlLoaded=false,hlPositions=[0,0,0,0,0],hlManual=false;
+const hlBlocked=new Set(Object.values(hlSeed.leagues).flat().filter(v=>v.externalOnly).map(v=>v.id));
+let hlApiPromise=null;
+function hlWatchErrors(frame,v){
+ if(!hlApiPromise)hlApiPromise=new Promise(resolve=>{if(window.YT?.Player)return resolve();const script=document.createElement('script');script.src='https://www.youtube.com/iframe_api';script.async=true;script.onerror=()=>resolve();window.onYouTubeIframeAPIReady=()=>resolve();document.head.append(script)});
+ hlApiPromise.then(()=>{if(!frame.isConnected||!window.YT?.Player)return;try{new YT.Player(frame,{events:{onError:()=>{if(!frame.isConnected)return;hlBlocked.add(v.id);hlDraw()}}})}catch{}});
+}
 function hlDate(d){return d?String(d).slice(0,10).split('-').reverse().join('/'):''}
 function hlDraw(){
  const root=$('#hlCards');root.replaceChildren();
@@ -557,19 +563,20 @@ function hlDraw(){
   const card=document.createElement('div'),h=document.createElement('h3');h.textContent=league;card.append(h);
   const list=hlData[league]||[],v=list[hlPositions[i]%Math.max(1,list.length)];
   if(v&&/^[\w-]{11}$/.test(v.id)){
-   if(i===hlActive){
+   const unavailable=v.externalOnly||hlBlocked.has(v.id);
+   if(i===hlActive&&!unavailable){
     const frame=document.createElement('iframe');frame.title=league+' · '+v.title;
     frame.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';frame.allowFullscreen=true;frame.referrerPolicy='strict-origin-when-cross-origin';
-    frame.src='https://www.youtube-nocookie.com/embed/'+v.id+'?autoplay=1&mute='+(hlManual?'0':'1')+'&rel=0&playsinline=1';
-    card.append(frame);
+    frame.src='https://www.youtube-nocookie.com/embed/'+v.id+'?autoplay=1&mute='+(hlManual?'0':'1')+'&rel=0&playsinline=1&enablejsapi=1&origin='+encodeURIComponent(location.origin);
+    card.append(frame);hlWatchErrors(frame,v);
    }else{
-    const cover=document.createElement('button');cover.className='hlCover';cover.setAttribute('aria-label','Reproducir '+league);cover.onclick=()=>hlPlay(i);
+    const cover=document.createElement(unavailable?'div':'button');cover.className='hlCover';if(!unavailable){cover.setAttribute('aria-label','Reproducir '+league);cover.onclick=()=>hlPlay(i)}
     const img=document.createElement('img');img.src='https://i.ytimg.com/vi/'+v.id+'/hqdefault.jpg';img.alt=v.title;cover.append(img);
-    const play=document.createElement('span');play.textContent='▶';cover.append(play);card.append(cover);
+    const play=document.createElement('span');play.textContent=unavailable?'YouTube ↗':'▶';cover.append(play);card.append(cover);
    }
    const title=document.createElement('p');title.textContent=v.title;card.append(title);
    const date=document.createElement('time');date.textContent=hlDate(v.published);card.append(date);
-   const b=document.createElement('button');b.textContent=i===hlActive?'Detener':'Reproducir aquí';b.onclick=()=>{if(i===hlActive){hlPaused=true;hlActive=-1;hlDraw();hlSchedule()}else hlPlay(i)};card.append(b);
+   if(unavailable){const note=document.createElement('p');note.textContent='Reproducción externa: disponible en YouTube según permisos.';card.append(note)}else{const b=document.createElement('button');b.textContent=i===hlActive?'Detener':'Reproducir aquí';b.onclick=()=>{if(i===hlActive){hlPaused=true;hlActive=-1;hlDraw();hlSchedule()}else hlPlay(i)};card.append(b);}
    if(list.length>1){const more=document.createElement('button');more.textContent='Otro resumen';more.onclick=()=>{hlPositions[i]=(hlPositions[i]+1)%list.length;hlPlay(i)};card.append(more)}
    const link=document.createElement('a');link.href='https://www.youtube.com/watch?v='+v.id;link.target='_blank';link.rel='noopener noreferrer';link.textContent='Ver en YouTube ↗';card.append(link);
   }
@@ -590,7 +597,7 @@ async function hlHome(){
   try{
    const res=await fetch('highlights.json',{cache:'no-cache'});if(!res.ok)throw Error();
    const data=await res.json();
-   for(const [name] of hlLeagues){const list=Array.isArray(data.leagues?.[name])?data.leagues[name].filter(v=>v&&/^[\w-]{11}$/.test(v.id)):[];if(list.length)hlData[name]=list}
+   for(const [name] of hlLeagues){const list=Array.isArray(data.leagues?.[name])?data.leagues[name].filter(v=>v&&/^[\w-]{11}$/.test(v.id)):[];if(list.length)hlData[name]=list.sort((a,b)=>Number(!!(a.externalOnly||hlBlocked.has(a.id)))-Number(!!(b.externalOnly||hlBlocked.has(b.id))))}
    $('#hlStatus').textContent='Resúmenes oficiales · '+hlDate(data.updated||hlSeed.updated)+' · Elige una liga para ver el vídeo con sonido.';
   }catch{}
   if(cat!==0)return;
