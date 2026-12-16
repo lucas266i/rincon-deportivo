@@ -15,14 +15,26 @@
     ],
     "LaLiga": [
       {
+        "id": "Z6oFyzxDLpM",
+        "title": "Málaga – Barcelona · ESPN Deportes",
+        "published": "2026-12-12"
+      },
+      {
+        "id": "vkVEGFQZEmc",
+        "title": "Real Madrid – Osasuna · ESPN FC",
+        "published": "2026-12-13"
+      },
+      {
         "id": "wCAOEtFQjXM",
         "title": "Todos los goles · Jornada 16",
-        "published": "2026-12-15"
+        "published": "2026-12-15",
+        "externalOnly": true
       },
       {
         "id": "6kxiTQhYCzk",
         "title": "Málaga – Barcelona · Resumen",
-        "published": "2026-12-12"
+        "published": "2026-12-12",
+        "externalOnly": true
       }
     ],
     "Serie A": [
@@ -51,9 +63,20 @@
     ],
     "Ligue 1": [
       {
+        "id": "4PriN7AocXk",
+        "title": "PSG – Paris FC · beIN SPORTS",
+        "published": "2026-12-12"
+      },
+      {
+        "id": "rGB9-EadeCE",
+        "title": "PSG – Paris FC · resumen corto de beIN SPORTS",
+        "published": "2026-12-12"
+      },
+      {
         "id": "IgGRny6jQNQ",
         "title": "Todos los resúmenes · Jornada 14",
-        "published": "2026-12-14"
+        "published": "2026-12-14",
+        "externalOnly": true
       }
     ]
   }
