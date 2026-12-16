@@ -1,0 +1,60 @@
+{
+  "updated": "2026-12-16",
+  "leagues": {
+    "Premier League": [
+      {
+        "id": "TFIhX9GYG6k",
+        "title": "Todos los goles · Jornada 15",
+        "published": "2026-12-13"
+      },
+      {
+        "id": "NQlZ2ADavLQ",
+        "title": "Todos los goles · Jornada 14",
+        "published": "2026-12-06"
+      }
+    ],
+    "LaLiga": [
+      {
+        "id": "wCAOEtFQjXM",
+        "title": "Todos los goles · Jornada 16",
+        "published": "2026-12-15"
+      },
+      {
+        "id": "6kxiTQhYCzk",
+        "title": "Málaga – Barcelona · Resumen",
+        "published": "2026-12-12"
+      }
+    ],
+    "Serie A": [
+      {
+        "id": "ygW1ZQFh_50",
+        "title": "Todos los goles · Jornada 15",
+        "published": "2026-12-15"
+      },
+      {
+        "id": "v40Llh_RziQ",
+        "title": "Fiorentina – Cagliari · Resumen",
+        "published": "2026-12-07"
+      }
+    ],
+    "Bundesliga": [
+      {
+        "id": "EsIPLYDUkKg",
+        "title": "Todos los resúmenes · Jornada 13",
+        "published": "2026-12-13"
+      },
+      {
+        "id": "XkcX_NBqIy8",
+        "title": "Todos los resúmenes · Jornada 12",
+        "published": "2026-12-06"
+      }
+    ],
+    "Ligue 1": [
+      {
+        "id": "IgGRny6jQNQ",
+        "title": "Todos los resúmenes · Jornada 14",
+        "published": "2026-12-14"
+      }
+    ]
+  }
+}
