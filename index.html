@@ -422,17 +422,18 @@ $('#explain').innerHTML=(top?'Movimientos publicados por <a href="'+ledger+'" ta
 $('#refresh').textContent=busy?'Consultando…':top?'Actualizar lista':'Ver Top 50'
 $('#refresh').disabled=busy&&top
 if(!top)return
-q.placeholder='Buscar jugador, club o movimiento'
+q.placeholder='Buscar jugador, país, club o movimiento'
 grid.replaceChildren()
 const types={'End of loan':'Fin de cesión','Loan':'Cesión','Free Agent':'Agente libre','Transfer':'Traspaso','Free transfer':'Libre'}
 for(let [i,row] of deals.entries()){
-let [d,n,a,b,k]=row
+let [d,n,a,b,k,nat,fromCountry,toCountry,fee]=row
+const missing=v=>v&&v.trim()?v:"Sin datos"
 if(a==='Without Club')a='Sin club'
 let kind=types[k]||k
-if(!clean([n,a,b,kind,d].join(' ')).includes(clean(q.value.trim())))continue
+if(!clean([n,a,b,kind,d,nat,fromCountry,toCountry,fee].join(' ')).includes(clean(q.value.trim())))continue
 let link=document.createElement('a')
 link.className='move';link.href=ledger;link.target='_blank';link.rel='noopener';link.title='Ver tabla de Dailysports'
-for(const [tag,val] of [['em',String(i+1).padStart(2,'0')],['time',d.split('-').reverse().join('/')],['div',n],['span',a+' → '+b],['em',kind+' ↗']]){
+for(const [tag,val] of [['em',String(i+1).padStart(2,'0')],['time',d.split('-').reverse().join('/')],['div',n+' · Nacionalidad: '+missing(nat)],['span',a+' ('+missing(fromCountry)+') → '+b+' ('+missing(toCountry)+')'],['em',kind+' · Valor: '+missing(fee)+' ↗']]){
 let item=document.createElement(tag);item.textContent=val;link.append(item)}
 grid.append(link)
 }
@@ -446,7 +447,7 @@ try{
 const res=await fetch('https://raw.githubusercontent.com/lucas266i/rincon-deportivo/main/fichajes.json',{cache:'no-store',signal:AbortSignal.timeout(12000)})
 if(!res.ok)throw Error()
 let data=(await res.json()).rows
-if(!Array.isArray(data)||data.length<50||!data.every(x=>Array.isArray(x)&&x.length===5&&x.every(v=>typeof v==='string')))throw Error()
+if(!Array.isArray(data)||data.length<50||!data.every(x=>Array.isArray(x)&&(x.length===5||x.length===9)&&x.every(v=>typeof v==='string')))throw Error()
 let additions=data.filter(r=>!deals.some(t=>keyDeal(t)===keyDeal(r)))
 deals=data.slice(0,50)
 notice='Lista consultada a las '+new Date().toLocaleTimeString('es-CO',{timeZone:'America/Bogota',hour:'2-digit',minute:'2-digit'})+' (Bogotá).'
@@ -455,7 +456,7 @@ try{localStorage.rdSeen=JSON.stringify(deals.map(keyDeal));localStorage.rdDeals=
 }catch{notice='Sin conexión con la lista actualizada. Se muestra la copia guardada.'}
 busy=false;showMarket()
 }
-try{let cache=JSON.parse(localStorage.rdDeals);if(cache?.length===50&&cache[0][0]>=seed[0][0]&&cache.every(r=>Array.isArray(r)&&r.length===5&&r.every(v=>typeof v==='string')))deals=cache}catch{}
+try{let cache=JSON.parse(localStorage.rdDeals);if(cache?.length===50&&cache[0][0]>=seed[0][0]&&cache.every(r=>Array.isArray(r)&&(r.length===5||r.length===9)&&r.every(v=>typeof v==='string')))deals=cache}catch{}
 $('#refresh').onclick=syncDeals
 $('#watch').onclick=async function(){
 watching=!watching;this.setAttribute('aria-pressed',watching);this.textContent=watching?'Avisos activos en esta pestaña':'Avisos en esta pestaña'
