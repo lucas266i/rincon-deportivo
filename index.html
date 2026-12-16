@@ -18,13 +18,25 @@ article a{min-width:0;overflow-wrap:anywhere}
 .move:hover{background:#edf9e0}.move time{color:#526860}.move em{color:#16604b;font-style:normal;font-weight:600}.move span{color:#274238}
 @media(max-width:800px){.move{grid-template-columns:34px 1fr auto;gap:7px}.move time{grid-column:3;grid-row:1}.move span,.move em{grid-column:2/4}.move strong{margin:0}}
 #submenu:not([hidden]){display:flex;gap:7px;flex-wrap:wrap;margin-top:20px}#submenu button{font-size:13px;padding:10px 12px}#competition:not([hidden]){max-width:380px;margin-top:16px}.headline{display:block;padding:18px;background:white;border-bottom:1px solid #d5e2de;font-weight:650;line-height:1.45}.headline time{display:block;font-size:13px;color:#12644d;margin-bottom:5px}.headline:hover{background:#edf9e0} [hidden]{display:none!important}
+/* Editorial refresh */
+body{background:#edf2f0}header{padding:22px 0;color:#102e29}main,header{width:min(1440px,94%)}
+nav{background:#fff;padding:9px;border:1px solid #dbe5e0;border-radius:16px;box-shadow:0 5px 20px #153b2910;gap:5px}
+nav button{border-radius:9px;font-weight:750}nav button[aria-pressed=true]{background:#123e32;color:#fff}
+section{min-height:220px;background:radial-gradient(ellipse at 85% 10%,#237c58,transparent 60%),linear-gradient(120deg,#081f1a,#114739);box-shadow:0 12px 28px #123b3022}
+#grid{grid-template-columns:repeat(auto-fill,minmax(min(265px,100%),1fr));gap:14px}
+article,.viral-card{background:#fff;border:1px solid #d8e4df;border-radius:16px;padding:20px;box-shadow:0 3px 12px #102e2909;transition:transform .18s,box-shadow .18s}
+article:hover,.viral-card:hover{transform:translateY(-3px);box-shadow:0 12px 24px #102e2918}
+article h2{font-size:19px;line-height:1.25}article em{font-size:11px;text-transform:uppercase;letter-spacing:.4px}article strong{border-top:1px solid #e5ede9;padding-top:12px}
+#filters:not([hidden]){background:white;border:1px solid #d8e4df;border-radius:16px;padding:16px}
+.viral-card{display:block;border-top:4px solid #19865e}.viral-card small{color:#08714d;letter-spacing:1px}.viral-card h2{font-size:20px;line-height:1.35}.viral-card span{display:block;margin-top:12px}.viral-card strong{font-size:12px}
+@media(prefers-reduced-motion:reduce){article,.viral-card{transition:none}}
 </style>
 <header><div><b>RD</b> Rincón Deportivo</div><button id="fav" aria-pressed="false">☆ Favoritos</button></header>
-<main><nav></nav><section><div><small>DIRECTORIO DEPORTIVO</small><h1></h1><input type="search" aria-label="Buscar en esta sección" placeholder="Buscar por nombre o dominio"></div>
+<main><nav></nav><section><div><small>FÚTBOL MUNDIAL · NOTICIAS · VÍDEOS</small><h1></h1><input type="search" aria-label="Buscar en esta sección" placeholder="Buscar por nombre o dominio"></div>
 <svg viewBox="0 0 440 280" fill="none" stroke="#a3dfae" stroke-width="2" aria-hidden="true"><rect x="10" y="10" width="420" height="260"/><path d="M220 10V270M10 65H80V215H10M430 65H360V215H430M10 105H36V175H10M430 105H404V175H430"/><circle cx="220" cy="140" r="40"/><path stroke="#cef85f" stroke-dasharray="6 6" stroke-width="3" d="M77 196Q154 87 218 140T359 92"/><g fill="#caff52" stroke="none"><circle cx="77" cy="196" r="8"/><circle cx="218" cy="140" r="8"/><circle cx="359" cy="92" r="8"/></g></svg></section>
 <div id="filters" hidden><button id="general">General</button><label>Continente<select id="cont"></select></label><label>Región<select id="reg"></select></label><label>País<select id="pais"></select></label><label>Tipo de medio<select id="tipo"></select></label><p>Directorio internacional · Selección editorial por relevancia nacional y cobertura deportiva. El orden no indica audiencia.</p></div><div id="submenu" hidden></div><select id="competition" aria-label="País y liga" hidden></select><div id="market" hidden><p id="explain"></p><button id="refresh">Actualizar lista</button><button id="watch" aria-pressed="false">Avisos en esta pestaña</button></div><aside><output></output><button id="sort" aria-pressed="false">Orden A–Z</button></aside><div id="grid"></div><div id="timeline" hidden><button id="embed">Mostrar perfil de X aquí</button><div id="posts"></div></div></main>
 <script>
-const categories=['Estadísticas deportivas','Noticias deportivas','Federaciones','Ligas deportivas','Mercado de fichajes','Top 50 últimos fichajes','Noticias por país','Canales de YouTube','Highlights de goles']
+const categories=['Estadísticas deportivas','Noticias deportivas','Federaciones','Ligas deportivas','Mercado de fichajes','Top 50 últimos fichajes','Noticias por país','Canales de YouTube','Highlights de goles','Top 100 noticias en tendencia']
 const sites=[
 ['ZunoScore','https://zunoscore.com/es/','ZS','#d3f9dc',0],
 ['SokkerPro','https://www.sokkerpro.com/','SP','#dceaff',0],
@@ -459,10 +471,19 @@ controls.forEach((f,i)=>f.onchange=()=>{resetFrom(i+1);render()})
 $('#general').onclick=()=>select(1)
 const clean=s=>s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'')
 function select(i){cat=i;panel=i===5?'top50':'fichajes';resetFrom(0);if(i===6||i===7||i===8)az=false;q.value='';render();if(i===5)syncDeals();}
-categories.forEach((name,i)=>{let btn=document.createElement('button');btn.textContent=name;btn.onclick=()=>{history.replaceState(null,"",location.pathname+(i===1?"#noticias":i===6?"#paises":i===7?"#youtube":i===8?"#highlights":i===4?'#fichajes':i===5?'#top50':''));select(i)};$('nav').append(btn)})
+categories.forEach((name,i)=>{let btn=document.createElement('button');btn.textContent=name;btn.onclick=()=>{history.replaceState(null,"",location.pathname+(i===1?"#noticias":i===6?"#paises":i===7?"#youtube":i===8?"#highlights":i===9?"#virales":i===4?'#fichajes':i===5?'#top50':''));select(i)};$('nav').append(btn)})
 fav.onclick=()=>select(cat===-1?0:-1)
 order.onclick=()=>{az=!az;render()}
 q.oninput=render
+let viralData=null,viralLoading=false,viralError=false;
+async function loadViral(){if(viralLoading)return;viralLoading=true;try{const response=await fetch('virales.json?t='+Date.now());if(!response.ok)throw Error('Sin datos');viralData=await response.json();viralError=false}catch{viralError=true}finally{viralLoading=false;if(cat===9)render()}}
+function renderViral(){
+grid.replaceChildren();order.hidden=true;$('#market').hidden=true;q.placeholder='Buscar titular, medio o país';
+if(!viralData){$('output').textContent='Noticias en tendencia · últimas 48 horas';grid.textContent=viralError?'Todavía no hay datos publicados. Consulta después de la primera ejecución del recopilador.':'Cargando titulares…';if(!viralError&&!viralLoading)loadViral();return}
+const rows=viralData.items.filter(x=>clean([x.title,x.source,x.country].join(' ')).includes(clean(q.value)));
+$('output').textContent=rows.length+' noticias · actualización '+new Date(viralData.updated).toLocaleString('es-CO')+' · tendencia estimada, no audiencia medida';
+for(const x of rows){const a=document.createElement('a');a.className='viral-card';a.href=x.url;a.target='_blank';a.rel='noopener noreferrer';const badge=document.createElement('small');badge.textContent='#'+(viralData.items.indexOf(x)+1)+' · '+x.country;const h=document.createElement('h2');h.textContent=x.title;const p=document.createElement('span');p.textContent=x.source+' · '+new Date(x.date).toLocaleString('es-CO');const foot=document.createElement('strong');foot.textContent=x.mentions+' medio(s) coincidente(s) · Leer noticia ↗';a.append(badge,h,p,foot);grid.append(a)}
+}
 function render(){
 $('h1').textContent=categories[cat]||'Mis favoritos'
 document.querySelectorAll('nav button').forEach((b,i)=>b.setAttribute('aria-pressed',i===cat))
@@ -471,7 +492,7 @@ const isNews=cat===1||cat===6||cat===7||cat===8
 $('#filters').hidden=!isNews
 q.placeholder=isNews?'Buscar medio, país o región':'Buscar por nombre o dominio'
 if(drawSection())return
-showMarket();if(cat===5)return
+showMarket();if(cat===5)return;if(cat===9){renderViral();return}
 let all=sites.filter(([n,u,m,c,k])=>cat===-1?saved.has(u):k===((cat===1||cat===6)?1:cat))
 let rows=all.filter(r=>(!isNews||matches(r))&&clean([r[0],r[1],...r.slice(5)].join(' ')).includes(clean(q.value.trim())))
 if((cat===6||cat===7||cat===8)&&!az)rows.sort((a,b)=>a[7].localeCompare(b[7],'es'))
@@ -510,7 +531,7 @@ let src=document.createElement('script');src.src='https://platform.twitter.com/w
 }
 
 try{localStorage.removeItem('rdPress')}catch{}
-function route(){select(location.hash==='#noticias'?1:location.hash==='#paises'?6:location.hash==='#youtube'?7:location.hash==='#highlights'?8:location.hash==='#fichajes'?4:location.hash==='#top50'?5:Object.hasOwn(sections,location.hash.slice(1))?4:0)}
+function route(){select(location.hash==='#noticias'?1:location.hash==='#paises'?6:location.hash==='#youtube'?7:location.hash==='#highlights'?8:location.hash==='#virales'?9:location.hash==='#fichajes'?4:location.hash==='#top50'?5:Object.hasOwn(sections,location.hash.slice(1))?4:0)}
 window.onhashchange=route
 route()
 </script></html>
