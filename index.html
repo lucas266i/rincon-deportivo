@@ -10,11 +10,18 @@ select{display:block;width:100%;background:white;color:inherit;font:15px system-
 #filters p{margin:0;flex-basis:100%;font-size:14px;color:#48645d}
 article em{display:block;font:600 13px system-ui;color:#12644d;margin-top:12px}
 article a{min-width:0;overflow-wrap:anywhere}
+#market:not([hidden]){display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-top:20px}
+#market p{margin:0;flex:1 1 350px;font-size:14px;line-height:1.6}
+#market a{color:#076044;text-decoration:underline}
+#grid.deals{display:block}
+.move{display:grid;grid-template-columns:40px 100px 1fr 1.6fr 150px;gap:14px;align-items:center;background:white;border-bottom:1px solid #dae2df;padding:16px 12px;font-size:14px}
+.move:hover{background:#edf9e0}.move time{color:#526860}.move em{color:#16604b;font-style:normal;font-weight:600}.move span{color:#274238}
+@media(max-width:800px){.move{grid-template-columns:34px 1fr auto;gap:7px}.move time{grid-column:3;grid-row:1}.move span,.move em{grid-column:2/4}.move strong{margin:0}}
 </style>
 <header><div><b>RD</b> Rincón Deportivo</div><button id="fav" aria-pressed="false">☆ Favoritos</button></header>
 <main><nav></nav><section><div><small>DIRECTORIO DEPORTIVO</small><h1></h1><input type="search" aria-label="Buscar en esta sección" placeholder="Buscar por nombre o dominio"></div>
 <svg viewBox="0 0 440 280" fill="none" stroke="#a3dfae" stroke-width="2" aria-hidden="true"><rect x="10" y="10" width="420" height="260"/><path d="M220 10V270M10 65H80V215H10M430 65H360V215H430M10 105H36V175H10M430 105H404V175H430"/><circle cx="220" cy="140" r="40"/><path stroke="#cef85f" stroke-dasharray="6 6" stroke-width="3" d="M77 196Q154 87 218 140T359 92"/><g fill="#caff52" stroke="none"><circle cx="77" cy="196" r="8"/><circle cx="218" cy="140" r="8"/><circle cx="359" cy="92" r="8"/></g></svg></section>
-<div id="filters" hidden><button id="general">General</button><label>Continente<select id="cont"></select></label><label>Región<select id="reg"></select></label><label>País<select id="pais"></select></label><label>Tipo de medio<select id="tipo"></select></label><p>Directorio internacional · Selección editorial por relevancia nacional y cobertura deportiva. El orden no indica audiencia.</p></div><aside><output></output><button id="sort" aria-pressed="false">Orden A–Z</button></aside><div id="grid"></div></main>
+<div id="filters" hidden><button id="general">General</button><label>Continente<select id="cont"></select></label><label>Región<select id="reg"></select></label><label>País<select id="pais"></select></label><label>Tipo de medio<select id="tipo"></select></label><p>Directorio internacional · Selección editorial por relevancia nacional y cobertura deportiva. El orden no indica audiencia.</p></div><div id="market" hidden><p id="explain"></p><button id="refresh">Actualizar lista</button><button id="watch" aria-pressed="false">Avisos en esta pestaña</button></div><aside><output></output><button id="sort" aria-pressed="false">Orden A–Z</button></aside><div id="grid"></div></main>
 <script>
 const categories=['Estadísticas deportivas','Noticias deportivas','Federaciones','Ligas deportivas','Noticias de fichajes','Top 50 últimos fichajes','Noticias por país']
 const sites=[
@@ -283,6 +290,74 @@ let [country,name,domain,type='D']=line.split('|')
 news.push([name,'https://'+domain,country.slice(0,2),'#dcf4ea',1,continent,region,country,types[type]])
 }
 sites.push(...news)
+const ledger='https://dailysports.net/stat/football/transfers/'
+for(const [n,url,m] of [
+['Dailysports · Movimientos',ledger,'DS'],
+['FootballTransfers · Confirmados','https://www.footballtransfers.com/en/transfers/confirmed','FT'],
+['BeSoccer · Fichajes','https://www.besoccer.com/transfers','BS'],
+['Transfermarkt · Últimos fichajes','https://www.transfermarkt.es/transfers/neuestetransfers/statistik','TM'],
+['Fichajes.com · Actualidad y rumores','https://www.fichajes.com/','FC'],
+['TransferFeed · Rumores','https://www.transferfeed.com/','TF'],
+['ESPN Colombia · Transferencias','https://www.espn.com.co/futbol/transferencias','ES'],
+['Football Transfer News · Acuerdos','https://www.football-transfer.news/done-deals','FN']
+])sites.push([n,url,m,'#d3f9dc',4])
+const seed=[["2026-12-15","Matheus Aurelio","Chapecoense AF","Tombense FC","End of loan"],["2026-12-15","Boban Dordevic","FK Bokelj","Petrovac","End of loan"],["2026-12-12","Preston Fearon","Forest Green","West Ham United Academy","End of loan"],["2026-12-11","Igor Radrezza","Clodiense","Luparense","Free Agent"],["2026-12-11","Rico Browne","Walsall","Forest Green","Transfer"],["2026-12-10","Josh Tobin","Farnham Town","Bromley","End of loan"],["2026-12-10","Jack Matthews","Plymouth Parkway","Truro City","End of loan"],["2026-12-10","Andrea Giovanni Auci","Pro Patria","Sasso Marconi","Loan"],["2026-12-10","Winston Ceesay","Gela","Licata","Free Agent"],["2026-12-10","Jeff King","York","Boreham Wood","Free Agent"],["2026-12-10","Ronan Maher","Walsall","Yeovil","Transfer"],["2026-12-09","Sam Lavelle","Hartlepool","Grimsby","End of loan"],["2026-12-09","Millar Matthews-Lewis","AFC Fylde","Burton","End of loan"],["2026-12-09","Winston Ceesay","Gela","Licata","Free Agent"],["2026-12-09","Francesco Parisi","Without Club","Brindisi","Transfer"],["2026-12-09","Rodolfo Moisés","Vibonese","Gelbison Cilento","Free Agent"],["2026-12-09","Bruno Costa","Without Club","Leixoes","Transfer"],["2026-12-08","Alessio Faella","Real Normanna","Gladiator","Free Agent"],["2026-12-07","Michael Craig","Harrogate Town","Leyton Orient","End of loan"],["2026-12-07","Ben Brookes","Sutton United","York","End of loan"],["2026-12-07","Noah Sylvestre","Standard Liege","SL 16 FC","Transfer"],["2026-12-06","Nicolas Firmino","Lexington SC","Colorado Springs Switchbacks FC","Free Agent"],["2026-12-06","Heui-Kyun Lee","Ulsan HD FC","Gimcheon Sangmu","Loan"],["2026-12-06","Federico Vazquez","Without Club","Virtus Francavilla","Transfer"],["2026-12-05","Luke Hutchinson","Harrogate Town","Bolton","End of loan"],["2026-12-05","Isaac England","AFC Telford United","Shrewsbury","End of loan"],["2026-12-04","Ryan Woods","Solihull Moors","Oldham","End of loan"],["2026-12-04","Tanasiy Kosovan","Gelbison Cilento","Nissa","Free Agent"],["2026-12-03","Hyun-Woo Kim","Gimcheon Sangmu","Daejeon Hana Citizen","End of loan"],["2026-12-03","Ryan Howley","Tamworth","Bristol Rovers","End of loan"],["2026-12-03","Dillon Addai","Walton and Hersham","Bromley","End of loan"],["2026-12-03","Belkacem Dali Amar","Orleans","SC Aubagne Air Bel","Free Agent"],["2026-12-03","Max Schreiber","Without Club","Fortuna Koeln","Transfer"],["2026-12-03","Roberto Convitto","Scafatese","AS Reggina 1914","Transfer"],["2026-12-03","David Edoardo Suazo","Without Club","ASD Monastir","Transfer"],["2026-12-03","Takumi Matsumura","JEF United Chiba","Gainare Tottori","Loan"],["2026-12-03","Álex Blesa","Without Club","CD Teruel","Transfer"],["2026-12-03","Oalex Anderson","Las Vegas Lights FC","El Paso Locomotive FC","Free Agent"],["2026-12-03","Giulio Giordani","Without Club","San Donato","Transfer"],["2026-12-03","Lorenzo Bardini","Bra","Pontedera","Free Agent"],["2026-12-02","Emanuele Di Santo","Monopoli","ASD Trastevere","Free Agent"],["2026-12-02","Filippo Nardi","Without Club","Forli","Transfer"],["2026-12-02","Cesar Obongo","Dijon","Orleans","Loan"],["2026-12-02","Antonio Granata","AZ Picerno","Gladiator","Free Agent"],["2026-12-02","Giuseppe La Monica","Nocerina","Taranto","Free Agent"],["2026-12-01","Arturo Ordonez","Lexington SC","Vibonese","Transfer"],["2026-12-01","Pablo","Paysandu","Vitoria","End of loan"],["2026-12-01","In-Kyun Kim","Gimcheon Sangmu","Daejeon Hana Citizen","End of loan"],["2026-12-01","Deok-Geun Lim","Gimcheon Sangmu","Daejeon Hana Citizen","End of loan"],["2026-12-01","Kyeong-Hyeon Min","Gimcheon Sangmu","Incheon United","End of loan"]]
+let deals=seed,notice='',watching=false,busy=false,seenDeals
+const keyDeal=r=>JSON.stringify(r.slice(0,4))
+try{seenDeals=JSON.parse(localStorage.rdSeen||'null')}catch{}
+function showMarket(){
+const top=cat===5
+$('#market').hidden=!(top||cat===4)
+order.hidden=top
+grid.classList.toggle('deals',top)
+if(!top&&cat!==4)return
+let fresh=seenDeals?deals.filter(r=>!seenDeals.includes(keyDeal(r))).length:0
+$('#explain').innerHTML=(top?'Movimientos publicados por <a href="'+ledger+'" target="_blank" rel="noopener">Dailysports</a> por fecha, incluidas cesiones y regresos. ':'Los portales pueden incluir rumores. Consulta el Top 50 para ver movimientos registrados. ')+'Consulta automática cada 3 horas. '+notice+(fresh?' · '+fresh+' nuevos desde tu última visita':'')
+$('#refresh').textContent=busy?'Consultando…':top?'Actualizar lista':'Ver Top 50'
+$('#refresh').disabled=busy&&top
+if(!top)return
+q.placeholder='Buscar jugador, club o movimiento'
+grid.replaceChildren()
+const types={'End of loan':'Fin de cesión','Loan':'Cesión','Free Agent':'Agente libre','Transfer':'Traspaso','Free transfer':'Libre'}
+for(let [i,row] of deals.entries()){
+let [d,n,a,b,k]=row
+if(a==='Without Club')a='Sin club'
+let kind=types[k]||k
+if(!clean([n,a,b,kind,d].join(' ')).includes(clean(q.value.trim())))continue
+let link=document.createElement('a')
+link.className='move';link.href=ledger;link.target='_blank';link.rel='noopener';link.title='Ver tabla de Dailysports'
+for(const [tag,val] of [['em',String(i+1).padStart(2,'0')],['time',d.split('-').reverse().join('/')],['div',n],['span',a+' → '+b],['em',kind+' ↗']]){
+let item=document.createElement(tag);item.textContent=val;link.append(item)}
+grid.append(link)
+}
+$('output').textContent=grid.childElementCount+' de '+deals.length+' movimientos'
+if(!grid.childElementCount)grid.textContent='No hay coincidencias.'
+}
+async function syncDeals(){
+if(busy)return
+busy=true;showMarket()
+try{
+const res=await fetch('https://raw.githubusercontent.com/lucas266i/rincon-deportivo/main/fichajes.json',{cache:'no-store',signal:AbortSignal.timeout(12000)})
+if(!res.ok)throw Error()
+let data=(await res.json()).rows
+if(!Array.isArray(data)||data.length<50||!data.every(x=>Array.isArray(x)&&x.length===5&&x.every(v=>typeof v==='string')))throw Error()
+let additions=data.filter(r=>!deals.some(t=>keyDeal(t)===keyDeal(r)))
+deals=data.slice(0,50)
+notice='Lista consultada a las '+new Date().toLocaleTimeString('es-CO',{timeZone:'America/Bogota',hour:'2-digit',minute:'2-digit'})+' (Bogotá).'
+if(watching&&additions.length){document.title='('+additions.length+') Nuevos fichajes';if(window.Notification&&Notification.permission==='granted')try{new Notification('Rincón Deportivo',{body:additions[0][1]+' → '+additions[0][3]})}catch{}}
+try{localStorage.rdSeen=JSON.stringify(deals.map(keyDeal));localStorage.rdDeals=JSON.stringify(deals)}catch{}
+}catch{notice='Sin conexión con la lista actualizada. Se muestra la copia guardada.'}
+busy=false;showMarket()
+}
+try{let cache=JSON.parse(localStorage.rdDeals);if(cache?.length===50&&cache[0][0]>=seed[0][0]&&cache.every(r=>Array.isArray(r)&&r.length===5&&r.every(v=>typeof v==='string')))deals=cache}catch{}
+$('#refresh').onclick=()=>{if(cat!==5)location.hash='top50';else syncDeals()}
+$('#watch').onclick=async function(){
+watching=!watching;this.setAttribute('aria-pressed',watching);this.textContent=watching?'Avisos activos en esta pestaña':'Avisos en esta pestaña'
+if(!watching)document.title='Rincón Deportivo'
+if(watching&&window.Notification&&Notification.permission==='default')try{await Notification.requestPermission()}catch{}
+}
+setInterval(()=>{if(watching||cat===5||cat===4)syncDeals()},900000)
+
 const controls=['#cont','#reg','#pais','#tipo'].map($)
 function matches(row,end=4){return controls.slice(0,end).every((f,i)=>!f.value||row[5+i]===f.value)}
 function resetFrom(start){
@@ -295,8 +370,8 @@ f.replaceChildren(new Option(['Todos','Todas','Todos','Todos'][i],''),...values.
 controls.forEach((f,i)=>f.onchange=()=>{resetFrom(i+1);render()})
 $('#general').onclick=()=>select(1)
 const clean=s=>s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'')
-function select(i){cat=i;resetFrom(0);if(i===6)az=false;q.value='';render()}
-categories.forEach((name,i)=>{let btn=document.createElement('button');btn.textContent=name;btn.onclick=()=>{history.replaceState(null,"",location.pathname+(i===1?"#noticias":i===6?"#paises":""));select(i)};$('nav').append(btn)})
+function select(i){cat=i;resetFrom(0);if(i===6)az=false;q.value='';render();if(i===4||i===5)syncDeals()}
+categories.forEach((name,i)=>{let btn=document.createElement('button');btn.textContent=name;btn.onclick=()=>{history.replaceState(null,"",location.pathname+(i===1?"#noticias":i===6?"#paises":i===4?'#fichajes':i===5?'#top50':''));select(i)};$('nav').append(btn)})
 fav.onclick=()=>select(cat===-1?0:-1)
 order.onclick=()=>{az=!az;render()}
 q.oninput=render
@@ -307,6 +382,7 @@ fav.setAttribute('aria-pressed',cat===-1);order.setAttribute('aria-pressed',az)
 const isNews=cat===1||cat===6
 $('#filters').hidden=!isNews
 q.placeholder=isNews?'Buscar medio, país o región':'Buscar por nombre o dominio'
+showMarket();if(cat===5)return
 let all=sites.filter(([n,u,m,c,k])=>cat===-1?saved.has(u):k===(isNews?1:cat))
 let rows=all.filter(r=>(!isNews||matches(r))&&clean([r[0],r[1],...r.slice(5)].join(' ')).includes(clean(q.value.trim())))
 if(cat===6&&!az)rows.sort((a,b)=>a[7].localeCompare(b[7],'es'))
@@ -337,7 +413,7 @@ b.textContent=yes?'★':'☆';b.setAttribute('aria-label','Favorito '+n);b.setAt
 b.onclick=()=>{yes?saved.delete(u):saved.add(u);try{localStorage.rdLinks=JSON.stringify([...saved])}catch{}render()}
 grid.append(el)
 }}
-function route(){select(location.hash==='#noticias'?1:location.hash==='#paises'?6:0)}
+function route(){select(location.hash==='#noticias'?1:location.hash==='#paises'?6:location.hash==='#fichajes'?4:location.hash==='#top50'?5:0)}
 window.onhashchange=route
 route()
 </script></html>
