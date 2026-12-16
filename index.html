@@ -17,13 +17,14 @@ article a{min-width:0;overflow-wrap:anywhere}
 .move{display:grid;grid-template-columns:40px 100px 1fr 1.6fr 150px;gap:14px;align-items:center;background:white;border-bottom:1px solid #dae2df;padding:16px 12px;font-size:14px}
 .move:hover{background:#edf9e0}.move time{color:#526860}.move em{color:#16604b;font-style:normal;font-weight:600}.move span{color:#274238}
 @media(max-width:800px){.move{grid-template-columns:34px 1fr auto;gap:7px}.move time{grid-column:3;grid-row:1}.move span,.move em{grid-column:2/4}.move strong{margin:0}}
+#submenu:not([hidden]){display:flex;gap:7px;flex-wrap:wrap;margin-top:20px}#submenu button{font-size:13px;padding:10px 12px}#competition:not([hidden]){max-width:380px;margin-top:16px}.headline{display:block;padding:18px;background:white;border-bottom:1px solid #d5e2de;font-weight:650;line-height:1.45}.headline time{display:block;font-size:13px;color:#12644d;margin-bottom:5px}.headline:hover{background:#edf9e0} [hidden]{display:none!important}
 </style>
 <header><div><b>RD</b> Rincón Deportivo</div><button id="fav" aria-pressed="false">☆ Favoritos</button></header>
 <main><nav></nav><section><div><small>DIRECTORIO DEPORTIVO</small><h1></h1><input type="search" aria-label="Buscar en esta sección" placeholder="Buscar por nombre o dominio"></div>
 <svg viewBox="0 0 440 280" fill="none" stroke="#a3dfae" stroke-width="2" aria-hidden="true"><rect x="10" y="10" width="420" height="260"/><path d="M220 10V270M10 65H80V215H10M430 65H360V215H430M10 105H36V175H10M430 105H404V175H430"/><circle cx="220" cy="140" r="40"/><path stroke="#cef85f" stroke-dasharray="6 6" stroke-width="3" d="M77 196Q154 87 218 140T359 92"/><g fill="#caff52" stroke="none"><circle cx="77" cy="196" r="8"/><circle cx="218" cy="140" r="8"/><circle cx="359" cy="92" r="8"/></g></svg></section>
-<div id="filters" hidden><button id="general">General</button><label>Continente<select id="cont"></select></label><label>Región<select id="reg"></select></label><label>País<select id="pais"></select></label><label>Tipo de medio<select id="tipo"></select></label><p>Directorio internacional · Selección editorial por relevancia nacional y cobertura deportiva. El orden no indica audiencia.</p></div><div id="market" hidden><p id="explain"></p><button id="refresh">Actualizar lista</button><button id="watch" aria-pressed="false">Avisos en esta pestaña</button></div><aside><output></output><button id="sort" aria-pressed="false">Orden A–Z</button></aside><div id="grid"></div></main>
+<div id="filters" hidden><button id="general">General</button><label>Continente<select id="cont"></select></label><label>Región<select id="reg"></select></label><label>País<select id="pais"></select></label><label>Tipo de medio<select id="tipo"></select></label><p>Directorio internacional · Selección editorial por relevancia nacional y cobertura deportiva. El orden no indica audiencia.</p></div><div id="submenu" hidden></div><select id="competition" aria-label="País y liga" hidden></select><div id="market" hidden><p id="explain"></p><button id="refresh">Actualizar lista</button><button id="watch" aria-pressed="false">Avisos en esta pestaña</button></div><aside><output></output><button id="sort" aria-pressed="false">Orden A–Z</button></aside><div id="grid"></div></main>
 <script>
-const categories=['Estadísticas deportivas','Noticias deportivas','Federaciones','Ligas deportivas','Noticias de fichajes','Top 50 últimos fichajes','Noticias por país']
+const categories=['Estadísticas deportivas','Noticias deportivas','Federaciones','Ligas deportivas','Mercado de fichajes','Top 50 últimos fichajes','Noticias por país']
 const sites=[
 ['ZunoScore','https://zunoscore.com/es/','ZS','#d3f9dc',0],
 ['SokkerPro','https://www.sokkerpro.com/','SP','#dceaff',0],
@@ -290,14 +291,97 @@ let [country,name,domain,type='D']=line.split('|')
 news.push([name,'https://'+domain,country.slice(0,2),'#dcf4ea',1,continent,region,country,types[type]])
 }
 sites.push(...news)
+const sections={fichajes:'Portales',confirmados:'Fichajes confirmados',negociaciones:'Negociaciones avanzadas',rumores:'Rumores e intereses',renovaciones:'Renovaciones',salidas:'Salidas y jugadores libres',cesiones:'Préstamos y cesiones',ligas:'País y liga',top50:'Top 50 mundial',costosos:'Top 50 más costosos',nacional:'Colombia · Nacional',exterior:'Colombianos en el exterior'}
+const leagues={nacional:'Colombia · Liga BetPlay',argentina:'Argentina · Liga Profesional',brasil:'Brasil · Brasileirão',mexico:'México · Liga MX',usa:'Estados Unidos · MLS',espana:'España · LaLiga',inglaterra:'Inglaterra · Premier League',italia:'Italia · Serie A',alemania:'Alemania · Bundesliga',francia:'Francia · Ligue 1',portugal:'Portugal · Liga Portugal'}
+const amounts=[["2017","Neymar","Barcelona","Paris Saint-Germain",222],["2017","Kylian Mbappé","Monaco","Paris Saint-Germain",180],["2026","Enzo Fernández","Chelsea","Manchester City",145.8],["2025","Alexander Isak","Newcastle United","Liverpool",144.5],["2026","Morgan Rogers","Aston Villa","Chelsea",137.3],["2026","Elliot Anderson","Nottingham Forest","Manchester City",135.5],["2019","João Félix","Benfica","Atlético Madrid",126],["2026","Yan Diomande","RB Leipzig","Real Madrid",125],["2026","Bradley Barcola","Paris Saint-Germain","Liverpool",125],["2023","Enzo Fernández","Benfica","Chelsea",121],["2019","Antoine Griezmann","Atlético Madrid","Barcelona",120],["2018","Philippe Coutinho","Liverpool","Barcelona",118.4],["2021","Jack Grealish","Aston Villa","Manchester City",117.7],["2025","Florian Wirtz","Bayer Leverkusen","Liverpool",117.5],["2023","Declan Rice","West Ham United","Arsenal",116.5],["2023","Moisés Caicedo","Brighton & Hove Albion","Chelsea",116.3],["2021","Romelu Lukaku","Inter Milan","Chelsea",115],["2026","Sandro Tonali","Newcastle United","Tottenham Hotspur",108.1],["2017","Ousmane Dembélé","Borussia Dortmund","Barcelona",105],["2016","Paul Pogba","Juventus","Manchester United",105],["2023","Jude Bellingham","Borussia Dortmund","Real Madrid",103],["2019","Eden Hazard","Chelsea","Real Madrid",100],["2018","Cristiano Ronaldo","Real Madrid","Juventus",100],["2023","Harry Kane","Tottenham Hotspur","Bayern Munich",100],["2013","Gareth Bale","Tottenham Hotspur","Real Madrid",100],["2026","Mateus Fernandes","West Ham United","Tottenham Hotspur",99.3],["2026","Ayyoub Bouaddi","Lille","Manchester City",95],["2022","Antony","Ajax","Manchester United",95],["2009","Cristiano Ronaldo","Manchester United","Real Madrid",94],["2023","Neymar","Paris Saint-Germain","Al-Hilal",90],["2023","Joško Gvardiol","RB Leipzig","Manchester City",90],["2016","Gonzalo Higuaín","Napoli","Juventus",90],["2026","Sávio","Manchester City","Tottenham Hotspur",87.7],["2026","Bruno Guimarães","Newcastle United","Arsenal",87.5],["2019","Harry Maguire","Leicester City","Manchester United",86.6],["2021","Jadon Sancho","Borussia Dortmund","Manchester United",85],["2017","Romelu Lukaku","Everton","Manchester United",84.8],["2018","Virgil van Dijk","Southampton","Liverpool",84.4],["2014","Luis Suárez","Liverpool","Barcelona",82.3],["2022","Wesley Fofana","Leicester City","Chelsea",80.9],["2019","Romelu Lukaku","Manchester United","Inter Milan",80],["2019","Nicolas Pépé","Lille","Arsenal",80],["2018","Kepa Arrizabalaga","Athletic Bilbao","Chelsea",80],["2025","Hugo Ekitike","Eintracht Frankfurt","Liverpool",80],["2022","Aurélien Tchouaméni","Monaco","Real Madrid",80],["2019","Lucas Hernandez","Atlético Madrid","Bayern Munich",80],["2014","James Rodríguez","Monaco","Real Madrid",80],["2001","Zinedine Zidane","Juventus","Real Madrid",77.5],["2025","Jhon Durán","Aston Villa","Al-Nassr",77],["2025","Benjamin Šeško","RB Leipzig","Manchester United",76.5]]
+const rankUrl='https://en.wikipedia.org/wiki/List_of_most_expensive_association_football_transfers'
+let panel='fichajes',press={},pressBusy=false,pressError=false
+const menu=$('#submenu'),competition=$('#competition')
+for(let [key,name] of Object.entries(sections)){
+let btn=document.createElement('button');btn.textContent=name;btn.dataset.page=key;btn.onclick=()=>{location.hash=key};menu.append(btn)
+}
+for(let [key,name] of Object.entries(leagues))competition.add(new Option(name,key))
+competition.onchange=()=>{q.value='';render()}
+function feedRows(){
+let key=panel==='ligas'?competition.value:panel
+let topics=key==='exterior'?['exterior','exterior2','exterior3','exterior4']:[key]
+let rows=topics.flatMap(k=>press[k]||[]).sort((a,b)=>b[0].localeCompare(a[0]))
+let used=new Set(),counts={}
+const colombian=/kevin viveros|james rodriguez|jhon duran|luis diaz|jhon arias|richard rios|daniel munoz|yaser asprilla|davinson sanchez|miguel borja|jefferson lerma|jhon lucumi|luis sinisterra|santiago arias|willer ditta|jhoan hernandez|juan fernando quintero|carlos cuesta|gustavo puerta|kevin mier|camilo duran|jhon cordoba|rafael santos borre|juan cuadrado|colombian[oa]s?/
+
+return rows.filter(row=>{
+let name=clean(row[1])
+if(used.has(name)||!/^https:\/\//.test(row[3]))return false
+if(key==='exterior'){
+const player=name.match(colombian)?.[0]
+if(!player||/excompanero|valor de mercado|equipo del fpc|cotizacion|premio/.test(name))return false
+counts[player]=(counts[player]||0)+1
+if(counts[player]>2)return false
+}
+used.add(name);return true
+})
+}
+async function loadPress(){
+if(pressBusy)return
+pressBusy=true
+try{
+let res=await fetch('https://raw.githubusercontent.com/lucas266i/rincon-deportivo/main/mercado.json',{cache:'no-store',signal:AbortSignal.timeout(14000)})
+if(!res.ok)throw Error()
+let data=await res.json()
+if(!data.nacional||!data.exterior)throw Error()
+if(watching&&Object.keys(press).length){
+let changes=['nacional','exterior','exterior2','exterior3','exterior4'].flatMap(k=>(data[k]||[]).filter(r=>!(press[k]||[]).some(t=>t[1]===r[1])))
+if(changes.length){
+document.title='Novedades de Colombia · Rincón Deportivo'
+if(window.Notification&&Notification.permission==='granted')try{new Notification('Mercado colombiano',{body:changes[0][1]})}catch{}
+}}
+press=data;pressError=false
+try{localStorage.rdPress=JSON.stringify(data)}catch{}
+}catch{pressError=true}
+pressBusy=false
+if(cat===4)render()
+}
+try{press=JSON.parse(localStorage.rdPress||'{}')}catch{}
+setInterval(()=>{if(watching||cat===4)loadPress()},900000)
+function drawSection(){
+const active=cat===4||cat===5
+menu.hidden=!active
+competition.hidden=!active||panel!=='ligas'
+for(let b of menu.children)b.setAttribute('aria-pressed',b.dataset.page===panel)
+if(!active)return false
+if(cat===5||panel==='fichajes')return false
+const price=panel==='costosos',confirmed=panel==='confirmados'
+$('#market').hidden=false;order.hidden=true;grid.classList.add('deals');grid.replaceChildren()
+$('h1').textContent=sections[panel]
+q.placeholder=price||confirmed?'Buscar por jugador o club':'Buscar titular o medio'
+$('#refresh').hidden=price;$('#refresh').disabled=confirmed?busy:pressBusy
+$('#refresh').textContent=(!confirmed&&pressBusy)?'Consultando…':'Actualizar'
+$('#explain').textContent=price?'Fútbol masculino · Importes históricos en millones de euros, sin ajuste por inflación. Corte del 16/12/2026. Fuente: ':confirmed?'Traspasos y agentes libres registrados por Dailysports entre los últimos 50 movimientos. '+notice:'Titulares seleccionados por palabras clave cada 3 horas. Consulta la noticia para verificar el estado y la liga. '+(pressError?'No se pudo actualizar. Se conserva la última copia disponible.':'')
+if(price){let ref=document.createElement('a');ref.href=rankUrl;ref.target='_blank';ref.rel='noopener';ref.textContent='Wikipedia y referencias de cada operación';$('#explain').append(ref)}
+let rows=price?amounts:confirmed?deals.filter(r=>['Transfer','Free Agent','Free transfer'].includes(r[4])):feedRows()
+for(let [i,r] of rows.entries()){
+if(!clean(r.slice(0,price||confirmed?5:3).join(' ')).includes(clean(q.value.trim())))continue
+let a=document.createElement('a');a.href=price?rankUrl:confirmed?ledger:r[3];a.target='_blank';a.rel='noopener';a.className=price||confirmed?'move':'headline'
+let fields=price||confirmed?[['em',i+1],['time',price?r[0]:r[0].split('-').reverse().join('/')],['div',r[1]],['span',(r[2]==='Without Club'?'Sin club':r[2])+' → '+r[3]],['em',price?r[4].toLocaleString('es-CO')+' M €':r[4]==='Transfer'?'Traspaso':'Libre']]:[['time',new Date(r[0]).toLocaleDateString('es-CO',{timeZone:'America/Bogota'})+' · '+r[2]],['div',r[1]+' ↗']]
+for(let [tag,value] of fields){let e=document.createElement(tag);e.textContent=value;a.append(e)}
+grid.append(a)
+}
+$('output').textContent=grid.childElementCount+' de '+rows.length+(price||confirmed?' movimientos':' noticias')
+if(!grid.childElementCount)grid.textContent=pressBusy&&!rows.length?'Consultando noticias…':rows.length?'Sin coincidencias.':'Sin noticias disponibles para esta selección.'
+return true
+}
 const ledger='https://dailysports.net/stat/football/transfers/'
 for(const [n,url,m] of [
+['Fabrizio Romano · @FabrizioRomano en X','https://x.com/FabrizioRomano','FR'],
+['Mundo Deportivo · Fichajes','https://www.mundodeportivo.com/futbol/fichajes','MD'],
+['Olé · Argentina 2027','https://www.ole.com.ar/futbol-primera/ligaprofesional-mercadodepases-futbolargentino-2027-transferencia-ole-rumores-clubes-pase-movimientos_0_L5jnb5Q24c.html','OL'],
+['Lance! · Brasil 15/12/2026','https://www.lance.com.br/futebol-nacional/mercado-da-bola-saiba-as-principais-movimentacoes-desta-terca-15-12.html','LA'],
+['Fichajes.net · Noticias y rumores','https://www.fichajes.net/','FN'],
 ['Dailysports · Movimientos',ledger,'DS'],
 ['Marca · Mercado de fichajes (España)','https://www.marca.com/futbol/mercado-fichajes.html','MA'],
 ['FootballTransfers · Confirmados','https://www.footballtransfers.com/en/transfers/confirmed','FT'],
 ['BeSoccer · Fichajes','https://www.besoccer.com/transfers','BS'],
 ['Transfermarkt · Últimos fichajes','https://www.transfermarkt.es/transfers/neuestetransfers/statistik','TM'],
-['Fichajes.net · Noticias y rumores','https://www.fichajes.net/','FN'],
 ['Fichajes.com · Actualidad y rumores','https://www.fichajes.com/','FC'],
 ['TransferFeed · Rumores','https://www.transferfeed.com/','TF'],
 ['ESPN Colombia · Transferencias','https://www.espn.com.co/futbol/transferencias','ES'],
@@ -308,6 +392,8 @@ let deals=seed,notice='',watching=false,busy=false,seenDeals
 const keyDeal=r=>JSON.stringify(r.slice(0,4))
 try{seenDeals=JSON.parse(localStorage.rdSeen||'null')}catch{}
 function showMarket(){
+if(cat===4&&panel!=='fichajes')return drawSection()
+$('#refresh').hidden=false
 const top=cat===5
 $('#market').hidden=!(top||cat===4)
 order.hidden=top
@@ -352,7 +438,7 @@ try{localStorage.rdSeen=JSON.stringify(deals.map(keyDeal));localStorage.rdDeals=
 busy=false;showMarket()
 }
 try{let cache=JSON.parse(localStorage.rdDeals);if(cache?.length===50&&cache[0][0]>=seed[0][0]&&cache.every(r=>Array.isArray(r)&&r.length===5&&r.every(v=>typeof v==='string')))deals=cache}catch{}
-$('#refresh').onclick=()=>{if(cat!==5)location.hash='top50';else syncDeals()}
+$('#refresh').onclick=()=>{if(cat===5||panel==='confirmados')syncDeals();else if(panel==='fichajes')location.hash='top50';else{loadPress();drawSection()}}
 $('#watch').onclick=async function(){
 watching=!watching;this.setAttribute('aria-pressed',watching);this.textContent=watching?'Avisos activos en esta pestaña':'Avisos en esta pestaña'
 if(!watching)document.title='Rincón Deportivo'
@@ -372,7 +458,7 @@ f.replaceChildren(new Option(['Todos','Todas','Todos','Todos'][i],''),...values.
 controls.forEach((f,i)=>f.onchange=()=>{resetFrom(i+1);render()})
 $('#general').onclick=()=>select(1)
 const clean=s=>s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'')
-function select(i){cat=i;resetFrom(0);if(i===6)az=false;q.value='';render();if(i===4||i===5)syncDeals()}
+function select(i){cat=i;panel=i===5?'top50':i===4&&Object.hasOwn(sections,location.hash.slice(1))?location.hash.slice(1):'fichajes';resetFrom(0);if(i===6)az=false;q.value='';render();if(i===4||i===5)syncDeals();if(i===4)loadPress()}
 categories.forEach((name,i)=>{let btn=document.createElement('button');btn.textContent=name;btn.onclick=()=>{history.replaceState(null,"",location.pathname+(i===1?"#noticias":i===6?"#paises":i===4?'#fichajes':i===5?'#top50':''));select(i)};$('nav').append(btn)})
 fav.onclick=()=>select(cat===-1?0:-1)
 order.onclick=()=>{az=!az;render()}
@@ -384,6 +470,7 @@ fav.setAttribute('aria-pressed',cat===-1);order.setAttribute('aria-pressed',az)
 const isNews=cat===1||cat===6
 $('#filters').hidden=!isNews
 q.placeholder=isNews?'Buscar medio, país o región':'Buscar por nombre o dominio'
+if(drawSection())return
 showMarket();if(cat===5)return
 let all=sites.filter(([n,u,m,c,k])=>cat===-1?saved.has(u):k===(isNews?1:cat))
 let rows=all.filter(r=>(!isNews||matches(r))&&clean([r[0],r[1],...r.slice(5)].join(' ')).includes(clean(q.value.trim())))
@@ -415,7 +502,7 @@ b.textContent=yes?'★':'☆';b.setAttribute('aria-label','Favorito '+n);b.setAt
 b.onclick=()=>{yes?saved.delete(u):saved.add(u);try{localStorage.rdLinks=JSON.stringify([...saved])}catch{}render()}
 grid.append(el)
 }}
-function route(){select(location.hash==='#noticias'?1:location.hash==='#paises'?6:location.hash==='#fichajes'?4:location.hash==='#top50'?5:0)}
+function route(){select(location.hash==='#noticias'?1:location.hash==='#paises'?6:location.hash==='#fichajes'?4:location.hash==='#top50'?5:Object.hasOwn(sections,location.hash.slice(1))?4:0)}
 window.onhashchange=route
 route()
 </script></html>
