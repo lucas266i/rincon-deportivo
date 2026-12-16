@@ -24,7 +24,7 @@ old=json.loads(path.read_text())['rows'] if path.exists() else []
 seen=set()
 output=[]
 for r in sorted(rows+old,key=lambda row:row[0],reverse=True):
-    key=tuple(x.casefold() for x in r[:2])
+    key=tuple(x.casefold() for x in r[1:4])
     if key in seen: continue
     seen.add(key)
     output.append(r)
