@@ -291,6 +291,7 @@ let [country,name,domain,type='D']=line.split('|')
 news.push([name,'https://'+domain,country.slice(0,2),'#dcf4ea',1,continent,region,country,types[type]])
 }
 sites.push(...news)
+sites.push(...[["Fabrizio Romano","https://x.com/FabrizioRomano","FR","#dceaff",4],["TransferFeed en español","https://www.transferfeed.com/es","TR","#dcf4ea",4],["SPORT · Mercado de fichajes","https://www.sport.es/es/mercado-fichajes/","SP","#dcf4ea",4],["AS · Mercado de fichajes","https://as.com/noticias/mercado-fichajes/","AS","#dcf4ea",4],["Estadio Deportivo · Fichajes","https://www.estadiodeportivo.com/futbol/fichajes/","ES","#dcf4ea",4],["FotMob · Fichajes","https://www.fotmob.com/es/transfers","FO","#dcf4ea",4],["Sports Illustrated · Fichajes","https://www.si.com/es-us/futbol/fichajes","SP","#dcf4ea",4],["Flashscore Colombia · Mercado de fichajes","https://www.flashscore.co/noticias/mercado-de-fichajes/","FL","#dcf4ea",4],["LaLiga EA Sports · Fichajes","https://www.laliga.com/fichajes/laliga-easports","LA","#dcf4ea",4],["Calciomercato.com · Fichajes","https://www.calciomercato.com/","CA","#dcf4ea",4],["Calciomercato.it · Fichajes","https://www.calciomercato.it/","CA","#dcf4ea",4],["SportMediaset · Fichajes","https://www.sportmediaset.mediaset.it/mercato/","SP","#dcf4ea",4],["TuttoMercatoWeb · Fichajes","https://www.tuttomercatoweb.com/","TU","#dcf4ea",4],["La Gazzetta dello Sport · Fichajes","https://www.gazzetta.it/Calciomercato/","LA","#dcf4ea",4],["GOAL Italia · Fichajes","https://www.goal.com/it","GO","#dcf4ea",4],["Sky Sport Italia · Fichajes","https://sport.sky.it/calciomercato","SK","#dcf4ea",4],["Eurosport Italia · Fichajes","https://www.eurosport.it/calcio/calciomercato/","EU","#dcf4ea",4],["CalcioNews24 · Fichajes","https://www.calcionews24.com/calciomercato/","CA","#dcf4ea",4],["Fichajes.net · Fichajes","https://www.fichajes.net/","FI","#dcf4ea",4]])
 const sections={fichajes:'Mercado de fichajes · Fuentes',confirmados:'Fichajes confirmados',negociaciones:'Negociaciones avanzadas',rumores:'Rumores e intereses',renovaciones:'Renovaciones',salidas:'Salidas y jugadores libres',cesiones:'Préstamos y cesiones',ligas:'País y liga',top50:'Top 50 mundial',costosos:'Top 50 más costosos',nacional:'Colombia · Nacional',exterior:'Colombianos en el exterior'}
 const leagues={nacional:'Colombia · Liga BetPlay',argentina:'Argentina · Liga Profesional',brasil:'Brasil · Brasileirão',mexico:'México · Liga MX',usa:'Estados Unidos · MLS',espana:'España · LaLiga',inglaterra:'Inglaterra · Premier League',italia:'Italia · Serie A',alemania:'Alemania · Bundesliga',francia:'Francia · Ligue 1',portugal:'Portugal · Liga Portugal'}
 const amounts=[["2017","Neymar","Barcelona","Paris Saint-Germain",222],["2017","Kylian Mbappé","Monaco","Paris Saint-Germain",180],["2026","Enzo Fernández","Chelsea","Manchester City",145.8],["2025","Alexander Isak","Newcastle United","Liverpool",144.5],["2026","Morgan Rogers","Aston Villa","Chelsea",137.3],["2026","Elliot Anderson","Nottingham Forest","Manchester City",135.5],["2019","João Félix","Benfica","Atlético Madrid",126],["2026","Yan Diomande","RB Leipzig","Real Madrid",125],["2026","Bradley Barcola","Paris Saint-Germain","Liverpool",125],["2023","Enzo Fernández","Benfica","Chelsea",121],["2019","Antoine Griezmann","Atlético Madrid","Barcelona",120],["2018","Philippe Coutinho","Liverpool","Barcelona",118.4],["2021","Jack Grealish","Aston Villa","Manchester City",117.7],["2025","Florian Wirtz","Bayer Leverkusen","Liverpool",117.5],["2023","Declan Rice","West Ham United","Arsenal",116.5],["2023","Moisés Caicedo","Brighton & Hove Albion","Chelsea",116.3],["2021","Romelu Lukaku","Inter Milan","Chelsea",115],["2026","Sandro Tonali","Newcastle United","Tottenham Hotspur",108.1],["2017","Ousmane Dembélé","Borussia Dortmund","Barcelona",105],["2016","Paul Pogba","Juventus","Manchester United",105],["2023","Jude Bellingham","Borussia Dortmund","Real Madrid",103],["2019","Eden Hazard","Chelsea","Real Madrid",100],["2018","Cristiano Ronaldo","Real Madrid","Juventus",100],["2023","Harry Kane","Tottenham Hotspur","Bayern Munich",100],["2013","Gareth Bale","Tottenham Hotspur","Real Madrid",100],["2026","Mateus Fernandes","West Ham United","Tottenham Hotspur",99.3],["2026","Ayyoub Bouaddi","Lille","Manchester City",95],["2022","Antony","Ajax","Manchester United",95],["2009","Cristiano Ronaldo","Manchester United","Real Madrid",94],["2023","Neymar","Paris Saint-Germain","Al-Hilal",90],["2023","Joško Gvardiol","RB Leipzig","Manchester City",90],["2016","Gonzalo Higuaín","Napoli","Juventus",90],["2026","Sávio","Manchester City","Tottenham Hotspur",87.7],["2026","Bruno Guimarães","Newcastle United","Arsenal",87.5],["2019","Harry Maguire","Leicester City","Manchester United",86.6],["2021","Jadon Sancho","Borussia Dortmund","Manchester United",85],["2017","Romelu Lukaku","Everton","Manchester United",84.8],["2018","Virgil van Dijk","Southampton","Liverpool",84.4],["2014","Luis Suárez","Liverpool","Barcelona",82.3],["2022","Wesley Fofana","Leicester City","Chelsea",80.9],["2019","Romelu Lukaku","Manchester United","Inter Milan",80],["2019","Nicolas Pépé","Lille","Arsenal",80],["2018","Kepa Arrizabalaga","Athletic Bilbao","Chelsea",80],["2025","Hugo Ekitike","Eintracht Frankfurt","Liverpool",80],["2022","Aurélien Tchouaméni","Monaco","Real Madrid",80],["2019","Lucas Hernandez","Atlético Madrid","Bayern Munich",80],["2014","James Rodríguez","Monaco","Real Madrid",80],["2001","Zinedine Zidane","Juventus","Real Madrid",77.5],["2025","Jhon Durán","Aston Villa","Al-Nassr",77],["2025","Benjamin Šeško","RB Leipzig","Manchester United",76.5]]
@@ -324,11 +325,11 @@ let label=document.createElement('time');label.textContent=copy
 let name=document.createElement('div');name.textContent=title+' ↗';card.append(label,name);grid.append(card)
 }
 function drawSection(){
-const active=cat===4||cat===5
+const active=false
 menu.hidden=!active
 competition.hidden=!active||panel!=='ligas'
 for(let b of menu.children)b.setAttribute('aria-pressed',b.dataset.page===panel)
-$('#timeline').hidden=cat!==4||panel!=='fichajes'
+$('#timeline').hidden=true
 $('#watch').hidden=cat!==5
 if(!active||cat===5)return false
 $('#market').hidden=false;order.hidden=true;grid.classList.add('deals');grid.replaceChildren()
@@ -387,13 +388,13 @@ let deals=seed,notice='',watching=false,busy=false,seenDeals
 const keyDeal=r=>JSON.stringify(r.slice(0,4))
 try{seenDeals=JSON.parse(localStorage.rdSeen||'null')}catch{}
 function showMarket(){
-if(cat===4)return drawSection()
+
 $('#refresh').hidden=false
 const top=cat===5
-$('#market').hidden=!(top||cat===4)
+$('#market').hidden=!top
 order.hidden=top
 grid.classList.toggle('deals',top)
-if(!top&&cat!==4)return
+if(!top)return
 let fresh=seenDeals?deals.filter(r=>!seenDeals.includes(keyDeal(r))).length:0
 $('#explain').innerHTML=(top?'Movimientos publicados por <a href="'+ledger+'" target="_blank" rel="noopener">Dailysports</a> por fecha, incluidas cesiones y regresos. ':'Los portales pueden incluir rumores. Consulta el Top 50 para ver movimientos registrados. ')+'Consulta automática cada 3 horas. '+notice+(fresh?' · '+fresh+' nuevos desde tu última visita':'')
 $('#refresh').textContent=busy?'Consultando…':top?'Actualizar lista':'Ver Top 50'
@@ -453,7 +454,7 @@ f.replaceChildren(new Option(['Todos','Todas','Todos','Todos'][i],''),...values.
 controls.forEach((f,i)=>f.onchange=()=>{resetFrom(i+1);render()})
 $('#general').onclick=()=>select(1)
 const clean=s=>s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'')
-function select(i){cat=i;panel=i===5?'top50':i===4&&Object.hasOwn(sections,location.hash.slice(1))?location.hash.slice(1):'fichajes';resetFrom(0);if(i===6)az=false;q.value='';render();if(i===5)syncDeals();}
+function select(i){cat=i;panel=i===5?'top50':'fichajes';resetFrom(0);if(i===6)az=false;q.value='';render();if(i===5)syncDeals();}
 categories.forEach((name,i)=>{let btn=document.createElement('button');btn.textContent=name;btn.onclick=()=>{history.replaceState(null,"",location.pathname+(i===1?"#noticias":i===6?"#paises":i===4?'#fichajes':i===5?'#top50':''));select(i)};$('nav').append(btn)})
 fav.onclick=()=>select(cat===-1?0:-1)
 order.onclick=()=>{az=!az;render()}
@@ -503,7 +504,7 @@ let link=document.createElement('a');link.className='twitter-timeline';link.href
 $('#posts').append(link)
 let src=document.createElement('script');src.src='https://platform.twitter.com/widgets.js';src.async=true;document.body.append(src)
 }
-q.addEventListener('keydown',e=>{if(e.key==='Enter'&&cat===4&&panel!=='costosos')grid.querySelector('a')?.click()})
+
 try{localStorage.removeItem('rdPress')}catch{}
 function route(){select(location.hash==='#noticias'?1:location.hash==='#paises'?6:location.hash==='#fichajes'?4:location.hash==='#top50'?5:Object.hasOwn(sections,location.hash.slice(1))?4:0)}
 window.onhashchange=route
