@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="es"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Rincón Deportivo</title>
+<html lang="es"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>BALONEXIA | Conectamos el planeta fútbol</title>
 <style>
 *{box-sizing:border-box}body{margin:0;background:#f4f6f5;color:#112a29;font:16px system-ui}main,header{width:min(1140px,92%);margin:auto}header,section,article,aside{display:flex;align-items:center;justify-content:space-between;gap:12px}header{padding:24px 0;font-weight:900;font-style:italic;font-size:22px;letter-spacing:-1px}b{display:inline-block;background:#bafb50;padding:6px 10px;transform:skew(-9deg);margin-right:9px;color:#102829}button,input{font:600 14px system-ui;border:1px solid #ccd7d4;background:white;color:inherit;padding:12px 16px;border-radius:10px;cursor:pointer}nav{display:flex;gap:7px;flex-wrap:wrap;margin:0 0 24px}nav button{background:transparent;border:none;padding:10px}button:hover,[aria-pressed=true]{background:#103c36;color:white}section{background:linear-gradient(105deg,#082522,#125346);color:white;border-radius:20px;padding:clamp(22px,4vw,52px);position:relative;overflow:hidden}svg{position:absolute;right:-55px;width:44%;transform:rotate(-17deg);opacity:.55}section div{z-index:1}small{color:#bafb50;letter-spacing:3px;font-weight:700;font-size:11px}h1{font-size:clamp(32px,4vw,56px);letter-spacing:-.05em;margin:10px 0 23px;line-height:1.05}input{width:min(460px,75vw);cursor:text;color:#112a29}aside{margin:28px 0 15px;font-size:14px;color:#50635e}#grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(315px,100%),1fr));gap:16px;margin-bottom:44px}article{background:white;border:1px solid #dae2df;border-radius:15px;padding:22px;align-items:flex-start}article:hover{border-color:#689886}article button{padding:4px 9px;font-size:20px}a{flex:1;color:inherit;text-decoration:none}i{display:grid;place-items:center;width:46px;height:46px;border-radius:13px;font-weight:900;letter-spacing:-1px}h2{margin:16px 0 4px;font-size:21px}span{color:#61736f;font-size:14px}strong{display:block;margin-top:20px;color:#086e52;font-size:14px}@media(max-width:650px){svg{opacity:.17;width:80%}header{font-size:17px}header button{padding:9px}nav{gap:1px}nav button{font-size:13px;padding:8px}}
 i img{width:42px;height:42px;object-fit:contain;border-radius:9px}i:has(img){background:white!important;box-shadow:0 0 0 1px #dce6e4}
@@ -31,8 +31,8 @@ article h2{font-size:19px;line-height:1.25}article em{font-size:11px;text-transf
 .viral-card{display:block;border-top:4px solid #19865e}.viral-card small{color:#08714d;letter-spacing:1px}.viral-card h2{font-size:20px;line-height:1.35}.viral-card span{display:block;margin-top:12px}.viral-card strong{font-size:12px}
 @media(prefers-reduced-motion:reduce){article,.viral-card{transition:none}}
 </style>
-<header><div><b>RD</b> Rincón Deportivo</div><button id="fav" aria-pressed="false">☆ Favoritos</button></header>
-<main><nav></nav><section><div><small>FÚTBOL MUNDIAL · NOTICIAS · VÍDEOS</small><h1></h1><input type="search" aria-label="Buscar en esta sección" placeholder="Buscar por nombre o dominio"></div>
+<header><div><b>BX</b> BALONEXIA <span style="display:block;font-size:12px;font-style:normal;letter-spacing:.2px;margin-top:6px">Conectamos el planeta fútbol.</span></div><button id="fav" aria-pressed="false">☆ Favoritos</button></header>
+<main><nav></nav><section><div><small>CONECTAMOS EL PLANETA FÚTBOL</small><h1></h1><input type="search" aria-label="Buscar en esta sección" placeholder="Buscar por nombre o dominio"></div>
 <svg viewBox="0 0 440 280" fill="none" stroke="#a3dfae" stroke-width="2" aria-hidden="true"><rect x="10" y="10" width="420" height="260"/><path d="M220 10V270M10 65H80V215H10M430 65H360V215H430M10 105H36V175H10M430 105H404V175H430"/><circle cx="220" cy="140" r="40"/><path stroke="#cef85f" stroke-dasharray="6 6" stroke-width="3" d="M77 196Q154 87 218 140T359 92"/><g fill="#caff52" stroke="none"><circle cx="77" cy="196" r="8"/><circle cx="218" cy="140" r="8"/><circle cx="359" cy="92" r="8"/></g></svg></section>
 <div id="filters" hidden><button id="general">General</button><label>Continente<select id="cont"></select></label><label>Región<select id="reg"></select></label><label>País<select id="pais"></select></label><label>Tipo de medio<select id="tipo"></select></label><p>Directorio internacional · Selección editorial por relevancia nacional y cobertura deportiva. El orden no indica audiencia.</p></div><div id="submenu" hidden></div><select id="competition" aria-label="País y liga" hidden></select><div id="market" hidden><p id="explain"></p><button id="refresh">Actualizar lista</button><button id="watch" aria-pressed="false">Avisos en esta pestaña</button></div><aside><output></output><button id="sort" aria-pressed="false">Orden A–Z</button></aside><div id="grid"></div><div id="timeline" hidden><button id="embed">Mostrar perfil de X aquí</button><div id="posts"></div></div></main>
 <script>
@@ -444,7 +444,7 @@ if(!Array.isArray(data)||data.length<50||!data.every(x=>Array.isArray(x)&&x.leng
 let additions=data.filter(r=>!deals.some(t=>keyDeal(t)===keyDeal(r)))
 deals=data.slice(0,50)
 notice='Lista consultada a las '+new Date().toLocaleTimeString('es-CO',{timeZone:'America/Bogota',hour:'2-digit',minute:'2-digit'})+' (Bogotá).'
-if(watching&&additions.length){document.title='('+additions.length+') Nuevos fichajes';if(window.Notification&&Notification.permission==='granted')try{new Notification('Rincón Deportivo',{body:additions[0][1]+' → '+additions[0][3]})}catch{}}
+if(watching&&additions.length){document.title='('+additions.length+') Nuevos fichajes';if(window.Notification&&Notification.permission==='granted')try{new Notification('BALONEXIA',{body:additions[0][1]+' → '+additions[0][3]})}catch{}}
 try{localStorage.rdSeen=JSON.stringify(deals.map(keyDeal));localStorage.rdDeals=JSON.stringify(deals)}catch{}
 }catch{notice='Sin conexión con la lista actualizada. Se muestra la copia guardada.'}
 busy=false;showMarket()
@@ -453,7 +453,7 @@ try{let cache=JSON.parse(localStorage.rdDeals);if(cache?.length===50&&cache[0][0
 $('#refresh').onclick=syncDeals
 $('#watch').onclick=async function(){
 watching=!watching;this.setAttribute('aria-pressed',watching);this.textContent=watching?'Avisos activos en esta pestaña':'Avisos en esta pestaña'
-if(!watching)document.title='Rincón Deportivo'
+if(!watching)document.title='BALONEXIA'
 if(watching&&window.Notification&&Notification.permission==='default')try{await Notification.requestPermission()}catch{}
 }
 setInterval(()=>{if(watching||cat===5)syncDeals()},900000)
