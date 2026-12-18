@@ -1,0 +1,132 @@
+{
+  "version": 1,
+  "leagues": [
+    {
+      "country": "Colombia",
+      "continent": "Sudamérica",
+      "league": "Liga BetPlay DIMAYOR",
+      "division": 1,
+      "season": "2026",
+      "website": "https://www.dimayor.com.co/liga-betplay-dimayor/",
+      "authority": "DIMAYOR",
+      "authorityWebsite": "https://dimayor.com.co/",
+      "source": "https://dimayor.com.co/wp-content/uploads/2026/01/REGLAMENTO-LIGA-2026-V11-1.pdf",
+      "status": "initial_roster_pending_reconciliation",
+      "clubs": [
+        {
+          "name": "Águilas Doradas",
+          "website": null,
+          "players": []
+        },
+        {
+          "name": "Alianza FC",
+          "website": null,
+          "players": []
+        },
+        {
+          "name": "América de Cali",
+          "website": null,
+          "players": []
+        },
+        {
+          "name": "Atlético Bucaramanga",
+          "website": null,
+          "players": []
+        },
+        {
+          "name": "Atlético Nacional",
+          "website": null,
+          "players": []
+        },
+        {
+          "name": "Boyacá Chicó",
+          "website": null,
+          "players": []
+        },
+        {
+          "name": "Cúcuta Deportivo",
+          "website": null,
+          "players": []
+        },
+        {
+          "name": "Deportes Tolima",
+          "website": null,
+          "players": []
+        },
+        {
+          "name": "Deportivo Cali",
+          "website": null,
+          "players": []
+        },
+        {
+          "name": "Deportivo Pasto",
+          "website": null,
+          "players": []
+        },
+        {
+          "name": "Deportivo Pereira",
+          "website": null,
+          "players": []
+        },
+        {
+          "name": "Fortaleza CEIF",
+          "website": null,
+          "players": []
+        },
+        {
+          "name": "Independiente Medellín",
+          "website": null,
+          "players": []
+        },
+        {
+          "name": "Independiente Santa Fe",
+          "website": null,
+          "players": []
+        },
+        {
+          "name": "Internacional de Bogotá",
+          "website": null,
+          "players": []
+        },
+        {
+          "name": "Jaguares FC",
+          "website": null,
+          "players": []
+        },
+        {
+          "name": "Junior FC",
+          "website": null,
+          "players": []
+        },
+        {
+          "name": "Llaneros FC",
+          "website": null,
+          "players": []
+        },
+        {
+          "name": "Millonarios FC",
+          "website": null,
+          "players": []
+        },
+        {
+          "name": "Once Caldas",
+          "website": null,
+          "players": []
+        }
+      ]
+    }
+  ],
+  "clubReferences": [
+    {
+      "name": "Sporting CP",
+      "aliases": [
+        "Sporting Clube de Portugal",
+        "Sporting Lisboa",
+        "Sporting Portugal"
+      ],
+      "country": "Portugal",
+      "league": "Primeira Liga",
+      "website": "https://www.sporting.pt/"
+    }
+  ]
+}
