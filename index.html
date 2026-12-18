@@ -497,6 +497,25 @@ const cf=$('#coverageFilter'),prev=cf.value;const available=[...new Set(journali
 grid.replaceChildren();const rows=journalists.filter((j,i)=>matches(journalistRows[i])&&(!cf.value||(j.coverage||'').split(' · ').includes(cf.value))&&clean([j.n,j.p,j.c,j.r,j.coverage].join(' ')).includes(clean(q.value.trim())));if(az)rows.sort((a,b)=>a.n.localeCompare(b.n,'es'));$('output').textContent=rows.length+' periodistas · '+new Set(rows.map(j=>j.p)).size+' países';
 for(const j of rows){const a=document.createElement('article');a.className='journalist';const box=document.createElement('div');const badge=document.createElement('i');badge.textContent=j.n.split(' ').slice(0,2).map(w=>w[0]).join('');badge.style.background='#d3f9dc';const h=document.createElement('h2');h.textContent=j.n;const p=document.createElement('em');p.textContent=j.p+' · '+j.r+' · '+j.coverage;box.append(badge,h,p);for(const [label,url] of Object.entries(j.links)){const line=document.createElement('div');line.className='social-line';const name=document.createElement('span');name.textContent=label;const v=document.createElement(url?'a':'span');v.textContent=url?'Abrir ↗':'N/A';if(url){v.href=url;v.target='_blank';v.rel='noopener noreferrer'}line.append(name,v);box.append(line)}a.append(box);grid.append(a)}
 }
+let clubCatalog=null,clubCatalogLoading=false,clubCatalogError=false;
+function appendClubCatalog(){
+ if(!clubCatalog){
+  if(!clubCatalogLoading&&!clubCatalogError){clubCatalogLoading=true;fetch('clubes_mundiales.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw Error();return r.json()}).then(d=>{clubCatalog=d}).catch(()=>{clubCatalogError=true}).finally(()=>{clubCatalogLoading=false;if(cat===3)render()})}
+  return;
+ }
+ for(const l of clubCatalog.leagues||[]){
+  const term=clean(q.value.trim());
+  const clubs=(l.clubs||[]).filter(c=>clean([c.name,l.country,l.league].join(' ')).includes(term)).sort((a,b)=>a.name.localeCompare(b.name,'es'));
+  if(!clubs.length||!matches([l.league,l.website,'','',3,l.continent,l.region||l.continent,l.country,'Liga']))continue;
+  const box=document.createElement('div');box.style.cssText='grid-column:1/-1;background:white;border:1px solid #ccd7d4;border-radius:14px;padding:18px';
+  const h=document.createElement('h2');h.textContent=l.country+' · '+l.league+' · '+l.season;box.append(h);
+  const a=document.createElement('a');a.href=l.authorityWebsite||l.website;a.target='_blank';a.rel='noopener noreferrer';a.textContent=(l.authority||l.league)+' · Sitio oficial ↗';box.append(a);
+  const note=document.createElement('p');note.textContent='Catálogo inicial · Plantillas y participantes pendientes de verificación.';box.append(note);
+  const list=document.createElement('div');list.style.cssText='display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:10px';
+  for(const c of clubs){const item=document.createElement('div');item.style.cssText='padding:12px;border:1px solid #ccd7d4;border-radius:10px';const name=document.createElement(c.website?'a':'strong');name.textContent=c.name;if(c.website){name.href=c.website;name.target='_blank';name.rel='noopener noreferrer'}item.append(name);const p=document.createElement('p');p.textContent=c.players?.length?c.players.length+' jugadores':'Plantilla pendiente';item.append(p);list.append(item)}
+  box.append(list);grid.prepend(box);
+ }
+}
 function render(){
 try{hlHome().catch(e=>console.warn('Highlights:',e))}catch(e){console.warn('Highlights:',e)}
 $('h1').textContent=categories[cat]||'Mis favoritos'
@@ -538,7 +557,9 @@ a.querySelector('h2').textContent=n;a.querySelector('span').textContent=new URL(
 b.textContent=yes?'★':'☆';b.setAttribute('aria-label','Favorito '+n);b.setAttribute('aria-pressed',yes)
 b.onclick=()=>{yes?saved.delete(u):saved.add(u);try{localStorage.rdLinks=JSON.stringify([...saved])}catch{}render()}
 grid.append(el)
-}}
+}
+if(cat===3)appendClubCatalog();
+}
 $('#embed').onclick=function(){
 this.hidden=true
 let link=document.createElement('a');link.className='twitter-timeline';link.href='https://twitter.com/FabrizioRomano';link.textContent='Abrir perfil en X ↗';link.target='_blank';link.rel='noopener';link.setAttribute('data-height','640')
