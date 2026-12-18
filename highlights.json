@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T09:45:01.152099+00:00",
+  "updated": "2026-12-18T17:44:29.180343+00:00",
   "leagues": {
     "Premier League": [
       {
@@ -14,6 +14,11 @@
       }
     ],
     "LaLiga": [
+      {
+        "id": "X7NkMFNJ8hM",
+        "title": "RC DEPORTIVO 2-6 REAL MADRID 2016/17 | Resumen ampliado",
+        "published": "2026-12-18T11:00:03+00:00"
+      },
       {
         "id": "d9rk42d2jBA",
         "title": "The Highlight Hattrick of MD16 by Goalitos LALIGA!",
@@ -43,6 +48,11 @@
       }
     ],
     "Serie A": [
+      {
+        "id": "SH1_GFBacjg",
+        "title": "ATALANTA-NAPOLI 2-1 | CLASSIC HIGHLIGHTS SERIE A 2025/26",
+        "published": "2026-12-18T12:00:36+00:00"
+      },
       {
         "id": "eZ1etjTQJQ0",
         "title": "FIORENTINA-BOLOGNA 2-2 | CLASSIC HIGHLIGHTS SERIE A 2025/26",
@@ -77,11 +87,6 @@
         "id": "UpEhDpSThio",
         "title": "Passano I Felsinei Ai Rigori | BOLOGNA-PALERMO | HIGHLIGHTS | COPPA ITALIA FRECCIAROSSA 2026/27",
         "published": "2026-12-16T01:59:06+00:00"
-      },
-      {
-        "id": "Rybb4RlxDT0",
-        "title": "Bologna Through On Penalties! | BOLOGNA-PALERMO | HIGHLIGHTS | Coppa Italia Frecciarossa 2026/27",
-        "published": "2026-12-15T22:48:54+00:00"
       }
     ],
     "Bundesliga": [
