@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T19:47:04.690482+00:00",
+  "updated": "2026-12-18T09:45:01.152099+00:00",
   "leagues": {
     "Premier League": [
       {
@@ -44,6 +44,11 @@
     ],
     "Serie A": [
       {
+        "id": "eZ1etjTQJQ0",
+        "title": "FIORENTINA-BOLOGNA 2-2 | CLASSIC HIGHLIGHTS SERIE A 2025/26",
+        "published": "2026-12-18T08:00:07+00:00"
+      },
+      {
         "id": "hZzde4JYtrI",
         "title": "ROMA-JUVENTUS 3-3 | CLASSIC HIGHLIGHTS SERIE A 2025/26",
         "published": "2026-12-17T14:00:07+00:00"
@@ -77,11 +82,6 @@
         "id": "Rybb4RlxDT0",
         "title": "Bologna Through On Penalties! | BOLOGNA-PALERMO | HIGHLIGHTS | Coppa Italia Frecciarossa 2026/27",
         "published": "2026-12-15T22:48:54+00:00"
-      },
-      {
-        "id": "MrSnLE1V7SE",
-        "title": "INTER-TORINO 3-3 | EXTENDED HIGHLIGHTS | SERIE A 2026/27",
-        "published": "2026-12-15T17:00:28+00:00"
       }
     ],
     "Bundesliga": [
