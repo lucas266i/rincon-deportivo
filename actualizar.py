@@ -17,6 +17,32 @@ def country(cell):
 def fee(cell):
     v=cell.get_text(' ',strip=True)
     return v if re.search(r'[€$£]|\b(?:EUR|USD|GBP)\b',v,re.I) and re.search(r'\d',v) else ''
+def normalize_club(value):
+    import unicodedata
+    return ' '.join(''.join(c for c in unicodedata.normalize('NFKD', value.casefold()) if not unicodedata.combining(c)).split())
+
+def club_index():
+    index = {}
+    catalog = pathlib.Path(__file__).with_name('clubes_mundiales.json')
+    if not catalog.exists():
+        return index
+    data = json.loads(catalog.read_text(encoding='utf-8'))
+    entries = [(c, l.get('country', '')) for l in data.get('leagues', []) for c in l.get('clubs', [])]
+    entries += [(c, c.get('country', '')) for c in data.get('clubReferences', [])]
+    for club, nation in entries:
+        if not nation: continue
+        for alias in [club.get('name', '')] + club.get('aliases', []):
+            if alias: index.setdefault(normalize_club(alias), set()).add(nation)
+    return {key: next(iter(values)) for key, values in index.items() if len(values) == 1}
+
+clubs = club_index()
+def enrich(row):
+    row = (list(row) + [''] * 9)[:9]
+    for club_col, country_col in ((2, 6), (3, 7)):
+        if not row[country_col].strip():
+            row[country_col] = clubs.get(normalize_club(row[club_col]), '')
+    return row
+
 rows=[]
 for tr in doc.select('tr'):
     cells=tr.select('td')
@@ -30,13 +56,13 @@ for tr in doc.select('tr'):
 print('Filas válidas',len(rows), 'tablas',len(doc.select('table')), 'ejemplo',rows[:2])
 if len(rows)<5: raise ValueError('Fuente incompleta, se conserva la última lista')
 path=pathlib.Path('fichajes.json')
-old=json.loads(path.read_text())['rows'] if path.exists() else []
+old=json.loads(path.read_text(encoding='utf-8'))['rows'] if path.exists() else []
 seen=set()
 output=[]
 for r in sorted(rows+old,key=lambda row:row[0],reverse=True):
     key=tuple(x.casefold() for x in r[1:4])
     if key in seen: continue
     seen.add(key)
-    output.append(r)
+    output.append(enrich(r))
 if output[:50]!=old or not path.exists():
-    path.write_text(json.dumps(dict(rows=output[:50]),ensure_ascii=False,indent=1))
+    path.write_text(json.dumps(dict(rows=output[:50]),ensure_ascii=False,indent=1), encoding='utf-8')
