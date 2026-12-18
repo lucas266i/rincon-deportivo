@@ -139,6 +139,630 @@
       "country": "Portugal",
       "league": "Primeira Liga",
       "website": "https://www.slbenfica.pt/"
+    },
+    {
+      "name": "Darlington",
+      "country": "Inglaterra",
+      "aliases": [],
+      "league": null,
+      "website": null,
+      "status": "country_reference_pending_source_verification"
+    },
+    {
+      "name": "Chester",
+      "country": "Inglaterra",
+      "aliases": [],
+      "league": null,
+      "website": null,
+      "status": "country_reference_pending_source_verification"
+    },
+    {
+      "name": "Ipswich Academy",
+      "country": "Inglaterra",
+      "aliases": [],
+      "league": null,
+      "website": null,
+      "status": "country_reference_pending_source_verification"
+    },
+    {
+      "name": "Forest Green",
+      "country": "Inglaterra",
+      "aliases": [],
+      "league": null,
+      "website": null,
+      "status": "country_reference_pending_source_verification"
+    },
+    {
+      "name": "West Ham United Academy",
+      "country": "Inglaterra",
+      "aliases": [],
+      "league": null,
+      "website": null,
+      "status": "country_reference_pending_source_verification"
+    },
+    {
+      "name": "Walsall",
+      "country": "Inglaterra",
+      "aliases": [],
+      "league": null,
+      "website": null,
+      "status": "country_reference_pending_source_verification"
+    },
+    {
+      "name": "Farnham Town",
+      "country": "Inglaterra",
+      "aliases": [],
+      "league": null,
+      "website": null,
+      "status": "country_reference_pending_source_verification"
+    },
+    {
+      "name": "Bromley",
+      "country": "Inglaterra",
+      "aliases": [],
+      "league": null,
+      "website": null,
+      "status": "country_reference_pending_source_verification"
+    },
+    {
+      "name": "Plymouth Parkway",
+      "country": "Inglaterra",
+      "aliases": [],
+      "league": null,
+      "website": null,
+      "status": "country_reference_pending_source_verification"
+    },
+    {
+      "name": "Truro City",
+      "country": "Inglaterra",
+      "aliases": [],
+      "league": null,
+      "website": null,
+      "status": "country_reference_pending_source_verification"
+    },
+    {
+      "name": "York",
+      "country": "Inglaterra",
+      "aliases": [],
+      "league": null,
+      "website": null,
+      "status": "country_reference_pending_source_verification"
+    },
+    {
+      "name": "Boreham Wood",
+      "country": "Inglaterra",
+      "aliases": [],
+      "league": null,
+      "website": null,
+      "status": "country_reference_pending_source_verification"
+    },
+    {
+      "name": "Yeovil",
+      "country": "Inglaterra",
+      "aliases": [],
+      "league": null,
+      "website": null,
+      "status": "country_reference_pending_source_verification"
+    },
+    {
+      "name": "AFC Fylde",
+      "country": "Inglaterra",
+      "aliases": [],
+      "league": null,
+      "website": null,
+      "status": "country_reference_pending_source_verification"
+    },
+    {
+      "name": "Burton",
+      "country": "Inglaterra",
+      "aliases": [],
+      "league": null,
+      "website": null,
+      "status": "country_reference_pending_source_verification"
+    },
+    {
+      "name": "Hartlepool",
+      "country": "Inglaterra",
+      "aliases": [],
+      "league": null,
+      "website": null,
+      "status": "country_reference_pending_source_verification"
+    },
+    {
+      "name": "Grimsby",
+      "country": "Inglaterra",
+      "aliases": [],
+      "league": null,
+      "website": null,
+      "status": "country_reference_pending_source_verification"
+    },
+    {
+      "name": "Harrogate Town",
+      "country": "Inglaterra",
+      "aliases": [],
+      "league": null,
+      "website": null,
+      "status": "country_reference_pending_source_verification"
+    },
+    {
+      "name": "Leyton Orient",
+      "country": "Inglaterra",
+      "aliases": [],
+      "league": null,
+      "website": null,
+      "status": "country_reference_pending_source_verification"
+    },
+    {
+      "name": "Sutton United",
+      "country": "Inglaterra",
+      "aliases": [],
+      "league": null,
+      "website": null,
+      "status": "country_reference_pending_source_verification"
+    },
+    {
+      "name": "Bolton",
+      "country": "Inglaterra",
+      "aliases": [],
+      "league": null,
+      "website": null,
+      "status": "country_reference_pending_source_verification"
+    },
+    {
+      "name": "AFC Telford United",
+      "country": "Inglaterra",
+      "aliases": [],
+      "league": null,
+      "website": null,
+      "status": "country_reference_pending_source_verification"
+    },
+    {
+      "name": "Shrewsbury",
+      "country": "Inglaterra",
+      "aliases": [],
+      "league": null,
+      "website": null,
+      "status": "country_reference_pending_source_verification"
+    },
+    {
+      "name": "Solihull Moors",
+      "country": "Inglaterra",
+      "aliases": [],
+      "league": null,
+      "website": null,
+      "status": "country_reference_pending_source_verification"
+    },
+    {
+      "name": "Oldham",
+      "country": "Inglaterra",
+      "aliases": [],
+      "league": null,
+      "website": null,
+      "status": "country_reference_pending_source_verification"
+    },
+    {
+      "name": "Tamworth",
+      "country": "Inglaterra",
+      "aliases": [],
+      "league": null,
+      "website": null,
+      "status": "country_reference_pending_source_verification"
+    },
+    {
+      "name": "Bristol Rovers",
+      "country": "Inglaterra",
+      "aliases": [],
+      "league": null,
+      "website": null,
+      "status": "country_reference_pending_source_verification"
+    },
+    {
+      "name": "Walton and Hersham",
+      "country": "Inglaterra",
+      "aliases": [],
+      "league": null,
+      "website": null,
+      "status": "country_reference_pending_source_verification"
+    },
+    {
+      "name": "Igea Virtus",
+      "country": "Italia",
+      "aliases": [],
+      "league": null,
+      "website": null,
+      "status": "country_reference_pending_source_verification"
+    },
+    {
+      "name": "Triestina",
+      "country": "Italia",
+      "aliases": [],
+      "league": null,
+      "website": null,
+      "status": "country_reference_pending_source_verification"
+    },
+    {
+      "name": "Clodiense",
+      "country": "Italia",
+      "aliases": [],
+      "league": null,
+      "website": null,
+      "status": "country_reference_pending_source_verification"
+    },
+    {
+      "name": "Luparense",
+      "country": "Italia",
+      "aliases": [],
+      "league": null,
+      "website": null,
+      "status": "country_reference_pending_source_verification"
+    },
+    {
+      "name": "Pro Patria",
+      "country": "Italia",
+      "aliases": [],
+      "league": null,
+      "website": null,
+      "status": "country_reference_pending_source_verification"
+    },
+    {
+      "name": "Sasso Marconi",
+      "country": "Italia",
+      "aliases": [],
+      "league": null,
+      "website": null,
+      "status": "country_reference_pending_source_verification"
+    },
+    {
+      "name": "Gela",
+      "country": "Italia",
+      "aliases": [],
+      "league": null,
+      "website": null,
+      "status": "country_reference_pending_source_verification"
+    },
+    {
+      "name": "Licata",
+      "country": "Italia",
+      "aliases": [],
+      "league": null,
+      "website": null,
+      "status": "country_reference_pending_source_verification"
+    },
+    {
+      "name": "Brindisi",
+      "country": "Italia",
+      "aliases": [],
+      "league": null,
+      "website": null,
+      "status": "country_reference_pending_source_verification"
+    },
+    {
+      "name": "Vibonese",
+      "country": "Italia",
+      "aliases": [],
+      "league": null,
+      "website": null,
+      "status": "country_reference_pending_source_verification"
+    },
+    {
+      "name": "Gelbison Cilento",
+      "country": "Italia",
+      "aliases": [],
+      "league": null,
+      "website": null,
+      "status": "country_reference_pending_source_verification"
+    },
+    {
+      "name": "Real Normanna",
+      "country": "Italia",
+      "aliases": [],
+      "league": null,
+      "website": null,
+      "status": "country_reference_pending_source_verification"
+    },
+    {
+      "name": "Gladiator",
+      "country": "Italia",
+      "aliases": [],
+      "league": null,
+      "website": null,
+      "status": "country_reference_pending_source_verification"
+    },
+    {
+      "name": "Virtus Francavilla",
+      "country": "Italia",
+      "aliases": [],
+      "league": null,
+      "website": null,
+      "status": "country_reference_pending_source_verification"
+    },
+    {
+      "name": "Nissa",
+      "country": "Italia",
+      "aliases": [],
+      "league": null,
+      "website": null,
+      "status": "country_reference_pending_source_verification"
+    },
+    {
+      "name": "Scafatese",
+      "country": "Italia",
+      "aliases": [],
+      "league": null,
+      "website": null,
+      "status": "country_reference_pending_source_verification"
+    },
+    {
+      "name": "AS Reggina 1914",
+      "country": "Italia",
+      "aliases": [],
+      "league": null,
+      "website": null,
+      "status": "country_reference_pending_source_verification"
+    },
+    {
+      "name": "ASD Monastir",
+      "country": "Italia",
+      "aliases": [],
+      "league": null,
+      "website": null,
+      "status": "country_reference_pending_source_verification"
+    },
+    {
+      "name": "San Donato",
+      "country": "Italia",
+      "aliases": [],
+      "league": null,
+      "website": null,
+      "status": "country_reference_pending_source_verification"
+    },
+    {
+      "name": "Bra",
+      "country": "Italia",
+      "aliases": [],
+      "league": null,
+      "website": null,
+      "status": "country_reference_pending_source_verification"
+    },
+    {
+      "name": "Pontedera",
+      "country": "Italia",
+      "aliases": [],
+      "league": null,
+      "website": null,
+      "status": "country_reference_pending_source_verification"
+    },
+    {
+      "name": "Monopoli",
+      "country": "Italia",
+      "aliases": [],
+      "league": null,
+      "website": null,
+      "status": "country_reference_pending_source_verification"
+    },
+    {
+      "name": "ASD Trastevere",
+      "country": "Italia",
+      "aliases": [],
+      "league": null,
+      "website": null,
+      "status": "country_reference_pending_source_verification"
+    },
+    {
+      "name": "Forli",
+      "country": "Italia",
+      "aliases": [],
+      "league": null,
+      "website": null,
+      "status": "country_reference_pending_source_verification"
+    },
+    {
+      "name": "AZ Picerno",
+      "country": "Italia",
+      "aliases": [],
+      "league": null,
+      "website": null,
+      "status": "country_reference_pending_source_verification"
+    },
+    {
+      "name": "Nocerina",
+      "country": "Italia",
+      "aliases": [],
+      "league": null,
+      "website": null,
+      "status": "country_reference_pending_source_verification"
+    },
+    {
+      "name": "Taranto",
+      "country": "Italia",
+      "aliases": [],
+      "league": null,
+      "website": null,
+      "status": "country_reference_pending_source_verification"
+    },
+    {
+      "name": "Chapecoense AF",
+      "country": "Brasil",
+      "aliases": [],
+      "league": null,
+      "website": null,
+      "status": "country_reference_pending_source_verification"
+    },
+    {
+      "name": "Tombense FC",
+      "country": "Brasil",
+      "aliases": [],
+      "league": null,
+      "website": null,
+      "status": "country_reference_pending_source_verification"
+    },
+    {
+      "name": "Paysandu",
+      "country": "Brasil",
+      "aliases": [],
+      "league": null,
+      "website": null,
+      "status": "country_reference_pending_source_verification"
+    },
+    {
+      "name": "FK Bokelj",
+      "country": "Montenegro",
+      "aliases": [],
+      "league": null,
+      "website": null,
+      "status": "country_reference_pending_source_verification"
+    },
+    {
+      "name": "Petrovac",
+      "country": "Montenegro",
+      "aliases": [],
+      "league": null,
+      "website": null,
+      "status": "country_reference_pending_source_verification"
+    },
+    {
+      "name": "Malavan",
+      "country": "Irán",
+      "aliases": [],
+      "league": null,
+      "website": null,
+      "status": "country_reference_pending_source_verification"
+    },
+    {
+      "name": "Leixoes",
+      "country": "Portugal",
+      "aliases": [],
+      "league": null,
+      "website": null,
+      "status": "country_reference_pending_source_verification"
+    },
+    {
+      "name": "Standard Liege",
+      "country": "Bélgica",
+      "aliases": [],
+      "league": null,
+      "website": null,
+      "status": "country_reference_pending_source_verification"
+    },
+    {
+      "name": "SL 16 FC",
+      "country": "Bélgica",
+      "aliases": [],
+      "league": null,
+      "website": null,
+      "status": "country_reference_pending_source_verification"
+    },
+    {
+      "name": "Lexington SC",
+      "country": "Estados Unidos",
+      "aliases": [],
+      "league": null,
+      "website": null,
+      "status": "country_reference_pending_source_verification"
+    },
+    {
+      "name": "Colorado Springs Switchbacks FC",
+      "country": "Estados Unidos",
+      "aliases": [],
+      "league": null,
+      "website": null,
+      "status": "country_reference_pending_source_verification"
+    },
+    {
+      "name": "Las Vegas Lights FC",
+      "country": "Estados Unidos",
+      "aliases": [],
+      "league": null,
+      "website": null,
+      "status": "country_reference_pending_source_verification"
+    },
+    {
+      "name": "El Paso Locomotive FC",
+      "country": "Estados Unidos",
+      "aliases": [],
+      "league": null,
+      "website": null,
+      "status": "country_reference_pending_source_verification"
+    },
+    {
+      "name": "Ulsan HD FC",
+      "country": "Corea del Sur",
+      "aliases": [],
+      "league": null,
+      "website": null,
+      "status": "country_reference_pending_source_verification"
+    },
+    {
+      "name": "Gimcheon Sangmu",
+      "country": "Corea del Sur",
+      "aliases": [],
+      "league": null,
+      "website": null,
+      "status": "country_reference_pending_source_verification"
+    },
+    {
+      "name": "Daejeon Hana Citizen",
+      "country": "Corea del Sur",
+      "aliases": [],
+      "league": null,
+      "website": null,
+      "status": "country_reference_pending_source_verification"
+    },
+    {
+      "name": "Orleans",
+      "country": "Francia",
+      "aliases": [],
+      "league": null,
+      "website": null,
+      "status": "country_reference_pending_source_verification"
+    },
+    {
+      "name": "SC Aubagne Air Bel",
+      "country": "Francia",
+      "aliases": [],
+      "league": null,
+      "website": null,
+      "status": "country_reference_pending_source_verification"
+    },
+    {
+      "name": "Dijon",
+      "country": "Francia",
+      "aliases": [],
+      "league": null,
+      "website": null,
+      "status": "country_reference_pending_source_verification"
+    },
+    {
+      "name": "Fortuna Koeln",
+      "country": "Alemania",
+      "aliases": [],
+      "league": null,
+      "website": null,
+      "status": "country_reference_pending_source_verification"
+    },
+    {
+      "name": "JEF United Chiba",
+      "country": "Japón",
+      "aliases": [],
+      "league": null,
+      "website": null,
+      "status": "country_reference_pending_source_verification"
+    },
+    {
+      "name": "Gainare Tottori",
+      "country": "Japón",
+      "aliases": [],
+      "league": null,
+      "website": null,
+      "status": "country_reference_pending_source_verification"
+    },
+    {
+      "name": "CD Teruel",
+      "country": "España",
+      "aliases": [],
+      "league": null,
+      "website": null,
+      "status": "country_reference_pending_source_verification"
     }
   ]
 }
