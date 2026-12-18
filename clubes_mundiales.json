@@ -124,6 +124,68 @@
           "websiteStatus": "pending_live_verification"
         }
       ]
+    },
+    {
+      "country": "Portugal",
+      "continent": "Europa",
+      "region": "Europa del Sur",
+      "league": "Primeira Liga",
+      "division": 1,
+      "season": "2026/27 (pendiente de verificar)",
+      "website": "https://www.ligaportugal.pt/",
+      "authority": "Liga Portugal",
+      "authorityWebsite": "https://www.ligaportugal.pt/",
+      "status": "partial_roster_pending_verification",
+      "clubs": [
+        {
+          "name": "Sporting CP",
+          "website": "https://www.sporting.pt/",
+          "players": [],
+          "websiteStatus": "pending_live_verification"
+        },
+        {
+          "name": "SL Benfica",
+          "website": "https://www.slbenfica.pt/",
+          "players": [],
+          "websiteStatus": "pending_live_verification"
+        },
+        {
+          "name": "FC Porto",
+          "website": "https://www.fcporto.pt/",
+          "players": [],
+          "websiteStatus": "pending_live_verification"
+        },
+        {
+          "name": "SC Braga",
+          "website": "https://scbraga.pt/",
+          "players": [],
+          "websiteStatus": "pending_live_verification"
+        },
+        {
+          "name": "Vitória SC",
+          "website": "https://vitoriasc.pt/",
+          "players": [],
+          "websiteStatus": "pending_live_verification"
+        },
+        {
+          "name": "FC Famalicão",
+          "website": "https://www.fcfamalicao.pt/",
+          "players": [],
+          "websiteStatus": "pending_live_verification"
+        },
+        {
+          "name": "Rio Ave FC",
+          "website": "https://rioavefc.pt/",
+          "players": [],
+          "websiteStatus": "pending_live_verification"
+        },
+        {
+          "name": "Gil Vicente FC",
+          "website": "https://gilvicentefc.pt/",
+          "players": [],
+          "websiteStatus": "pending_live_verification"
+        }
+      ]
     }
   ],
   "clubReferences": [
