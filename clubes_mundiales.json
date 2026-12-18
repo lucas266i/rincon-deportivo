@@ -15,8 +15,9 @@
       "clubs": [
         {
           "name": "Águilas Doradas",
-          "website": null,
-          "players": []
+          "website": "https://aguilasdoradas.com.co/",
+          "players": [],
+          "websiteStatus": "pending_live_verification"
         },
         {
           "name": "Alianza FC",
@@ -25,8 +26,9 @@
         },
         {
           "name": "América de Cali",
-          "website": null,
-          "players": []
+          "website": "https://www.americadecali.com/",
+          "players": [],
+          "websiteStatus": "pending_live_verification"
         },
         {
           "name": "Atlético Bucaramanga",
@@ -35,8 +37,9 @@
         },
         {
           "name": "Atlético Nacional",
-          "website": null,
-          "players": []
+          "website": "https://atlnacional.com.co/",
+          "players": [],
+          "websiteStatus": "pending_live_verification"
         },
         {
           "name": "Boyacá Chicó",
@@ -50,13 +53,15 @@
         },
         {
           "name": "Deportes Tolima",
-          "website": null,
-          "players": []
+          "website": "https://clubdeportestolima.com.co/",
+          "players": [],
+          "websiteStatus": "pending_live_verification"
         },
         {
           "name": "Deportivo Cali",
-          "website": null,
-          "players": []
+          "website": "https://deportivocali.com.co/",
+          "players": [],
+          "websiteStatus": "pending_live_verification"
         },
         {
           "name": "Deportivo Pasto",
@@ -75,13 +80,15 @@
         },
         {
           "name": "Independiente Medellín",
-          "website": null,
-          "players": []
+          "website": "https://dimoficial.com/",
+          "players": [],
+          "websiteStatus": "pending_live_verification"
         },
         {
           "name": "Independiente Santa Fe",
-          "website": null,
-          "players": []
+          "website": "https://independientesantafe.com/",
+          "players": [],
+          "websiteStatus": "pending_live_verification"
         },
         {
           "name": "Internacional de Bogotá",
@@ -95,8 +102,9 @@
         },
         {
           "name": "Junior FC",
-          "website": null,
-          "players": []
+          "website": "https://juniorfc.co/",
+          "players": [],
+          "websiteStatus": "pending_live_verification"
         },
         {
           "name": "Llaneros FC",
@@ -105,13 +113,15 @@
         },
         {
           "name": "Millonarios FC",
-          "website": null,
-          "players": []
+          "website": "https://millonarios.com.co/",
+          "players": [],
+          "websiteStatus": "pending_live_verification"
         },
         {
           "name": "Once Caldas",
-          "website": null,
-          "players": []
+          "website": "https://oncecaldas.com.co/",
+          "players": [],
+          "websiteStatus": "pending_live_verification"
         }
       ]
     }
