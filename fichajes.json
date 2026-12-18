@@ -167,9 +167,9 @@
   ],
   [
    "2026-12-09",
-   "Sam Lavelle",
-   "Hartlepool",
-   "Grimsby",
+   "Millar Matthews-Lewis",
+   "AFC Fylde",
+   "Burton",
    "End of loan",
    "",
    "",
@@ -178,9 +178,9 @@
   ],
   [
    "2026-12-09",
-   "Millar Matthews-Lewis",
-   "AFC Fylde",
-   "Burton",
+   "Sam Lavelle",
+   "Hartlepool",
+   "Grimsby",
    "End of loan",
    "",
    "",
@@ -277,10 +277,10 @@
   ],
   [
    "2026-12-06",
-   "Heui-Kyun Lee",
-   "Ulsan HD FC",
-   "Gimcheon Sangmu",
-   "Loan",
+   "Federico Vazquez",
+   "Without Club",
+   "Virtus Francavilla",
+   "Transfer",
    "",
    "",
    "",
@@ -288,10 +288,10 @@
   ],
   [
    "2026-12-06",
-   "Federico Vazquez",
-   "Without Club",
-   "Virtus Francavilla",
-   "Transfer",
+   "Heui-Kyun Lee",
+   "Ulsan HD FC",
+   "Gimcheon Sangmu",
+   "Loan",
    "",
    "",
    "",
@@ -500,35 +500,55 @@
    "Cesar Obongo",
    "Dijon",
    "Orleans",
-   "Loan"
+   "Loan",
+   "",
+   "",
+   "",
+   ""
   ],
   [
    "2026-12-02",
    "Antonio Granata",
    "AZ Picerno",
    "Gladiator",
-   "Free Agent"
+   "Free Agent",
+   "",
+   "",
+   "",
+   ""
   ],
   [
    "2026-12-02",
    "Giuseppe La Monica",
    "Nocerina",
    "Taranto",
-   "Free Agent"
+   "Free Agent",
+   "",
+   "",
+   "",
+   ""
   ],
   [
    "2026-12-01",
    "Arturo Ordonez",
    "Lexington SC",
    "Vibonese",
-   "Transfer"
+   "Transfer",
+   "",
+   "",
+   "",
+   ""
   ],
   [
    "2026-12-01",
    "Pablo",
    "Paysandu",
    "Vitoria",
-   "End of loan"
+   "End of loan",
+   "",
+   "",
+   "",
+   ""
   ]
  ]
 }
