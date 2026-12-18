@@ -126,7 +126,19 @@
       ],
       "country": "Portugal",
       "league": "Primeira Liga",
-      "website": "https://www.sporting.pt/"
+      "website": "https://www.sporting.pt/",
+      "source": "https://www.ligaportugal.pt/equipa/303/sporting-cp",
+      "playersSource": "https://www.sporting.pt/"
+    },
+    {
+      "name": "SL Benfica",
+      "aliases": [
+        "Benfica",
+        "Sport Lisboa e Benfica"
+      ],
+      "country": "Portugal",
+      "league": "Primeira Liga",
+      "website": "https://www.slbenfica.pt/"
     }
   ]
 }
