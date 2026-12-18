@@ -1,6 +1,28 @@
 {
  "rows": [
   [
+   "2026-12-17",
+   "Jacob Hazel",
+   "Darlington",
+   "Chester",
+   "End of loan",
+   "",
+   "",
+   "",
+   ""
+  ],
+  [
+   "2026-12-15",
+   "Jack Harper",
+   "Igea Virtus",
+   "Triestina",
+   "Free Agent",
+   "",
+   "",
+   "",
+   ""
+  ],
+  [
    "2026-12-15",
    "Matheus Aurelio",
    "Chapecoense AF",
@@ -17,6 +39,28 @@
    "FK Bokelj",
    "Petrovac",
    "End of loan",
+   "",
+   "",
+   "",
+   ""
+  ],
+  [
+   "2026-12-15",
+   "Jokubas Mazionis",
+   "Ipswich Academy",
+   "Forest Green",
+   "Loan",
+   "",
+   "",
+   "",
+   ""
+  ],
+  [
+   "2026-12-15",
+   "Mehdi Mehdipour",
+   "Without Club",
+   "Malavan",
+   "Transfer",
    "",
    "",
    "",
@@ -123,9 +167,9 @@
   ],
   [
    "2026-12-09",
-   "Sam Lavelle",
-   "Hartlepool",
-   "Grimsby",
+   "Millar Matthews-Lewis",
+   "AFC Fylde",
+   "Burton",
    "End of loan",
    "",
    "",
@@ -134,9 +178,9 @@
   ],
   [
    "2026-12-09",
-   "Millar Matthews-Lewis",
-   "AFC Fylde",
-   "Burton",
+   "Sam Lavelle",
+   "Hartlepool",
+   "Grimsby",
    "End of loan",
    "",
    "",
@@ -233,10 +277,10 @@
   ],
   [
    "2026-12-06",
-   "Heui-Kyun Lee",
-   "Ulsan HD FC",
-   "Gimcheon Sangmu",
-   "Loan",
+   "Federico Vazquez",
+   "Without Club",
+   "Virtus Francavilla",
+   "Transfer",
    "",
    "",
    "",
@@ -244,10 +288,10 @@
   ],
   [
    "2026-12-06",
-   "Federico Vazquez",
-   "Without Club",
-   "Virtus Francavilla",
-   "Transfer",
+   "Heui-Kyun Lee",
+   "Ulsan HD FC",
+   "Gimcheon Sangmu",
+   "Loan",
    "",
    "",
    "",
@@ -484,34 +528,6 @@
    "Pablo",
    "Paysandu",
    "Vitoria",
-   "End of loan"
-  ],
-  [
-   "2026-12-01",
-   "In-Kyun Kim",
-   "Gimcheon Sangmu",
-   "Daejeon Hana Citizen",
-   "End of loan"
-  ],
-  [
-   "2026-12-01",
-   "Deok-Geun Lim",
-   "Gimcheon Sangmu",
-   "Daejeon Hana Citizen",
-   "End of loan"
-  ],
-  [
-   "2026-12-01",
-   "Kyeong-Hyeon Min",
-   "Gimcheon Sangmu",
-   "Incheon United",
-   "End of loan"
-  ],
-  [
-   "2026-12-01",
-   "Tae-Joon Park",
-   "Gimcheon Sangmu",
-   "Gwangju FC",
    "End of loan"
   ]
  ]
