@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T05:22:44.928220+00:00",
+  "updated": "2026-12-19T19:08:32.694724+00:00",
   "leagues": {
     "Premier League": [
       {
@@ -14,6 +14,16 @@
       }
     ],
     "LaLiga": [
+      {
+        "id": "IpONJxvZPp4",
+        "title": "VALENCIA CF 0 - 2 RCD ESPANYOL | RESUMEN LALIGA EA SPORTS",
+        "published": "2026-12-19T17:24:20+00:00"
+      },
+      {
+        "id": "gyEHoBaiuxs",
+        "title": "SEVILLA FC 4 - 0 R. RACING CLUB | RESUMEN LALIGA EA SPORTS",
+        "published": "2026-12-19T15:09:36+00:00"
+      },
       {
         "id": "X7NkMFNJ8hM",
         "title": "RC DEPORTIVO 2-6 REAL MADRID 2016/17 | Resumen ampliado",
@@ -49,6 +59,16 @@
     ],
     "Serie A": [
       {
+        "id": "AziFPpt0tFY",
+        "title": "Ribaltone Nel Derby Emiliano! | SASSUOLO-PARMA | HIGHLIGHTS | SERIE A ENILIVE 2026/27",
+        "published": "2026-12-19T17:19:01+00:00"
+      },
+      {
+        "id": "qHqI_EFffkY",
+        "title": "Wild Turnaround In Emilian Derby! | SASSUOLO-PARMA | HIGHLIGHTS | Serie A 2026/27",
+        "published": "2026-12-19T16:54:46+00:00"
+      },
+      {
         "id": "ShQe0nQjMiY",
         "title": "Nerazzurri Calano la Manita | LECCE-INTER | HIGHLIGHTS | SERIE A ENILIVE 2026/27",
         "published": "2026-12-19T01:44:12+00:00"
@@ -77,19 +97,19 @@
         "id": "eZ1etjTQJQ0",
         "title": "FIORENTINA-BOLOGNA 2-2 | CLASSIC HIGHLIGHTS SERIE A 2025/26",
         "published": "2026-12-18T08:00:07+00:00"
-      },
-      {
-        "id": "hZzde4JYtrI",
-        "title": "ROMA-JUVENTUS 3-3 | CLASSIC HIGHLIGHTS SERIE A 2025/26",
-        "published": "2026-12-17T14:00:07+00:00"
-      },
-      {
-        "id": "zle055n1RfU",
-        "title": "ALL ROUND 14 HIGHLIGHTS ⚽ | PRIMAVERA 1 2026/27",
-        "published": "2026-12-17T08:00:32+00:00"
       }
     ],
     "Bundesliga": [
+      {
+        "id": "qqgTYCGf1Hk",
+        "title": "Leverkusen Run Riot! | BAYER 04 LEVERKUSEN - EINTRACHT FRANKFURT | Highlights | MD 14 – Bundesliga",
+        "published": "2026-12-19T16:44:11+00:00"
+      },
+      {
+        "id": "nTlYL49Rd7k",
+        "title": "CRAZIEST 7-Goal Thriller? | KARLSRUHER SC - DYNAMO DRESDEN | Highlights | Matchday 16 – Bundesliga 2",
+        "published": "2026-12-19T14:17:18+00:00"
+      },
       {
         "id": "AQIZOXaqyMU",
         "title": "Bayern Are BACK On Track! | FC BAYERN - WERDER BREMEN | Highlights | Matchday 14 – Bundesliga",
