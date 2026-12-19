@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T22:06:23.938261+00:00",
+  "updated": "2026-12-19T05:22:44.928220+00:00",
   "leagues": {
     "Premier League": [
       {
@@ -49,9 +49,19 @@
     ],
     "Serie A": [
       {
+        "id": "ShQe0nQjMiY",
+        "title": "Nerazzurri Calano la Manita | LECCE-INTER | HIGHLIGHTS | SERIE A ENILIVE 2026/27",
+        "published": "2026-12-19T01:44:12+00:00"
+      },
+      {
         "id": "rjvbgT0TY0Q",
         "title": "Goleada Biancoceleste allo Stirpe | FROSINONE-LAZIO | HIGHLIGHTS | SERIE A ENILIVE 2026/27",
-        "published": "2026-12-18T20:19:57+00:00"
+        "published": "2026-12-18T23:29:07+00:00"
+      },
+      {
+        "id": "E3Wwx_HwXUk",
+        "title": "The Nerazzurri Strike Five in Lecce | LECCE-INTER | HIGHLIGHTS | Serie A 2026/27",
+        "published": "2026-12-18T22:39:59+00:00"
       },
       {
         "id": "ZFhFniGKsMY",
@@ -77,19 +87,14 @@
         "id": "zle055n1RfU",
         "title": "ALL ROUND 14 HIGHLIGHTS ⚽ | PRIMAVERA 1 2026/27",
         "published": "2026-12-17T08:00:32+00:00"
-      },
-      {
-        "id": "2kdzg-vamlo",
-        "title": "La Viola Passa al Maradona | NAPOLI-FIORENTINA | HIGHLIGHTS | COPPA ITALIA FRECCIAROSSA 2026/27",
-        "published": "2026-12-17T01:59:07+00:00"
-      },
-      {
-        "id": "MAE2hcfw7fI",
-        "title": "La Viola Through at the Maradona | NAPOLI-FIORENTINA | HIGHLIGHTS |Coppa Italia Frecciarossa 2026/27",
-        "published": "2026-12-16T23:10:45+00:00"
       }
     ],
     "Bundesliga": [
+      {
+        "id": "AQIZOXaqyMU",
+        "title": "Bayern Are BACK On Track! | FC BAYERN - WERDER BREMEN | Highlights | Matchday 14 – Bundesliga",
+        "published": "2026-12-18T22:39:05+00:00"
+      },
       {
         "id": "EsIPLYDUkKg",
         "title": "Todos los resúmenes · Jornada 13",
