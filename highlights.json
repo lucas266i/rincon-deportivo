@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T05:12:25.828953+00:00",
+  "updated": "2026-12-20T19:22:35.652699+00:00",
   "leagues": {
     "Premier League": [
       {
@@ -14,6 +14,16 @@
       }
     ],
     "LaLiga": [
+      {
+        "id": "4YJIo8-_ikU",
+        "title": "CELTA 0 - 2 ATLÉTICO DE MADRID | RESUMEN LALIGA EA SPORTS",
+        "published": "2026-12-20T17:25:27+00:00"
+      },
+      {
+        "id": "L1D_s0Cr0Pw",
+        "title": "RAYO VALLECANO 3 - 2 MÁLAGA CF | RESUMEN LALIGA EA SPORTS",
+        "published": "2026-12-20T15:13:09+00:00"
+      },
       {
         "id": "eI0LgvGgLqs",
         "title": "FC BARCELONA 3 - 0 REAL SOCIEDAD | RESUMEN LALIGA EA SPORTS",
@@ -43,20 +53,39 @@
         "id": "X7NkMFNJ8hM",
         "title": "RC DEPORTIVO 2-6 REAL MADRID 2016/17 | Resumen ampliado",
         "published": "2026-12-18T11:00:03+00:00"
-      },
-      {
-        "id": "d9rk42d2jBA",
-        "title": "The Highlight Hattrick of MD16 by Goalitos LALIGA!",
-        "published": "2026-12-16T03:00:31+00:00"
-      },
-      {
-        "id": "wCAOEtFQjXM",
-        "title": "Todos los goles · Jornada 16",
-        "published": "2026-12-15",
-        "externalOnly": true
       }
     ],
     "Serie A": [
+      {
+        "id": "PwmVecpQEpg",
+        "title": "Il Toro Torna A Vincere! | TORINO-CAGLIARI | HIGHLIGHTS | SERIE A ENILIVE 2026/27",
+        "published": "2026-12-20T18:39:17+00:00"
+      },
+      {
+        "id": "tijLrDK2arQ",
+        "title": "La Ribalta Il Bologna! | FIORENTINA-BOLOGNA | HIGHLIGHTS | SERIE A ENILIVE 2026/27",
+        "published": "2026-12-20T17:29:10+00:00"
+      },
+      {
+        "id": "bZmZWjVamgE",
+        "title": "Varela Segna Ancora! | VENEZIA-MONZA | HIGHLIGHTS | SERIE A ENILIVE 2026/27",
+        "published": "2026-12-20T16:54:18+00:00"
+      },
+      {
+        "id": "Fr-ErhDB2Cw",
+        "title": "Varela The Hero AGAIN! | VENEZIA-MONZA | HIGHLIGHTS | Serie A 2026/27",
+        "published": "2026-12-20T16:51:37+00:00"
+      },
+      {
+        "id": "jNS4rwrJ3MQ",
+        "title": "Mandragora Does It For Toro! | TORINO-CAGLIARI | HIGHLIGHTS | Serie A 2026/27",
+        "published": "2026-12-20T16:50:32+00:00"
+      },
+      {
+        "id": "ApETvtHeOkw",
+        "title": "Comeback Win For Bologna! | FIORENTINA-BOLOGNA | HIGHLIGHTS | Serie A 2026/27",
+        "published": "2026-12-20T14:14:36+00:00"
+      },
       {
         "id": "3KJrN1qdGzY",
         "title": "I Bianconeri Dominano All’Olimpico | ROMA-JUVENTUS | HIGHLIGHTS | SERIE A ENILIVE 2026/27",
@@ -66,39 +95,19 @@
         "id": "_PB4Dn1l_1E",
         "title": "Paz Risponde A Pulisic | MILAN-COMO | HIGHLIGHTS | SERIE A ENILIVE 2026/27",
         "published": "2026-12-19T22:59:09+00:00"
-      },
-      {
-        "id": "Ra8aiwdMw6A",
-        "title": "Juve Strikers Sink Roma | ROMA-JUVENTUS | HIGHLIGHTS | Serie A 2026/27",
-        "published": "2026-12-19T22:24:45+00:00"
-      },
-      {
-        "id": "AziFPpt0tFY",
-        "title": "Ribaltone Nel Derby Emiliano! | SASSUOLO-PARMA | HIGHLIGHTS | SERIE A ENILIVE 2026/27",
-        "published": "2026-12-19T19:59:09+00:00"
-      },
-      {
-        "id": "4Q19WexL1jM",
-        "title": "Pulisic And Paz On Target At San Siro | MILAN-COMO | HIGHLIGHTS | Serie A 2026/27",
-        "published": "2026-12-19T19:39:52+00:00"
-      },
-      {
-        "id": "qHqI_EFffkY",
-        "title": "Wild Turnaround In Emilian Derby! | SASSUOLO-PARMA | HIGHLIGHTS | Serie A 2026/27",
-        "published": "2026-12-19T16:54:46+00:00"
-      },
-      {
-        "id": "ShQe0nQjMiY",
-        "title": "Nerazzurri Calano la Manita | LECCE-INTER | HIGHLIGHTS | SERIE A ENILIVE 2026/27",
-        "published": "2026-12-19T01:44:12+00:00"
-      },
-      {
-        "id": "rjvbgT0TY0Q",
-        "title": "Goleada Biancoceleste allo Stirpe | FROSINONE-LAZIO | HIGHLIGHTS | SERIE A ENILIVE 2026/27",
-        "published": "2026-12-18T23:29:07+00:00"
       }
     ],
     "Bundesliga": [
+      {
+        "id": "X64A8mBMd3M",
+        "title": "DAGHIM Strikes Beautiful! | UNION BERLIN - HOFFENHEIM | Highlights | MD 14 – Bundesliga 2026/27",
+        "published": "2026-12-20T18:32:21+00:00"
+      },
+      {
+        "id": "T-6DUjyVg3A",
+        "title": "LAST-MINUTE DERBY-DRAMA! | SC FREIBURG - VFB STUTTGART | Highlights | Matchday 14 – Bundesliga",
+        "published": "2026-12-20T16:32:50+00:00"
+      },
       {
         "id": "x-60PtVXA_U",
         "title": "Nkunku stars as Leipzig knock Dortmund off top spot! | RB LEIPZIG - BORUSSIA DORTMUND | Highlights",
