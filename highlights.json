@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T02:42:58.203336+00:00",
+  "updated": "2026-12-22T10:23:43.199194+00:00",
   "leagues": {
     "Premier League": [
       {
@@ -62,6 +62,16 @@
     ],
     "Serie A": [
       {
+        "id": "a4Hu0_PoUBk",
+        "title": "ATALANTA-NAPOLI 2-2 | EXTENDED HIGHLIGHTS | SERIE A 2026/27",
+        "published": "2026-12-22T10:00:25+00:00"
+      },
+      {
+        "id": "USmezRs9_0c",
+        "title": "MAXI SINTESI ATALANTA-NAPOLI 2-2 | EXTENDED HIGHLIGHTS | SERIE A ENILIVE 2026/27",
+        "published": "2026-12-22T10:00:06+00:00"
+      },
+      {
         "id": "EWAlLLVD0gc",
         "title": "EVERY GOAL Scored By Donyell Malen So Far This Season | Serie A 2026/27",
         "published": "2026-12-21T15:00:04+00:00"
@@ -90,16 +100,6 @@
         "id": "DDCdCuphkI4",
         "title": "Poker Al Gewiss Stadium! | ATALANTA-NAPOLI | HIGHLIGHTS | SERIE A ENILIVE 2026/27",
         "published": "2026-12-21T01:44:09+00:00"
-      },
-      {
-        "id": "_-HIzigaNIg",
-        "title": "I Friulani Tornano A Vincere In Trasferta | GENOA-UDINESE | HIGHLIGHTS | SERIE A ENILIVE 2026/27",
-        "published": "2026-12-20T22:59:07+00:00"
-      },
-      {
-        "id": "GMQVzvfaQkw",
-        "title": "Points Shared In Four-Goal Thriller | ATALANTA-NAPOLI | HIGHLIGHTS | Serie A 2026/27",
-        "published": "2026-12-20T22:13:18+00:00"
       }
     ],
     "Bundesliga": [
