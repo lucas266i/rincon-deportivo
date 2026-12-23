@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T01:27:19.104745+00:00",
+  "updated": "2026-12-23T10:16:34.453807+00:00",
   "leagues": {
     "Premier League": [
       {
@@ -19,6 +19,11 @@
       }
     ],
     "LaLiga": [
+      {
+        "id": "4pS_giMvHoU",
+        "title": "The Highlight Hattrick of MD17 by Goalitos LALIGA!",
+        "published": "2026-12-23T03:00:23+00:00"
+      },
       {
         "id": "wlUWVkHApts",
         "title": "TODOS LOS GOLES de la JORNADA 17 | LALIGA EA SPORTS 2026/27",
@@ -53,18 +58,13 @@
         "id": "0rOsyl858kw",
         "title": "DEPORTIVO ALAVÉS 2 - 0 ELCHE CF | RESUMEN LALIGA EA SPORTS",
         "published": "2026-12-20T19:33:26+00:00"
-      },
-      {
-        "id": "4YJIo8-_ikU",
-        "title": "CELTA 0 - 2 ATLÉTICO DE MADRID | RESUMEN LALIGA EA SPORTS",
-        "published": "2026-12-20T17:25:27+00:00"
       }
     ],
     "Serie A": [
       {
         "id": "k1UWnh_oU_E",
         "title": "La Lazio É Supercampione! | INTER-LAZIO | HIGHLIGHTS | EA SPORTS FC SUPERCUP 2026/27",
-        "published": "2026-12-22T23:58:46+00:00"
+        "published": "2026-12-23T07:36:16+00:00"
       },
       {
         "id": "y-M5ZV1b3ec",
