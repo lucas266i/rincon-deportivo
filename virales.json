@@ -1,50 +1,203 @@
 {
-  "updated": "2026-12-24T10:42:31.771088+00:00",
+  "updated": "2026-12-24T18:58:07.308297+00:00",
   "items": [
     {
-      "title": "狩野監督「粘り強く戦う」 サッカー女子W杯まで半年",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBTbzVWOGVyYzV2QVlveW5HSURwaE5EUjVkNFVZd2ZmYjBydmVsclc1WkVTSUFnUElUdWJLbnRyUGF6QVNoVGNaMDlibk9JUGs5VWctMVp0b05LZw?oc=5",
-      "source": "北海道新聞デジタル",
-      "date": "2026-12-24T09:37:17+00:00",
+      "title": "Lightning Strike Kills and Injures People at Soccer Tournament in South Africa",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPMi13akRGcEhGM1JPX3VqaEpQelhPdUlmWmhGSHF4ZWt1OTJjWlA0V2poYml5T0JTLTJQSFFNems1d3FVSEZBU2ppeU5jb3Jxd1hXZXFYSHkzdnNOQ09lcHBLaU9kWmEwWFVmckRTSWxzc2NYTXRuNE5KT3JGci1aeXE1ZXl1TFNkdFZFTlFoaVJlR0NNQlpxazNfRklRLU5YRGx3QUt1ZF9hNnBlQ0J2ME80UnYwUmJi?oc=5",
+      "source": "Bleacher Report",
+      "date": "2026-12-24T17:43:29+00:00",
+      "country": "US",
+      "mentions": 6,
+      "score": 118.76
+    },
+    {
+      "title": "Atlético anuncia Cadu Santoro como novo diretor de futebol",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOa3hBY3l0X1NoQkRlTG8zbF9ramZmOTR5Um4zODdHbE1PWGVfN0hzeVVRMXFNeXJiNm9fdWMtMHp5eXBtRGxLdlV6b2doY0RzbndDMXFIVEY0ekJuRDN2Vm1XWTFfUjZqZ2dtNHd4cEZwcG5fZ2RYRjUzVW5wYWUydVVSSTYtYWd4b2NF?oc=5",
+      "source": "FalaGalo",
+      "date": "2026-12-24T18:11:51+00:00",
+      "country": "BR",
+      "mentions": 5,
+      "score": 107.23
+    },
+    {
+      "title": "Seis personas mueren fulminadas por un rayo durante un partido de fútbol en Sudáfrica y otras 16 resultan heridas",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQSjVkZVpIT1E5YVlYSG5tSDZDemVhVFBpSFA4Q21SaDlWV05abnd2LVIzVnpUc2RQX1BqeEN5Zk9jSTJfd3NFUzFZemx0aEJrREttVEhhc0lZU2l2MkRuV1lCbHRjcjlQa1poY3hTZ1YtZjl3R1FyRHI3SUJlZzJDVDN5U2J6UDYxVXVOejFNdThQMDA4S0VpQlBkSEZ1dUwzM3hEQU9JTm1LZUZIYS1sTWNobWxETTc2SlhVcEFjcExfa25FQ0RMSEpDd3ZheXJKNlpjYWg3azc?oc=5",
+      "source": "Aragón Play",
+      "date": "2026-12-24T16:12:18+00:00",
+      "country": "ES",
+      "mentions": 5,
+      "score": 105.24
+    },
+    {
+      "title": "Six killed after lightning strikes football game in South Africa",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9HamlPeGk0SHp6cGZncTRaMUVDTzBFUlVWUkt6bE1yX0E0TkFEcllPY09feGdsaVZQamRPTUpxZThpNW40cFVPYThQN05Qc0VWcDZ1SklTVlE5ZEJSeFpHTVVCRVM?oc=5",
+      "source": "TRT Afrika",
+      "date": "2026-12-24T17:32:01+00:00",
+      "country": "ZA",
+      "mentions": 4,
+      "score": 94.56
+    },
+    {
+      "title": "狩野監督「粘り強く戦う」 サッカー女子W杯まで半年（共同通信）",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9Idm9DeER0NE02a0FUMGVOYTJqUVc3V0doMVJSMkxjSnptQ25ackZrb3JvTHRPaVFncWlXb2FUSFZRaHJoVE84T3p3UE5aNXU1RmM4Zkxad1BCbWlfLXJkZmgzendJZ2R2T0NDaHpvOG00M2c5a0Y0NUhYOFpEek0?oc=5",
+      "source": "Yahoo!ニュース",
+      "date": "2026-12-24T09:29:04+00:00",
       "country": "JP",
       "mentions": 4,
-      "score": 94.91
+      "score": 86.52
     },
     {
-      "title": "Seis personas mueren fulminadas por un rayo durante un partido de fútbol en Sudáfrica",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQZDNTdXhpSkxEWDZUaURzN2lYeDFsRU1UakRpQ0xkRi1xWWVSZTVFM3lqYkNxWkt4ckpPdkZTRGd1cjBrU2NrUjZOdVZRbVNmbUhIZ094TEp5VExTdV9BX3lfb0ZmR1JlNEdsZGlQc0tFNW1aN2JLQm5IdVpNUDBsZWFxcUxDaWl4d2ptVHZraTNsMXpKZE5zODhsY9IBmwFBVV95cUxNd3VsdTlBOUpNenJzMkFzc1hpRk8zaHR2UGZKdW5pMXc1aDBHS1p3TzNTc0VjSkxDZUxTRnlYUjFpY1c1dmZjbnEwWTc1cFE0VlNpdE1la09SUjc4VUJpQnFKM1BjcDhOd290eWhhNlRDdEhtWC0zREwyNnJqdkR5Y1pDNEpUUjYyMlR4RHh5dGJQZFNlQmV6d1pUOA?oc=5",
-      "source": "El Periódico",
-      "date": "2026-12-24T09:50:45+00:00",
-      "country": "ES",
+      "title": "17:37 Koma nach Herzproblemen: Früherer Fußball-Profi wieder bei Bewusstsein",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxORDU4MkdKaF9pcGVLU2ZxUHkxN1JmMjl3dTBtaGROb0hBUzNYN3pXNjhjT2h6V2NobVhSejM5VmFCUUN0TUt2bldEYW12LW5hVThBNnpBYngxWnZ6ZnZRZHJXbmNjVmV4TDFuSFVfdHZ6LVBmUWdqb1lJYUtJelNVSDlFcWhvM09lamp0MS1VNHJOd0thaUpJVDN6QVBEUlBpOW0td0dhMzV6cUpHdnV2d0kwUWtTaU9GR2lKNVk0TmtOSGJKZlFkU09aT2hoRWtSWkt2OUNpVVU?oc=5",
+      "source": "n-tv.de",
+      "date": "2026-12-24T16:37:00+00:00",
+      "country": "DE",
       "mentions": 3,
-      "score": 83.14
+      "score": 81.65
     },
     {
-      "title": "Lightning strike kills six during football match in South Africa",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQa2tnbWppdDczdFM1QkZTNXktMVJKWlZaRnZrOVY5VUgwN0JEUF9jcFFORktVS2M2a19qOVY4N3JJOVptaHgxOVBzUm9sdXpCQml1Y3RKVkcxUEhZWWFQdzFRS0tIUFo0cVFoeVlXNDNudDNVYjk1YUZ1VGxGYXVoblZqYzZiQlZ4Ri1NZXp5cWdmUWhtRmRHMnFJekRqeTNDOEdYbEt1X1R4akc1WlBReU13dw?oc=5",
-      "source": "The Peninsula Qatar",
-      "date": "2026-12-24T09:46:36+00:00",
-      "country": "ZA",
-      "mentions": 3,
-      "score": 83.07
-    },
-    {
-      "title": "De Primera a la última categoría: todos los campeones del 2026",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxORURhcXJkM3REbHBNcVJsZ2E2a01zWXBxaWN6amZLa3VFOEZMUzVTTHhzNGMtY3J0bUN4NklqQzdVbS1Pci0yS0dHWEVRWTVtSWdGNTd6OFVOM09tc3NGYU1GbjRxaGI1U2szSGxqRGZfSHdJMmVqbE9ub0FraTJBcHFaOVlFel9JSEQxaFMtSllMb19pdVRGZWhNamZITzBVVlc1Q0lVZ3ViRHhYRWszcWxJalMtM0Rw0gG-AUFVX3lxTE54bkg1Sm9tenROa1dtRzJSSzRDSHpGem9GSXpNTzRaYlBGLUI2alZkcnFFY2VOTFkxWlNFUy05LWJ1R2JCSFN2aGFUTGE2RVF0SDJDTzVIZUFXYUYxX0tlbUVtLTdjYm1pWXJVT0dwYTAtejV3ZGFUY1UtTHpFRmRPZGFQTldJb3Z6QW9rZllyNkVVQTA4YnZsTVhhOUhrNXdMcTBvUWk4ck5pZTRnUVBOalZxYTVSMEdZS29aUkE?oc=5",
-      "source": "Alerta Digital",
-      "date": "2026-12-23T23:40:07+00:00",
+      "title": "¿Quiénes fueron los mejores mediocampistas del año en el fútbol argentino?",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5uYWtYWkpwaWxsNFIwNnhScW5TV2l6eEdOcTl0RHhLZ2VyOUR0TjRDRzZpNnNicTAtcjZ1cmJ5VHlxS0lMMmZrZXl4Xzl4RF9RUHVMNmlnd1lyR1E?oc=5",
+      "source": "www.actualidadparana.com.ar",
+      "date": "2026-12-24T14:18:30+00:00",
       "country": "AR",
       "mentions": 3,
-      "score": 72.96
+      "score": 79.34
     },
     {
-      "title": "La Selección argentina jugará tres amistosos en Asia tras un nuevo acuerdo de la AFA",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOb0F6MUVpNmxKWW5ZalAxc2JjMDdBdGxIb0ZteWhHcGNCVEpEak9BaTJHelI3ZGo1ZmdCVnA3ZkFQbWxKMmVJNzNUb1hiVk9CU1UzcUNzSTJTMTc2dFQzNXl6U2d2dUdIZk95cVhEV2NLSEhxQktTNHdGR0RrYkJXWFMxcC1QRFRDRlVTVUt3UEViNHItV2RzVEdwY1FhQW0zQXhsa3ZaNA?oc=5",
-      "source": "Diario Núcleo",
-      "date": "2026-12-24T10:01:09+00:00",
+      "title": "Qué pasó con los equipos históricos del fútbol argentino que desaparecieron",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPYmtoZi1qaDVlcmI1VHcyaUpIeEdiVG1CRFptcWVlb1dWRjVFVVhGc19aVHJLbnRELTVRQnNkUzRBaElxcGx1M3VhZnBiVV9fazZwUEdOLWdzbk1jamFoQnVKWVRWalRYd3pQeC1CQk9qdm5JQmlyMnlwdFFZWUdpUmpTelNNb0pwT2JaOW8xckVEWUxxZ1dYUTRWM1hCUjRCd2dXMkdjM0JQcGZ5eTYxVnlORlNHSjA?oc=5",
+      "source": "FM Alpina",
+      "date": "2026-12-24T17:14:02+00:00",
       "country": "AR",
       "mentions": 2,
-      "score": 71.31
+      "score": 70.27
+    },
+    {
+      "title": "Salomón Rondón, la explosión del fútbol mexicano en 2026",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPQl95UUJUcUxnUWF0eG43VzFIXzMzcDBnampWRUlBUUdkeThERkQtS3c0cTN6ejFKZjJFNEhYNy1aWHdBcDNPR2QyZ0k4SHJtOGdvdTNUX1hWMzhQM1M4ZFBRX29IQXIzZjEtOWJqSkgya2VWVnVZR3RqU3RVNzFtMFlZM2FWbEhweVk5cnRIcWRhYzJlSFJBaGRVMHJtU2VnWDBMOFpJSXlXTTZi0gG6AUFVX3lxTFBIdUVhTkd0bVk2amZlczM4VjBCNHJHNC1QaUxmalR2QlVmbkxES21oQWFVa29GR3Ixa0RHei13QUJPTEZSNlZuRlg4djJYVjdtS1I2RFd3VUt2MVdxQlFNMGlUS010REZWQURpTE5KcE9SYUJaS3duMVJvQm1vc09zdVNYMDloUGdDb0MxdnRJaVU2VUhoLWJ1U0ZJLTJFNnM4QllHZ0VGVGFnSUZ2cnJSYXgxWGpTUVNrZw?oc=5",
+      "source": "Mundo Deportivo",
+      "date": "2026-12-24T17:02:45+00:00",
+      "country": "ES",
+      "mentions": 2,
+      "score": 70.08
+    },
+    {
+      "title": "Altas y bajas para la Liga BetPlay 2027-1: así se mueve el mercado",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPaHM3d0F0X3RmbWpBUVNxR083QmJuNVM1M2JIMkF3MktRaFpfeEk3VkZVMkthOTRtM1M2MFNaU3Vsa1J2Q2l6ZHp1UlNrSW03Sl9wdTE0SVJCbmFiXzN6VEhwWnVIX3M5RThPU0plMXZiaDZoaUlpaDNvbE1WWjBYNHdaTHl2dkVhLXRzMVJXTHN3NnV4YVU3eENrMFg4UzdYNGRvMENsSE1JTEFUV3FiemJ1NDhMRjhVa0tjUE45ZDMwUQ?oc=5",
+      "source": "Win Sports",
+      "date": "2026-12-24T16:40:42+00:00",
+      "country": "CO",
+      "mentions": 2,
+      "score": 69.71
+    },
+    {
+      "title": "Atlético Tucumán y Deportivo Madryn disputarán el partido más largo de la Liga Profesional 2027",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNZG5VRFhLdmdZZDFZN1JKVXc5SmhiYnM2ZnQ1aklqVlVHYnZ1WFpYUXJEbS1uLWpQaXE4QUwxOTJJRkFlNjBkZ2g5RUFOOTdCOVVSb3ZKQ2w4YU1PX25JaWFRM0VxMF9NdzItQUwyU2V5YWJpWU5Dcm0xWTdRc1haTHh2elhENlJaYWMwQmhDR1g4Q3ZScThGNGNFZ21lZGpETG9xRDBQckFFSXhsQ3luZk5Dc2lzMzhGbzl1TEt5NTBScTlIX3dpd0tOWVZVLUNKZXF1QXJNREJzbDjSAeABQVVfeXFMTUZNQmhHMHBnQm0zUDgwLWR3OUNVaDNEcFlNWGowb2FVQ05zakVBbDRYdEJ6cGhaX0RNNFJCUldPaUZCOFdmcTJacW1EQ29ZZHU3YVpzc1ZsSGVzcm92REpXVFBrWGMtTGp1YUFhNEpCc2lKRW1lRndWbFROQlUtTDBJVGRHUmZyVzFrZXBIOHIzY0VaNk9qQ25LUnRfZXdYMXB0Rm9FOHZnUWpvLVotQWJtbFFyeWIzdlNFNUtpdjBGUVhBd3BTVnh1bkZpNF9Yb0J5N1ZrMU9RUjY4dXpyT0Q?oc=5",
+      "source": "Cadena 3 Argentina",
+      "date": "2026-12-24T16:39:32+00:00",
+      "country": "AR",
+      "mentions": 2,
+      "score": 69.69
+    },
+    {
+      "title": "Report Inter plot Donnarumma move as Man City exit expected in 2027",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE8zQngyYzFudV9sOWdyR2M0OTBUa3U4dUVNQ1EtWUh6S3dPTDV1N3pDQ3AzMVJBZlFOajdPR2t4LTFScGh2MUhvbHBtbFR3VUZvTlZFZVJUa2tyM0J6ZDlWcEFGYm96RDNEZEN5bk9mVk5taWFNS1J4cm9LWdIBgAFBVV95cUxOdm5JRVJWVE9tTkdfQmlsMVVKZTlaRTRLdUlQWVRacGJjYXQ5cXpGYVJrc2FfQ0c1VzJYbFY2NjRRZEdwSXlQVU42eXBvX25NekluaWlwTFl5ZEREalRKQjdXVTVkWnNQWWVwWjExaE04TUNOSm1XMXVVY0o5eU1pQw?oc=5",
+      "source": "Football Italia",
+      "date": "2026-12-24T15:56:15+00:00",
+      "country": "GB",
+      "mentions": 2,
+      "score": 68.97
+    },
+    {
+      "title": "AF Algarve tem abertas inscrições para o Curso de Treinadores Futebol Grau I UEFA C",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPX3llNVVCTWVIS3ZtYWRjN0ROTzk3RlNITjc2YzJ0cHl2QlJsd2hrb3lydFNZd21hUGZTYnZ6ZXlZYVczODJaTkFmU2NURDhXTVhzV2ZGYmVWQ1FGR29KLU8ydk9udFdKTnhWaWRXOE5CU1JTaHFmSWJpaHRMMWVBbFdIYVQ5RVNkVVp0YmFWaGt2Z09OOTZwcDdLUmtiZDFBdnNndHk4dlZKc1ZqQll3eEFuMHZ1LVhSWml3TGFn?oc=5",
+      "source": "diariOnline Região Sul",
+      "date": "2026-12-24T15:49:00+00:00",
+      "country": "PT",
+      "mentions": 2,
+      "score": 68.85
+    },
+    {
+      "title": "La picadora de los DT del fútbol argentino: en 2026 tampoco se salvaron los pesos pesados",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQRWhhZVZwanZWMG5SU0Y2TDJQMmd1dy1oQ0VKaXM2Z2VSU2s5VWhDVHV6emhSeG5vZmtmakZvRFQ1aUtJTk9GcG1mb2twTGk4ajJhTHRVOW1VVFE4QTV5Rk45UFJsLTVnU2RrVU9paU5kbUpTcjFlcC1PYThKczRMZm9KN05fVHd3TTEtU0RfNEhSZzhGc0Nvc3gxNElYTzNkUTBmQk04aGdRUngxZ2Z1dlpJb1MwaVVBVjhUYmYtUXpTNVRCUlVvRTR5bjg?oc=5",
+      "source": "Marca Personal Web",
+      "date": "2026-12-24T15:46:39+00:00",
+      "country": "AR",
+      "mentions": 2,
+      "score": 68.81
+    },
+    {
+      "title": "Football. Thierry Henry dans le staff de Roberto Martinez avec les États-Unis ? La piste se refroidit…",
+      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPQmZBcFlxYVFBN0dTWUFJbXl2T2JxSXFzeEVXMHRzLUZCeVJOTXpWYldQU0N1VVphZ29FcTFTRzI5T1I2LVgzQ3c3bGd4WEEwenZhMFhHRUM0WWhmenRndExEU0gteHFiaENHOG1pOFM1YXlpRHpYcEhndFc3eVNoZnRtaWdtRnhncExiODR6X0c4VWRJTTM4Q3JnV3c5a0JmLWtqVjMxdFdrUktFZVpZY01oOFZtVmpSNVdXdXdOcjVBS25GY2JJbnN5c0FnUUNPWm5rZFRQZlRjanl1UFFUMVlnVUc3T2ctWndKcDVYRkkwb3Zu?oc=5",
+      "source": "maville.com",
+      "date": "2026-12-24T14:53:00+00:00",
+      "country": "FR",
+      "mentions": 2,
+      "score": 67.91
+    },
+    {
+      "title": "Calcio femminile, torna per il terzo anno consecutivo l'album “Calciatrici” di Panini",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQeTRUX1pXeXRYSjBLeGdQUmllU2pJUkxvc1hCOVJIaTc3eXJIdlc2eWtyUTFWdWgybVNIal9US0l6cnVfcFZNcmcya0ZtOFdCOFRUM18xWmthY2lkdkFmbHN5U3B0TG5NbEFjb1NUUjliMnJtc2Rob2FQc0s0OXluTUVRR2NxYXk4a1hsZk81QkY4d2NsenpoQzVIQlc4ZmxUN1dFMjF4dWllakpUSWhLcEEtamtvS0FqbVFFQllTakZBanl4d0hHeUxlNTY?oc=5",
+      "source": "Social Media Soccer",
+      "date": "2026-12-24T13:49:05+00:00",
+      "country": "IT",
+      "mentions": 2,
+      "score": 66.85
+    },
+    {
+      "title": "Raio mata seis pessoas durante torneio de futebol na África do Sul",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPRnM2aUM0SmVRUUtKcHlLZWpDY3lmNW1DYmhYSjY4SWJ5ZjY3TVd0X2E2eC02dzZ0VXE1QTd2T2JRVjJXRkdDZ3ZfVk5GQ2JnbE54WXBrMzRDLWxsbW90Y0YycmRWYVZKYUtEcXZBMWNLUUJCcWM2VE9jX0Y4WlBKRFNwbTVzVWdYYTdyeXFIRlo4ZU5YOHk3Q1NDTnNOMldKMU80c3ktWmJJWFJKR2xYdlJFajE3STF6?oc=5",
+      "source": "O Jogo",
+      "date": "2026-12-24T13:32:00+00:00",
+      "country": "PT",
+      "mentions": 2,
+      "score": 66.56
+    },
+    {
+      "title": "Jogo das Estrelas celebra o futebol de várzea no tradicional Campo do 13",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQd09YSDVFTy1mMWIwa1JFaFdlSGp6MVJ3SnMteXZIZnpxYmdjVzhpLXZjbWtvOVFGU0F3VGQ5UTQ4TERjVE55bU9uRnFOT2h2Nm8zVFVOZWRSV2pFSzU5MHBwQWFsRkc3bUE5UVRLdWlESTlzUENsVVhpQ1NqS1pYR3BtU3lyQVdzXzI3OTJsdzdGUkdOUmZ0dWc4bGVTQmZnOEM3SnV5d04yM2s0T0todnV5NVA?oc=5",
+      "source": "estadomaior.com.br",
+      "date": "2026-12-24T13:14:00+00:00",
+      "country": "BR",
+      "mentions": 2,
+      "score": 66.26
+    },
+    {
+      "title": "感動・興奮！ミラノ五輪にアジア大会、サッカーW杯やドラゴンズ…2026年「ドデスカ＋」スポーツ名場面",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9VcWlKejRiZ1ZGTnJCck80SjNqc3V6Q1ZjNE5ySHJ3UFQ5czJrT2VsVzRuTm5BVWxyZDR4OG1tVTJXaS1mVkZDcFB1RDVwMlRWcXfSAWRBVV95cUxOckprWm5tYjdCeTA2VWdWRlRzUTd4VjV2WHVJV0VqVU5QWnFrWDI0SzA3U0pmZU10TWtfeDdRSTJOb2prNjdSNkdvcVBiREktMWg3SERLdDUzdnlZb1Q3VENWSnVl?oc=5",
+      "source": "名古屋テレビ【メ～テレ】",
+      "date": "2026-12-24T12:13:00+00:00",
+      "country": "JP",
+      "mentions": 2,
+      "score": 65.25
+    },
+    {
+      "title": "¿Qué le piden los clubes de Liga MX a Santa Claus?",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPNG5SeUhCRUJCQ181Ync0aHg4MW0ycVpIejFUUG0wVFBTSFlCdWFFUkdsXzlSZHpaa1dLTGxKSFhuLUlGTks3dW9PVVVpbm1Vb2dVcFRaX3N2Z0tkekpCVW1hMU5CRnEzRzE3TE5MdjNRTU5PazdFTUJzTVYxUE83X3A0aXJzbURiTkw0?oc=5",
+      "source": "MURAL | Periodismo independiente",
+      "date": "2026-12-24T11:33:39+00:00",
+      "country": "MX",
+      "mentions": 2,
+      "score": 64.59
+    },
+    {
+      "title": "Football : six personnes tuées par la foudre en plein match en Afrique du Sud",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOcUNFTGxiVG1NWktVRzFHRVU0aFV5ZmJIU2NZWk81N01mRTJpQ0FTeHhnS2FCMjZkUDFmNF9XNVFoN1hzeld0amR1RHJQY0VkLW5fczBPdXljOWtiLWVLQWpONHJGdkNJUmUwSWpXTmZwX21HeVFyU1dtanNSZUFNSENDZVUzTkpGQzZNakNFdXRTaEtXNy12YXdVZTZ1YTV4SHEyUlp5bklNYkk4R0p0M21Kcw?oc=5",
+      "source": "CNews",
+      "date": "2026-12-24T11:13:42+00:00",
+      "country": "FR",
+      "mentions": 2,
+      "score": 64.26
+    },
+    {
+      "title": "Balanço de 2026: Onze do Ano do futebol português para a redação de A BOLA",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQUXJoblJLbU9tZWNSemNVbDh1a2pnYWJOTUMzZ0kyQjh5Q043WFNqbER1NTZDRkluamROUVJQeExJMEgwVUo2aXNxWEp5ZDN1QXc0TTYtLVJlZUtxWU5vdzZSdUIxcDE4ZThCWDAtX3FfRVhTSmdRUlFSR0EzWlBiTHI5dlNwU0IzbnRyTEtGZDZMQ08xbldOc1Q1SjFDandaRlJqSTlxUDdhQmJtcm5ESHpQak9qb3p6VklNNThUeXU?oc=5",
+      "source": "A Bola",
+      "date": "2026-12-24T11:00:00+00:00",
+      "country": "PT",
+      "mentions": 2,
+      "score": 64.03
     },
     {
       "title": "Balanço de 2026: 10 figuras do futebol internacional",
@@ -53,25 +206,7 @@
       "date": "2026-12-24T10:00:00+00:00",
       "country": "PT",
       "mentions": 2,
-      "score": 71.29
-    },
-    {
-      "title": "Altas y bajas de Liga BetPlay 2027: así va el mercado de fichajes",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOUVJKRXVfMzV4YjM2ZHQ1cnhpX2tJYkNWX05TZjB6NnU0d2tXY2RKb2dhWkJfMzl6UmZycUtEYTh0clkwQUpGTlRBd2wyNGZZeEM5R3FuTng4SXRucFRKWDdiYXoxTVRKQlBuaGEzTnBMdWs5YTlrdkNBNmRNVGctVDFkVFo1TXFwLWd6a084MFNKLXJfclFWYi01NXQwa0FkanJfai1NcWhUZ3lMX3R6ektXZUpITWFnYV9GMzY5YkNlYlhuYk9fX3piNzIyU1hsVFHSAdcBQVVfeXFMTmNHVzN3ZG9fNjdGbFRDMXg4dUZUa3JNYzVMTzgzbnY3eFpDV0wtbVlBdk91SVRuRlplb0xtNFpMQm52cVp6cDJmS0hYZ2lYTTdKd3B5TXF3YjU4Y3JMSnZBSURHZVhYelhlZlp2ZUF4d0VNc05uanFBSzNvOEZsbEtldmJlUHRwbjVrZmI5NjgxZ0FoQTA1d0t0M2dZUjNVNVdoWUFTWmtOUFpQZnhhLVV1ckFYX0xsM1V5Rkk2aXdGdU9PeFFRckNKVUxhY2ZWVjQ4aElublU?oc=5",
-      "source": "Futbolred",
-      "date": "2026-12-23T21:56:00+00:00",
-      "country": "CO",
-      "mentions": 3,
-      "score": 71.22
-    },
-    {
-      "title": "Six killed and 11 injured as lightning strikes football match in South Africa",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQemJHZmlfcjk5VDdlQUpIOGl6WXFwY3M0bGlNZ2d2TUFiNGNCNVVHN0k4ci0zcEhNSVBjc2hmdzNtajJHV1lsX3pKdVBLTG95aUJtT2l6VEdGdHdaNTdvNHNTeVY0QVNTUHhDT1RyYUYxeExSOWdhTkh1bmpFV0kzSm8zdFU5NVJGVy11OHFoVzFrSEE5ek1IbHpBbTZCUGk3c3hpZXdFZExYWjUyX3pBOXhrTjdxd3M?oc=5",
-      "source": "Pindula News",
-      "date": "2026-12-24T09:43:19+00:00",
-      "country": "ZA",
-      "mentions": 2,
-      "score": 71.01
+      "score": 63.03
     },
     {
       "title": "O futebol não pára em todo o lado: vamos ter 115 jogos no Natal!",
@@ -80,7 +215,7 @@
       "date": "2026-12-24T09:43:00+00:00",
       "country": "PT",
       "mentions": 2,
-      "score": 71.01
+      "score": 62.75
     },
     {
       "title": "神村学園男子サッカー部 今年もJリーガー誕生へ プロ内定3人が意気込み語る（MBC南日本放送）",
@@ -89,7 +224,7 @@
       "date": "2026-12-24T09:38:13+00:00",
       "country": "JP",
       "mentions": 2,
-      "score": 70.93
+      "score": 62.67
     },
     {
       "title": "第50回 日本クラブユースサッカー選手権（U-18）大会 2回戦「ジェフユナイテッド千葉U-18」試合結果",
@@ -98,16 +233,7 @@
       "date": "2026-12-24T09:11:03+00:00",
       "country": "JP",
       "mentions": 2,
-      "score": 70.48
-    },
-    {
-      "title": "Serie A interest in Hibs forward Elding - gossip",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQOVRfQllwaFNyXzhyR2RjaElhZm9PZFc2aTRRYUlDYXVfdm9xMk1HVlpWWHFGVk9sUG5BN2RuZGJZYWdvcmtrVUlkNG9xUDREQjZvNmt1ME5pNE41bURIakI4MEZ2OWY0b3N1WjM1VGhwS2swOUxTTms2TGJSejlzSUFxVG9WQTVBc19jTmZseXlDNF9m?oc=5",
-      "source": "Yahoo Sports",
-      "date": "2026-12-24T08:57:48+00:00",
-      "country": "AU",
-      "mentions": 2,
-      "score": 70.25
+      "score": 62.22
     },
     {
       "title": "第30回サザン・セト大島少年サッカー大会、出場32チーム決まる",
@@ -116,790 +242,664 @@
       "date": "2026-12-24T08:52:36+00:00",
       "country": "JP",
       "mentions": 2,
-      "score": 70.17
+      "score": 61.91
     },
     {
-      "title": "Figure du football dans l’agglomération d’Elbeuf, Francisco Simal nous a quittés",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNbURzdWc5Z1dyWV9OZ1ppODFMaHh5U25TSVl2ZzVCQkVKSGphbG1BRVhITmt2UWh5blJfQlJMTTdIRnlubFB1cGJOYUxBNHl2V3VCb1ZwVFJvRmNHajlxRFBPelNmLXlOa0tyUU5PSEJ3YkpyUHNVT2Q2RTNZNEFtZDVvbTZ4SUVVYkdQdkRsNjJIX3A0a2dNRFAtTlFaZGs?oc=5",
-      "source": "Head Topics",
-      "date": "2026-12-24T08:33:00+00:00",
+      "title": "Livron-sur-Drôme. L’école de football de la JS Livron a fêté Noël",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOZjZra2RwRUJpVjlvNUdJZ2U3SW95Rl9zRDBuUFFkYjlveGFHbDFyWXFQV2dMQ0F2cjBRU0JKSUUxZmJ5VjdsZnZuelJTaXNJRktrODNYVnZ3Q256anNGZ2JpRnVMSFlGUlJSb0FIdE5vZ3ZmU0tzVVN4VHc4MW1HaGR0ZlN2bnJGd1ZoNHpyOTdHYnRYZGNZdmh4ZnpjZ0hZUXRV?oc=5",
+      "source": "Le Dauphiné Libéré",
+      "date": "2026-12-24T18:56:30+00:00",
       "country": "FR",
-      "mentions": 2,
-      "score": 69.84
-    },
-    {
-      "title": "Qué equipos del fútbol argentino sumaron más puntos en 2026, categoría por categoría",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNQ0FXcy1jLWU4TUJweE5wWDJ2aGFJVktOcG1jRnBUazhLRG83U1o3eUF0SDEyMzFOcS1wdUZSUUNUQzhrNTVVcjIybTM0NjhxalRsSmRrVWVkY2NlQjVFVGRNNlIwODN1bmVXMlhjVDBrazBLdU1ibXJnT2lvVUxxRXk0MzN0U3hNamJ2SG1FLVRqVGJ3azdIaENBbnRIYkNLRUNDR0U4NlZsUHZmd1ZPcGM4WQ?oc=5",
-      "source": "El Intransigente",
-      "date": "2026-12-23T19:40:24+00:00",
-      "country": "AR",
-      "mentions": 3,
-      "score": 68.96
-    },
-    {
-      "title": "Six personnes tuées par la foudre pendant un match de football amateur en Afrique du Sud",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNYzc3akl3OUlBd0YtODNlTzhaLVNsSG1YbzhUei1jOF9UWDRXeWVJOTZtanFGdk5FWjJkbkFzNGRLZGtjUkZyVUJjMFdhZ1lZLXNVTWVsYVB2SnM4VUZCbV80UzVPeWdVUkdPQ0QtcldsQ3VnVUpmT0F1UjdqaVM0RDNIaER3eVFES1E2ZHM4TlM0YlhKWGZFRGJfR01sa2RIckZXTFpic0QzSFJxc081UkxuaUdOUklfVWVmVUdCRjgxd05DM1lueDNtUk5XSnRoVGFTVThB?oc=5",
-      "source": "L'Équipe",
-      "date": "2026-12-24T07:35:58+00:00",
-      "country": "FR",
-      "mentions": 2,
-      "score": 68.89
-    },
-    {
-      "title": "Vincent Wagner: «Nicht über das Ziel Klassenerhalt geredet»",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPV3dBcXFoVmFQbjdELWpqdzlNTnNTTThtZWl6WnhUMFlSTTBuaTkzc0NrV2ZzY0dqSEFtS0R6aXJUcUVDVUFhQ0tWYmZLZTNSaE9QTmJsSWFoYzdmeGVNS1N6anUzakRJV1h3QnJpcFlpMXp3cG1Yc3Q1WWZMazExWk9VY0hwT1oxOVlnMDltRUdzckh0dllLbGY2VnYxdVdyQVFpVE9NNUd2V2M?oc=5",
-      "source": "Vodafone live",
-      "date": "2026-12-24T07:33:00+00:00",
-      "country": "DE",
-      "mentions": 2,
-      "score": 68.84
-    },
-    {
-      "title": "Sarmiento (J) vs. Argentinos (22 de Ago., 2027) Resultados en Vivo",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQV3pzS21TQXRnZjhCbHhlWmlLNnZUMTRpZ2dDSEpISi1STFBKNnluMUtvMEJVUzNocUh2SkhKNXE2N1h1SmJURGFWaUJlUG1fUU01M0NyaDFGc3ZZVno1aWFVbHhDX3RWQ3JVTDFNNjJpWVd5WDFoN1VtWlUzNUN1d0pSZ1NjWXVUOFBhU1lieDlLMnZaMTFCWA?oc=5",
-      "source": "ESPN México",
-      "date": "2026-12-24T07:25:36+00:00",
-      "country": "AR",
-      "mentions": 2,
-      "score": 68.72
-    },
-    {
-      "title": "Bouaye. Dix ans après, le football-club sort son 2e album façon Panini",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPSVIwTXFQaFpyQmp1bzY4eE9QaC1WZHhiUmRqSWhxRFVMUENydUN3alNMRHgzc1NyZzRISnJiRDJ4LVNhd092V1VBd1huSEs1U1dDRHlrc19NY1h3eEtuWi1wcVFjcUtBbkN1WmtKeERRdFBXWWhFVTItOWRlSkNWYldxRlhESzZuTlJZdTdNVk9saDVZVmgyQUx5cUI4cG95cHBBeFZURTU3MWwxZXFNVmRPOHNqNEhkQjRCWE5HbnNfZ3RnQ1VHRnVlc2o3OXpXLUxj?oc=5",
-      "source": "maville.com",
-      "date": "2026-12-24T06:16:00+00:00",
-      "country": "FR",
-      "mentions": 2,
-      "score": 67.56
-    },
-    {
-      "title": "Football study ranks Maghoma City rise among England's best",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNNDl4Vjg5VjNXUUhDaFk5YTJYVFY5aTdsQTd5d0ljZnIxTG5xV1dXUm5NT1BnTkI0RmJpaEZlSE9rMFBfMGJ0U0w0amRicnItYV9qNkNzYWNWNFg3bUdJUnUwTXlRczlpRW5nNWNnLW9GWlZGcU1nczhpQ0ZWTUdWYW9QdUd1bDdTYXh1c2dQbHRqNHgxaW5UY0QzVUhHNVE4aERGaUp6dmd5S2x4R1Iw?oc=5",
-      "source": "The Pink Un",
-      "date": "2026-12-24T06:07:40+00:00",
-      "country": "GB",
-      "mentions": 2,
-      "score": 67.42
-    },
-    {
-      "title": "Look back on some top moments from 2026 Cincinnati high school soccer",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQb0laTHY5RjhRVTNHOW1JaklQRVBhbXhYRnVOMWc2RmNyejJMWjNLZGRHV3dXT3V4NnhnQWN0TnlHRTdtQmJFd2xJQnE1R0JPSjdFUnpDczJWTEk1V0JnUXlFWFpJdHpaRG54VkNFYlFxMFF6Y1pFZUtGY3MxUHdRQVFfNjFRV0VOUEkxN0pIUkFkVE50aG5rUy13?oc=5",
-      "source": "Yahoo Sports",
-      "date": "2026-12-24T05:19:00+00:00",
-      "country": "US",
-      "mentions": 2,
-      "score": 66.61
-    },
-    {
-      "title": "Harold Santiago Mosquera vuelve a Santa Fe: regalo de Navidad para los hinchas",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQNUE4TFNIMklXN3VhcEgyanhVcWtHTThRb3NMZFlJRkp1enpKeUVBLS1Fa3QtOFAyd19wRmF2V3ZmUlpHbnlaRERqd3hzeDJaS3ptNHZSYklLQ21ldTQ3N0MzUER0X1prSnhuaDhJX1FzaW1nVTNJZzRRZTJIdDRWMWc1Zk11bHBwSTlkVnVEeDgycHRPdU9nTWRxXzZ6VmtaYy1oblk0VUlNY3FrbXlDZmpteUM0Z9IBuwFBVV95cUxPSmdWb2RtTExleUthWUlmVW5BSGpkM01hQzE0UU9NeUZCa2ZzNEdFTG1tMVBfS25zWGpNVG9hdEItTU5uelV1elo5MExKLW1QcUpJMjFVdGMybTlmX2h1U0pFSFcyNU85MmtvTDF6N25hZFRNQl94XzdLX1RCYU9UZXI4RTRhSzVnRjA1WG5HS1J0NTMyT2ZGSkhMcGluVEVpZWtxQWRkZ3lkaGotaFhaNDdOdm42eTFqb0NV?oc=5",
-      "source": "Futbolred",
-      "date": "2026-12-24T03:44:04+00:00",
-      "country": "CO",
-      "mentions": 2,
-      "score": 65.03
-    },
-    {
-      "title": "サッカー＝リバプール、ハル戦でのファンダイク復帰は不透明",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQTGdkSUhvc2UzOGQxMTdqeDkzS1VueFhwalVrTkNTaXBkUDhiWFFMN2lJV1U1emFYS01SMG9OV0FWUEU3XzJzbk1UNF9EcThRa1pMSzNHMnpWLUpLY09XWWZiUDktQ1NhdHVMeEE4cUtvM3ZrTGVLQTAtMVNHOWIzUk5Bcw?oc=5",
-      "source": "Reuters",
-      "date": "2026-12-24T03:23:50+00:00",
-      "country": "JP",
-      "mentions": 2,
-      "score": 64.69
-    },
-    {
-      "title": "Jogos hoje (24/12/26) ao vivo de futebol: onde assistir e horário",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNeG9MemFfZk8xbmtKN3FKLW83NE05RF9PcV9SY0Mxc0cwRTFpZ0liSFFTOElIUWtoX2NXM25HYlJobGtuVVRhVDgzaE1RVTktaURqeVR1d1BlbVFJUTEtMWNpVzdkM2dwUHlMQWFkbWxQTGhxWFlTTkU2dXRjQWdSdi0tQUl0eG5CNDZRaXBRLWdEajdyVEJ4aDBpZ2ZfUTM0eGdwV09vNEowRU9WSjZCcUotaTNMQ2VBejBEZm1VN3NiRlIxeWh2WDZvamFXRWc?oc=5",
-      "source": "O POVO",
-      "date": "2026-12-24T03:10:00+00:00",
-      "country": "BR",
-      "mentions": 2,
-      "score": 64.46
-    },
-    {
-      "title": "Los clubes del fútbol argentino a los que más contratos se les vencen y deberán rearmarse para 2027",
-      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNMkY5QzV1cGlRV2dOLUczQUh1YzhERlNJb19HR0Yxd0liTDJLQUxCdmNFV3A3cFVVUnRCRFFQa3ZQYnRlOWgzR2ZCRGRjSU5jVmNrVnZIVk41TXIzeUJIZGRZdmpTNFM2VmtOYnN1eXg0SkVrY0laeGZYVVpYVmw4eElyQm9wMTNjRGZqYmVOX3RYWDZ6eVluRkxVQUlwb0VhckpZV3BVb2MtUlBZOExESWtEeEtYWmlwMFl4OGNqVTJGVkwyUkdEZTJTYnE5Q0RwbzJoSkM2TzRmZ2pnUkxQamNVSWt4dzRlbUxr0gHwAUFVX3lxTE1ETGpFYnJrbHB2MVprdHQya1V5Q05LQktPc2l1U21sRzIwMGV2VWxxUDQ2dHhvc01PYUxPb0FUeDdEMVp6eTNzSnc4TURNTU9tVm91OE5EbWx5eUM3anJCZlZWOEdFN01yaWtidFdNVEdiZU5CdWdMTzJnZVdoUjVPcE91U3pYcU5qSzh1X2lzVHR0azJ4aXN2RG1oVmI0Qlo1NkJWZXVCT2tBTGh0U2tPdlJSNVJxcTdzNFhWeXh6bTNOaFhKREZzN290b1ZtQUJ4Zmh4c1kzaW81VDB0R1ktazdOQkxJa3ZtcGJVS3FWUQ?oc=5",
-      "source": "Alerta Digital",
-      "date": "2026-12-24T02:00:45+00:00",
-      "country": "AR",
-      "mentions": 2,
-      "score": 63.3
-    },
-    {
-      "title": "サッカー＝マンＣ監督、ミス連発のＧＫドンナルンマを擁護",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOUVV3QWxJb1gxUVZhdmdLMjNnOFJ2OFpIc3pYQWFiMkQ0aDc4Wk9XV25yVFBCYmRaWUxKT0ZMMlRaUGJVWTZHemIyU3l0aUpxUnpmUmhKS3U2bngwcWZQSDlhSDc0bEdpZDRRcVVSVW9GZ0laRThiN3lweDc4R1UwSERVUQ?oc=5",
-      "source": "Reuters",
-      "date": "2026-12-24T01:27:12+00:00",
-      "country": "JP",
-      "mentions": 2,
-      "score": 62.74
-    },
-    {
-      "title": "サッカー＝アーセナル、戦列離脱のサカが年内に全体練習復帰へ",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNWlNPUHhLdWFxWmZPTGhjLU5MZk5PY3IxZzZoMk1UbjlDMVJ6QXhRTlctMlpxdm1hUlVCZUJ0WnNwZTBmdENJOUlKM1FRYm1rX2dpRU5GdlFzMzl3YzV0ZEtLR3A3ZXpSY2RxTDVhdWg5S2ZaMXRsZ2ZJY2t1SVBwQ0wyWQ?oc=5",
-      "source": "Reuters",
-      "date": "2026-12-24T01:05:09+00:00",
-      "country": "JP",
-      "mentions": 2,
-      "score": 62.38
-    },
-    {
-      "title": "Inter anuncia Duda Luizelli como gerente de futebol feminino",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQY2U2SS0tc2VaS2Z0dWYwckRQcmlwQ2Y0alg4VmdvXzMxVDBUSS11djBnVVpvejhEMlF2THRRakQ3UlVjR1Q4VkVHSnZRbS1Vc0NkS1g5cUpTdVh4eHhZTmJKX081RjQ5bXFjeG9ya29RTkpTa1dRNGRDbnV0VXRjUGt1NzRlY2hrZDJzNjZ6WHU2STVxVjRVbUhQdTVBaGN5dURKTlpIZThLVm9kSzB6S1BPTnJEamhDOGlWWXFReGlyaWFfamJ1ZWpCSU1US1N1WC1v0gHiAUFVX3lxTFBaVGt1LU9qVHhmbFFIaXlibXU2VVBGQzdvc0szZlNPUHBXM0cxT1lrWEhxNDJDQ3UzLUtWUlJ1MTE2YlB4d01YcG1QdGUxRmRfRTgzS0VIOU9yVmI1dkl5cEx6RWdwNnE0cXFtblNNN0k3OEtBWUp5akRmU1l0bG9LQmktYnpPN3FSelJCTl9zcHRlUVVDT0UwbkJ2SEZyS19GRHkySW9VeHN4ZGFyZkl6SVdncTNCaXdaRHppTFdoeklhVGxDZWxmRnZDbVoyVm5wcjlVQUhlQ0dlRVN1NWN2Tnc?oc=5",
-      "source": "ge",
-      "date": "2026-12-24T00:22:24+00:00",
-      "country": "BR",
-      "mentions": 2,
-      "score": 61.66
-    },
-    {
-      "title": "サッカー＝ロナルド得点、アルナスルがサウジ・スーパー杯制す",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPbUUxMkswNGVTTnZkZWtxdzU3UURPR2pRWFU2dXB0RVQ2ZHhEejd5dFZfY0xmTWdyWEoyZnlsLVF2N2xaLVpBUnctaUJGdDlVQVcyOGVEYUhnLTRxaDc5dHlid0hRR056cFhnM3NHVUN3TFU0RW5BUUlPRjhFSEI5eGhFdw?oc=5",
-      "source": "Reuters",
-      "date": "2026-12-24T00:15:43+00:00",
-      "country": "JP",
-      "mentions": 2,
-      "score": 61.55
-    },
-    {
-      "title": "El “kilometraje” del fútbol argentino en 2027: cuáles son los equipos de Primera más y menos perjudicados por el fixture – Marca Personal",
-      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQSlNJVnFJdk02VmtoUGd3Z2Y2RU1GZ0hBRDlaRUFxRVJ1UmRKVC05OTFnMkhWWldBNnpNa1pHWGxiSmNVSG1nOHFXZnFhWEtmLU5KTDRsQWZmNlZYN2tUT2VMZy1MOFpJT3luVndEbWJLQmpwc2lfdlEtQlpmVnNqT3FDTHJMdG9mSklDUWROVFZKSDdnSDY1SWxoMEpfazhheEhxeUxpN0xlaS1QYS1YdWtkVGtoT1N6bndteVhaaDFiRHNxVDhEU3dQekRGeXhwMm91VmFsa2xSa2FtUU5DQTFTTUs1dEQ2RFFUMTVoWUNCYkU?oc=5",
-      "source": "Marca Personal Web",
-      "date": "2026-12-23T23:20:57+00:00",
-      "country": "AR",
-      "mentions": 2,
-      "score": 60.64
-    },
-    {
-      "title": "Football: Soccer-US forward Wilson to leave Portland Thorns",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNUnRZZ1VaZTRlUGVkQUZwUzZLUEh0Tk5ELUdoVW91WEI1QUE0LVI3ZDVFbUV4ZXNlNHJhMWY4UzNpYy1RbTF2S0VSYy1CWThFUklvenRNY2VzcDktcGxiNHdXTkxPYXBWaXM4YWhLUDZ3M211UXdNMUJMWjZHcTlEaVVScWNqUXVoS0J0RlF2VkN4bHViQXJIUnhtNkh1XzF3d3JCdw?oc=5",
-      "source": "The Star",
-      "date": "2026-12-23T22:57:00+00:00",
-      "country": "AU",
-      "mentions": 2,
-      "score": 60.24
-    },
-    {
-      "title": "Le football marocain en deuil: un joueur de première division est mort dans un accident de voiture",
-      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNOWY1UDM2MEg0Q2FRVjdwSjhfeFRzTnV0S2RHSzdOZlhnOEc4dkhodlJ3UlRQcXZ4MmI5cWZEZWZvcW5GYVBqRzJ0SHNIVlFUeTBfQ0piRHgydW9uUDFZa01WZkVrMW9PTTNtU0kxdDhlcGNJV2JNYUtyZ211TGpobG1kWmpIWllpT3UyNjdtaEdmVXRFTTNzMTVyOG0wTzdGSVZMRjAtOEMzdVhNRlVaRnFxYnVlcUNqR0poR2ljbkRKS1FlOEVmOVN1S25lMEVGcmhPXzZnNk5qbXJ2eFBJck1kc2Y5UjBPWkE?oc=5",
-      "source": "RMC Sport",
-      "date": "2026-12-23T22:52:26+00:00",
-      "country": "FR",
-      "mentions": 2,
-      "score": 60.17
-    },
-    {
-      "title": "Mauro Icardi fue ofrecido a un grande del fútbol argentino",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQdUpnNEhFWER3THVyX3ozVzZlNEJSR2FHcHZmekxfQXoxRE1rbi1qLVJzanp0U0lPeG5YVVJka2tBWENyQ3FEbTdEb3U2aEExX0Zvbm1IUlA1LUM2bXhDSXNETXllWmtndmtVaFlTWlMtMmxWQzRwRlQzbkhqbDVlVFhXT00zdTJNSVlUcjkxVlE4Qjd4Z1hhWHVWTUxzcGxjTHhrTUl0SndZWjQyLS1QX0U2Y0hMR3VEMlE?oc=5",
-      "source": "El Eco",
-      "date": "2026-12-23T22:44:48+00:00",
-      "country": "AR",
-      "mentions": 2,
-      "score": 60.04
-    },
-    {
-      "title": "Boxing Day Football Cheat Sheet: Tips for Premier League, Championship and a festive free bet",
-      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQX1BLdmt2V2ZBZk5jZS04NkwwV0kyNm5tUC1FR1RndlllaUcwUC1qc3poVldaS3BjQnpFZGFDMUl4UkxCUW1NQVRaUldDS0VMdmV0Vlc0X0pZcmFYTkxoQ25wUlBmRjZWdm5xLThTYXV3OGR3UV82Ny1sUkx4NGRzZjQycjBPSHRVTThrNzJrVkc2cnR1SGMtOXVQVUJUVU1xOHdzWXNiREY0bEpJWWc2WEkwS252VHhHX3Nmc1R3LWpFYmpoR2FBYjR0Uk4wRnB6N19hdXEtMF9pWS1lb0VWWTB0eVZzb0ZIZlHSAfIBQVVfeXFMTWdUT1dKRXNpbFFkTTFQTmc4VVctcGtJTlpDM19vVDNDM0x2VTBnQ1RyNVdwRGoyV1k4MEI4WDJxNjFFSWxHSDZNbHZJNTBadnZOMVR6d3dBa3lCQzAwc0dEWFE4ZmFhVzU4WjdNSGFhVzJQMUEtdWtWdDh5X2xvbjJqTk54MFd2djRsLVlVSFpDWldoNk1LVzRULTJhNHo5Ym9QakNkbllnMHVTX1lJRXFHakJIZTFWcTAtREU3MV92WlVTTk9OZTZJSnlaS3QwNFoyRW9naG12aXlrdUsxc1pqZjdla0pOSzNrVjVMc0ZHRHc?oc=5",
-      "source": "Betfair",
-      "date": "2026-12-24T10:41:14+00:00",
-      "country": "GB",
       "mentions": 1,
-      "score": 59.98
+      "score": 59.97
     },
     {
-      "title": "Seconda Categoria / Senigallia Calcio, la panchina a Cesare Carletti",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNUDlvNkVtOGJTX3VwSkRucmt1amVOc3J6b1NycHFrQ1BnbmFBUmpvaEdMTmZPa2tMT0I1RUZMYzJ4VlR3LTNRWTZfNmp4NjBiRlpJUV9yVlF0dHk1RTVjZGdteVRGUVRYVXc2ZHA1d2d2OHlXRFhuSFJKbEVYTExfWjRXdVJoS3Z4dzRUeVZ5bXU5TlZDcjZBNHFlVXJIM00?oc=5",
-      "source": "Vallesina Tv",
-      "date": "2026-12-24T10:39:06+00:00",
-      "country": "IT",
+      "title": "La Selección Argentina planea una gira por Asia en marzo con Japón como posible rival",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPQ0drUUY4R0RDbUtmWjZwcEtqUW1VRERzLWdBaUJDSjUwWElzbEVtM2RFSlgwakFDb2xfNVl2dDRZam5Hb2VnVXRuNERJNkwwdUxGTk9yLWNvWnZaVF80ODVaWEgzVE9JUHAxSi1xZUxULVVHVVJ5UlBvV2d2SjVGTTc1aVN1UEpHVjdpQm1IVmN5ZmNHVVJ4NkVldTdNQ3lUeDFaY1pzbGhIRUZfU2x0WTMxZGFiVGtQclRXbV9BRVlOc1EyQ2lTRjNKNUJKRG5uNTgtWU9jUEU?oc=5",
+      "source": "VAVEL.com",
+      "date": "2026-12-24T18:54:53+00:00",
+      "country": "AR",
       "mentions": 1,
-      "score": 59.94
+      "score": 59.95
     },
     {
-      "title": "Seis muertos por el impacto de un rayo durante un partido de fútbol en Sudáfrica",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPWGtsUEY5TVRLTUc3V3pCYkVSZEtOWWo1YzBZd2xjRnBkTEt4eGowUGZUdTljNlhockpSbnJ0b0h1WG5sSnB0c2lrRVlOSnBrUVZaemtFeFRSVzJLdDh4akFRYVlQWFZwcGJFY2txN3VnMkFDZ1dSV21HSWdhQzBjTU4zZDE3OGlDbzVobHBhcUE2VVU4N043R0Z1R29YYXZPT3pLWEFpemlhZXRZZnhkd1BrNnFva25lMVc5bTF5TUlWaG11dVE?oc=5",
-      "source": "Tribuna de Segovia.",
-      "date": "2026-12-24T10:39:01+00:00",
-      "country": "ES",
+      "title": "Ciudad de Bolivar, será el rival del Decano por Copa Argentina",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQTFkwbkU3dnpKQUVYTVdNdWJFdlZuUlA5MEVMM2tsc1RJLWVDMzB6TDdUS0JVYk91M0NqcE9NNW11QVhxTVgxeDdzM1FnRGFkRlh6dnowbG1ZNjVZOVM5aEppcGpLTGQ1aWl0UDdCR3g4OGlNcU1fa3BUY2NVWHExNjF1dGJHdlBjR1I3eXJIOXlpNzFNUGh2RG9LXzJFNjJRdy1sSm92LUxNeDF4OWpfb05oWWdqdVNOcl9lZjdOZDQ3bXFtZy1LOXpaQ0d0QUkwbFBSV3NGX0c4VG1F?oc=5",
+      "source": "VAVEL.com",
+      "date": "2026-12-24T18:48:40+00:00",
+      "country": "AR",
       "mentions": 1,
-      "score": 59.94
+      "score": 59.84
     },
     {
-      "title": "Domingo Zapata s’incorpora a la Junta Directiva de la UD Poblense",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOalpVX1libFJ3aHV3VTJXaEZRMFVSZnIxZ25ROTd4RlZEdDhEX0ZMV0ZVbHhmUVFZNGtlX25CaTJLUHFlc3B5VXRxQXZMc2xvWmxlTXZDYWdkeTZZM1RVUmxzTzhYTnlDQ0Q0VHBHV0dHaVdobmtuYjRibWUxdjBwVlpySElwalFUTGJKU2tVUTYtM3ZaV2VubTVUb1pkUzBNNEFnLXl1WQ?oc=5",
-      "source": "FutbolBalear.es",
-      "date": "2026-12-24T10:36:07+00:00",
-      "country": "ES",
-      "mentions": 1,
-      "score": 59.89
-    },
-    {
-      "title": "Quando a felicidade não precisa de embrulho",
-      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQX3J0VWdVQUN4ajFsM19ONzItQkRHUWplelcybUxRbUxMeDMzRDV5ckxjeUljd3RFQ21ybEsxUU44UmJaaENlRGlvdHZIMDAwX2txdWktblFycHJyV2pWaWRuaWlHYmVpcThQRjNDeGpqblhUdXlWcWM2SWJxbFE0SzI4U0M4b2ZIQ1QtZmhDSHl2eS12RlpxejY4RExoUWgtOUt1dmh6ekR2OFd6SGFRQ2QtZWt2aHQ4QzBiM0FYcHgwRHYzTzZ5dzBSUS02WF9PYVpWLVNwdVIzN0V6UDhzU2FOeE5FS0VzRktrbW9B?oc=5",
-      "source": "Site Oficial do Sport Lisboa e Benfica",
-      "date": "2026-12-24T10:32:20+00:00",
-      "country": "PT",
+      "title": "Talleres con fixture confirmado para la temporada 2027",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQWUVSQ1B0d01SQlk3X0RnYUFGTG5JQ3RMSHVnS0R4YTNFN1IwbzhnQkZ3VmprWlhLU3hERC0wU1lnUFgzRTR6MmJfa0hiekNIQUVDZUNuenJyRTdLWGZ1b1BaTzVCVjRUUzB4d3dJeGxRRks1TXVyOW9fVy0tcUE4LWFFQ2VuY3JoaHdjai13eERZWnVmMmZsSjJEUTZJS25RTUVxZ2l3LXZYOVJiR2doYVlzR0NycDRaM0VVRy1DOW8zdmpIYVhNMGlYVkVtMTBRVU5fVUZGdw?oc=5",
+      "source": "VAVEL.com",
+      "date": "2026-12-24T18:48:00+00:00",
+      "country": "AR",
       "mentions": 1,
       "score": 59.83
     },
     {
-      "title": "Six years on, Diego Maradona’s death is still creating headlines around the world",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZV81cmNVV2VNWC1yaUdaWUpxUTdZbTdBSEV0R1RvUnA4emh3aDdoX0JwT2M0TmU0bV9FM0x5Vm14YWxtejhSSUhQdEI3YTVrYzBuYjg2dkpvX0M3RFpSVm5HRkttOV9sOFdwbnhUYWg4UXlqUG5iRHlZd2FXM3FCWEhfTGhKdVVYQl96cFdaRDgyd3ZLaF9Z?oc=5",
-      "source": "The New York Times",
-      "date": "2026-12-24T10:30:55+00:00",
+      "title": "Talleres enfrentará a Luján, campeón de la Primera C, en la Copa Argentina 2027",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxON2swV2JFMXI1c0lYNWFkN0JhcUphRzlmbTZzTlBuenc2RUxKOE9EenhpaWQ0MTl3Vkg1UVF5LTZvZlpfUXZNNnRSaU5qdW1DazEwWFl2b0M3Znh1UXlEY2RCSnkyMmRTbUM3MUZRMXJNam9lM3NHUVVycW1aOUpqVkFaTnVLZHpkMWJ2cE9TMTJMZk9jMFRqNlgyZ0ppdkR4ME92cnBGamJnR0pmT3p5cDhicmExRTc3c1J1dlo3UFZ3b2FuT3NyZjNSZmtqRWhoekE?oc=5",
+      "source": "VAVEL.com",
+      "date": "2026-12-24T18:47:24+00:00",
+      "country": "AR",
+      "mentions": 1,
+      "score": 59.82
+    },
+    {
+      "title": "OFFSIDE REMARKS: Message to the Cosmos: Please don’t come back",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQVlVkZUlBaDFWUUhUV1hETHNUYlVJN2NlNTRaOWhSTGRTX1lPVlo3Qkc2NW9keXFFQmZHTjZFWmxrR2tfendVMXdOYmhucE1uazM5ZEhSNklvb0M1REtoUDRwdnFJalN6a2xlRW1pWDctaUtRTjV3MWU1TDhVakduQkIzWWI5SEl3N1JHWWN5YjlSUkxlUVowSXdMd0tDcTl3b1gwTg?oc=5",
+      "source": "Front Row Soccer",
+      "date": "2026-12-24T18:47:13+00:00",
       "country": "US",
+      "mentions": 1,
+      "score": 59.82
+    },
+    {
+      "title": "Mercado de pases: las 6 transferencias que pueden romper el fútbol argentino",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQcnJnYVlxa09tNUVsajhEUG9SMUQtMWFDYTEyUXh1clZYTE5nX3B3b2MxdGdjUHBMTWp3M3hZcWRXb3MzZlYyWjVSVTlraV9jaFRranlIb2FqcWdBM1djUXppWWo1Vnh0NG1sSVlkNTd5bGpYTjZtSkVDUk1BWXJsZXBIZ1FxT3NsT3ZNSDFVYVFualZYT2l1QlRoSDFzT2tXQ1RlOFpnc24zeld1T1dXbzlFamdIeU5rX3FUUUU1LTVQQdIB1gFBVV95cUxQZ2JETDI1cFJscnhxcjIxOFJQT18tOTVTVnRvZWtWUzIzRHBvZlZWSWdiajhiWWFDVVN4eDZDdFVfYVVsbHBfOU51LWlPMXhVNDdobVFvTENWR0dGV3UtcWNuakVWWl9hQVdQdUNWVEJsZFFNd0hJYUJBX1ljNzVMX3ZJemU3eldwZmowcGtUMGRpMjV3RUppSG5JOXVkT0JNekl6ZjI0eC16MDVSYXNJWDJKQUJ6Vm44cVRfMi1Ob0lyMnVhMC1abUc1SDJmME1IRGtoM05R?oc=5",
+      "source": "El Destape",
+      "date": "2026-12-24T18:46:58+00:00",
+      "country": "AR",
       "mentions": 1,
       "score": 59.81
     },
     {
-      "title": "Inside the mind of Geno Smith, and the process that brought him to the top of his game",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOVHdFcFJLU0wzeC11dDhicmFGRVdJQmNJT2lRUFY1c1pEQ1lvYVc0TWdfeGJFS0tXd1RMQkdJRUNpRC1HMWlvdjU1YnltVWxlNlRiOFhPczhMR0tnYzVWd1d0ekEwYnptNzZoMzRkY0w5VVF6cWt5aDdwMWVyUE8xMFNJQjNRUmhTQWxZYUtnR2g?oc=5",
-      "source": "The New York Times",
-      "date": "2026-12-24T10:30:24+00:00",
-      "country": "AU",
+      "title": "„Ein krasses Gefühl“: Lena Oberdorf über besonderen Moment mit ihrer Freundin",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQaXBRbEhzWWdTUXExeXdMVE5wZkVXaklpTlJ0Z0FNNWk5WFZPbDJoZWZubzJhdEhYUlU4TVNZdy1oaFdIWUxBMFdKRmJ0Y19KNF9GRmtHbW1uSFVhQkpoRXpITjVhc3dROG12UmxsWlhZaDJpRmhPb3hhaDY2RjlZUGJUemdoYlZad2dnX21zMGEtZkJUT1NHN1EtenR1MGVDUmhEeFBZRzl5Z0M5Z0FYa2RjUTR5MWQ3TW5V?oc=5",
+      "source": "MOPO",
+      "date": "2026-12-24T18:46:26+00:00",
+      "country": "DE",
       "mentions": 1,
-      "score": 59.8
+      "score": 59.81
     },
     {
-      "title": "Coppa Verona di Terza Categoria, recuperate quasi tutte le gare della 1^ giornata.",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNcDYxRHFKSk5oUHRwel9fbk5EU3Nab0tvcU5NblpjT0Iwc3FWSDFOUDdMUndmbk5zMEZ0ZWd0YjdPR01XUkV1YklaR2VJa0xlY0ZBd01ucDJSVXJabDNsVWZlQW5zZFhoWXJvS2xfQjlZRlBzQWlITUN0Rm9DQXRVNG5GakJRNHZkUFlaai1XTmg2MFBsd3RqNW5aUHBxZ2VHODE3TEhncHJlV2lQLTg0b0VkT1NMNkFhcURsNGNHX1dxQQ?oc=5",
-      "source": "pianeta-calcio",
-      "date": "2026-12-24T10:30:22+00:00",
-      "country": "IT",
-      "mentions": 1,
-      "score": 59.8
-    },
-    {
-      "title": "BlueCo : la folie des grandeurs",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4tc1owYm15empyVUFMQ3VEUlpwdE44WUxDWXdWWHRIYzQxeXJHcHhFY0g1RG4xLTdFN1ktalVFODhSaGJIdFRzQk4yNFFJTkxORFZGTXRWWk1lQ0NtTEdZ?oc=5",
-      "source": "Maxifoot",
-      "date": "2026-12-24T10:30:00+00:00",
-      "country": "FR",
-      "mentions": 1,
-      "score": 59.79
-    },
-    {
-      "title": "De Bruyne already begins new chapter away from Napoli",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNampqajdNTGhCWlVxYVFlVFlBOGlaRnc3VXY5MEpraVkyVlFITXBXSk45dkdFZXo4SEFmNnpINlpJLTRnbG05ZlQ2N3BZYkNueGl3T0FFdUw0Y1JOMFpKeTJEc1VzcGdURzFOMS04X2U0bUZDZ1FqMW9GNElTVlI3WlFoRnFXYm9JYXFUWEdaVXdtTl9n?oc=5",
-      "source": "Yahoo Sports",
-      "date": "2026-12-24T10:30:00+00:00",
-      "country": "AU",
-      "mentions": 1,
-      "score": 59.79
-    },
-    {
-      "title": "Panthers return to Pittsburgh 8 years after a hit that changed everything. Or did it?",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNY3Y5dGh5SGJKRWd6aU1vRjBEWUl5VHFtbW1OQ3JlX1h3aWlwZEZvZVhGYVdRZ09aMXg0QjhIN1lnT0l4RWRIQVA5WFJsby1nV0pScXo0dVUtMnpTRlRpVVJxY3ZKc05CNjZRc0Fod1R6T1VjdzlnaVl1LTZIZ0VfSm8yT3k2YWo5V3ZJYXM4U0VkdmtUcllDbllvN0Z4Zmc?oc=5",
-      "source": "The New York Times",
-      "date": "2026-12-24T10:30:00+00:00",
-      "country": "AU",
-      "mentions": 1,
-      "score": 59.79
-    },
-    {
-      "title": "Arsenal pode voltar à carga por Vini Jr. em janeiro, e Real Madrid admite negociar brasileiro, diz jornal",
-      "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxOeElCWGotaUFCVl9Bam50ejdZV0xpVTlmVERpQ25wTmVUR3p3ME5idWd0bWtsa2FBeU5PSXhyRTlyV0xJT2RrYllPbUljRzNvSlRsVExIVEExelJnbk1QQ3lpcFR4aVhZSXliaDQzMFNIZDhsMXlEbm81NmNpVGp2NmJab1ZWai1QcVJIeDhsZm41YnBHa1hic0NvLTVaOERCNVpZM0ZqTlh6cUlzX21OS0hIdmRaSEp2djFySWRBdEZzSFZ5YWV1ZDdyOU9BNkFrM2h6bWRLSi1XUHlYRENIdlpaQm5KMmRWd1hJcGFTRjVFdWNTLXVkU185dWl5cEpCRDBQRWtlSHVhMjdFdS1NRdIBnwJBVV95cUxOVkZhODR4TnB4cEZXa0JmMmlINENjVXNNNlM5OFNhRnc4Mkg3ZDVhMXc3MFQ3M1RaSnZGVzk1aTg4WUh0VVdEOWhHNE1ZeldqOU1kRUZqZVlOa2FHNnh2XzUxcnBjano0bmZsLXNoV3VGZkRxOEV6MGJXdEt1Z1Ywa0NtVmd0Y1VRR0E5ZmY0d1NrYmtWazhFeVdSSS1EamtOa0ZNd0dobE1oWnZwaS10M2NjVUQ1SG9TT25zNWkyWVVvcEVZVGZHQXVYbXNNOXhEeElvNExYc01Ba1R2b0dnVFNQemd4ckxZNm55ZW5hZUIwUU9BcmtwMzJKdmw1N0d3UmhiRnoxNUp2RGo4RFd5SS1PWDJZak9RLTlFcUU3WQ?oc=5",
-      "source": "O GLOBO",
-      "date": "2026-12-24T10:29:28+00:00",
-      "country": "BR",
-      "mentions": 1,
-      "score": 59.78
-    },
-    {
-      "title": "Mark Walker’s Scottish Football Tips: Pars’ Boxing Day party",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOTUZWVGxZRUt5VUEtRzVQZjRrVUs1VG1pV1VBalR6ZkwxTkwyUzliRGdiWXpManhPelBlak1nZVJ2VTIwZGQ0Rm1EQ3lwV2FVQzQ4RURsc1FHUEZyeEV3a0VCLW9BaS1aVU5Ed2k4bjBVdlFOU0VJRWFEQ3lfWUFDaHZOSUlsZ0drZGRTSXVTNnhZc2dXeEZPWndHRnhmOEJp?oc=5",
-      "source": "Football Ground Guide",
-      "date": "2026-12-24T10:29:26+00:00",
-      "country": "GB",
-      "mentions": 1,
-      "score": 59.78
-    },
-    {
-      "title": "El refugio navideño de Lucas Terrer, jugador del Real Zaragoza: en una famosa zona financiera de Europa y un estadio mítico de fútbol",
-      "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQM1g4WndaSVBCVjJRMWlYUGpid21id1ZXTjZ2R3I3TjFZYmlVS1lMY0luMkt6RlYxZ2FrOE5pZ0JGSFBxZ0luWVk3UllRLVAzQzNEUV82eTlCa2o4VFRHT0xLZUZnbFdrclhRdV9wbjctMXNMOEhLdHkwWHJKV3VMaC0zUTFHV2dzMmNnUkhGU3lqblJTc2d2Q1RHcVFfSVh0YXNWNWpCVS10RVQ4czZhdWl3NDZXcGhqMTN4OUZLaS1HTVU2RkpXdGVCU3hzbDZUTXRIYXBSeERLSFlPZUlLXzhfUENFejl4LUZjV0xJTHEyUnVfVXNXX0d5OE1HNHZGajdVM3A0ekRTZFU5WDJOTdIBlgJBVV95cUxNTlY5QTlHQTVFVUttb2JKVW9kZjZDSmpzQVlyaEs3RnJrWGlwTWRvSUpRZlRDdmdSTVE2OEFGX1NjUFctSUY3UlhHV1Y2NS1hbkF1QlFibWE1Z2NWdWdwM1B2b25TU3pnSFhqMm5lSjdqbmhEeXI5ZlFXZUFpX0h3d1pNTi1FR0UwRnJ3bzU5OWlOUnNETFFvcGJkdElPb0R0cTFtNGdJWW0xc0Zqck1Ba0puQkU0NThoT0hVczJOTUxaMFpIakU0LUFadWVCdnNMd1VBUWhxUW16bnAwVE9WMkZoMjczZE4zYXpHZ1EzQzVkTFVNN0lMQWphRmxndU5DekFHdVNYTkp0ckpNdGsxRk9vcmZ0Zw?oc=5",
-      "source": "Heraldo de Aragón",
-      "date": "2026-12-24T10:29:15+00:00",
+      "title": "La pulla de la Selección belga a Trump y EEUU tras la polémica de Balogun en el Mundial: \"Les demostramos que los regalos sólo se reparten en Navidad\"",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPN0xhb2ZPemxCcHlwbWN2c2gxMTF6YWQyUGVzb1JkdGNWd3NQbVMzbmQtNENlYTdYSDY0R3hQMkRLSFVxMTk1TnRjVlh6TG5fSjBhbEQ0aWhLVHFvY3U5ZE83eGRLSThENXppclZMejg0MkJ6NTJTNEZZbTItb2Z1NHAxTEFzUdIBhgFBVV95cUxOR3J6RUI2VWlEV3RSRjhKNmpkSkM3WXhQOEs5TXRTVGJURHN6LVpyYkg2aHhHT1VuSzMxeHB4RnNjTGNfTmxZNl93NzRyTm1hX2RPcGtOdzdZcFlKWTBCWTZsNVZBekJwSXBDX1dpUE5XNWFEWk9BRV9ITlJxYlpSRUdpTno2Zw?oc=5",
+      "source": "El Mundo",
+      "date": "2026-12-24T18:46:24+00:00",
       "country": "ES",
       "mentions": 1,
-      "score": 59.78
+      "score": 59.8
     },
     {
-      "title": "Acerbi il retroscena di mercato, la stoccata all'Inter e il futuro dopo l'addio al calcio: \"Ho deciso cosa farò\"",
-      "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPdVFwSlhRMEwtSHdLSVRsMlV5ellXRzdIZm9wUmFKN2k5WXplY25ZdXZEeHktOEVRYWdjUnFOMzNubUdmdGFUZ3QxcnJaVkZnemQ5RlptS001ZElpdW1WUjUtZW81a2JOWHpnSkh0X2tiWmRWYzBSdnpxem1aZkRyYk9xc2EtT3RqWWVUM25kcnh6eXNYSXJkaFJMS0VoLVRJb2R5ZV9aTUxBUFAtbzJfNVRMRmdzbWpKcG1zdUZETXBjSHlMODVKaHE0RzZZZE9ZRTd0d1FhemotdlNvQ3dTNWNNQ29Bck1BOHpwTkh0MHI0M3dmS3l0c1VsZ2NnX2g4Rko2SNIBhwJBVV95cUxNMUUxclc5aE5rSUl5a1lqZTl2aWdYb3VLajBjN2FzdkZBZW41ZUFoVEVJOGhUbXUyakR6M0lJR2dTdWxQR2VLSk1uWGdwSmZfdVItZENxZ0RONG5VSXExZ09tNGhTMUdXNHhaazh6aEY3Q2RZOW5YQ2lOVHFibElaUlpSc2VWZGVzbFhhZkx5M09hM0kteTl4TkpZZXdadTl1Y3FoVm51ekFFYlFPSkNhT2pLb095TzdFd09fbHFQc2E2OFJITzhXWVRqVU54VUFzWW82ejFyWGJRVFdZMlJtSW11TjBzOHNHS3hsNGNmejlueEQyN0pYbUxmRmdpZW5HZG5XZ1RXRQ?oc=5",
-      "source": "Corriere dello Sport",
-      "date": "2026-12-24T10:28:00+00:00",
-      "country": "IT",
+      "title": "Beşiktaş Danilo: 18,5 Millionen Euro Angebot für den Botafogo-Star",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOWk9pNy05d19KMFdSZC1xWFE5d2xMTzBrTnNzOVVxOFYxVHdQLW1ROElWZ0dfa1V5MFhNaDF4M3FZRFRkSFQ3RlNORnFPNUR6bnd4XzhaUFZuQ2hoNm82Ujl3cU1Dend2REZyUGMzTG9nVUtZWkQzdGkwTXR1cDZ4NlhBTDA3ZWtjNUpoVGxHU3FSRDZR?oc=5",
+      "source": "News zur deutschen Nationalmannschaft",
+      "date": "2026-12-24T18:46:00+00:00",
+      "country": "DE",
       "mentions": 1,
-      "score": 59.76
+      "score": 59.8
     },
     {
-      "title": "Gallery: Gassama Extends His Ibrox Stay",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFA4NzJKR0VlMGhSWGtBMlN1TmxId1R5OWZZeEp3VjdxdHZyR2dDc3I0OEMzSWVDMXgzVG1iTkt1LWNTcHF5dzBlcG12MjN4OFEwbE92U1BoWnVjTGtOOFU0NjJGaWdoXzk0V3IyLTdaQkNiaWNxZVlvTA?oc=5",
-      "source": "Rangers Football Club",
-      "date": "2026-12-24T10:26:26+00:00",
-      "country": "GB",
+      "title": "El volante diez argentino que Junior de Barranquilla buscaría fichar",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPd3dBUEQwQjdBbzY0clUwV2ZUOXNic3F6SGc3U1NYT3ZOZ1MtczhtQ3VoNV9ia0dHX3V5S2E4TmJNQU1uZXhmbHNPYlVaOWRfVURrZkFUbjh1c0l3QjB1ZEtWREFMa3ptVU5jNEw2NGt6cnBZOTQzOC13a0tqUERfOGhuMm5OVXJIVGNNWFR3VGwzV04zYUN6Sk1jUVlaLVVjcGE5em00SHEtVHlBOTR5VVpmR0E?oc=5",
+      "source": "Colombia.com",
+      "date": "2026-12-24T18:45:39+00:00",
+      "country": "CO",
       "mentions": 1,
-      "score": 59.73
+      "score": 59.79
     },
     {
-      "title": "The Sun’s high school girls soccer All-Star team",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOTklLUDM3cV9ibjVqbjN5SU9fRWxEVjAySkluNEZZd3FkX001ZHVRTjRsdGRIU3FGWUpTanlydUt6TnNGcVF5alRPTmJBdjI4TnhubTBvZ2QweUp5ak51bER4WndUaFZyVHlnVFkzTWJUTUppODBqc2VCUHhGNWcxZ2NNNEJuZTFMMzNoZm1n?oc=5",
-      "source": "Lowell Sun",
-      "date": "2026-12-24T10:25:11+00:00",
+      "title": "Barcelona unlikely to loan out 18-year-old attacker as Flick prepares to hand him first-team debut",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNS3UxbEN3YXBic1lQQ1VwaUhsZnpTUzlMNFFlMnNMRmtPVXg4Z2pZcFVTSTA4aF8xcUxSOVJYOF9GSnVHdEVJUUwzeTNENjFCQ1EtdTFOUUo1YXV5STM5dTdIVHFXc2N5MFNDYUhOR0ZMU214NmxLRzBCTU5IeHFvNmFkSzc0TGRKY3NvbzI5RQ?oc=5",
+      "source": "Yahoo Sports",
+      "date": "2026-12-24T18:40:00+00:00",
       "country": "US",
       "mentions": 1,
-      "score": 59.71
+      "score": 59.7
     },
     {
-      "title": "How will promotion race unfold over Christmas? - Championship Catch-up",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOVzhsM0t6a3FiVWUzNzl4dWQ4WlJGeDJaVmJlb0Zad2NpSVYtYkpfR0lHV3RRV3l3aDJpVVF2ODNrZnN2VTNzR3ota296cjdrUjZReEFTX0R2elJTNDRmaW12cTM2RVlOOWF3bk80M1BocWs0T2QtckV5SlpUcDJVS2MyaFZPUUtiT2s4RE9NdzlJN3NEcVRLa3lqMS1rTjFNSUFwRXQ2TkI2OW1yRnFNTF9rRmQ3Szg?oc=5",
-      "source": "Sky Sports",
-      "date": "2026-12-24T10:24:37+00:00",
-      "country": "GB",
+      "title": "Real Madrid closely monitoring AS Roma star",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOSm1GdkRjMlJCVFdzRUdlRUZ6bnZ2M2l1Sm9rRmtmSl9HWWFJcVl4UTFvOExmQ2QyVmc0bnBhckpyLTdtc1FOZnQybG9xRDVWOUM4LVRJUG9jWktHQlRMODlBT2lxZUdWVVhVcUVQbFZZYk9XTVNZMU8zMDBBeDF1SThVbkR0TFQ4T3JQRzlETF9Fb3dvN1E?oc=5",
+      "source": "Yahoo Sports",
+      "date": "2026-12-24T18:40:00+00:00",
+      "country": "AU",
       "mentions": 1,
       "score": 59.7
     },
     {
-      "title": "神村サッカー部 Ｊリーグに3人 鹿児島県（KKB鹿児島放送）",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1lVURKNGJXVkVUbDRiOTZWdXNJek1uYzVBc0M1Wnh0Tm9GbTZ4WXRnbmczZUZMeHpINGFSR29TWW1DVlFfZkEwLVozeklMUUVueTUtZ0ZfT3N2Tk54OWJ4TXVqUUxNd0twTHYweW9RalUzM0dZdEhQUk1GMUFnZkk?oc=5",
-      "source": "Yahoo!ニュース",
-      "date": "2026-12-24T10:24:17+00:00",
-      "country": "JP",
-      "mentions": 1,
-      "score": 59.7
-    },
-    {
-      "title": "Fútbol en vacaciones: cómo seguir a tu equipo desde la playa, las sierras o cualquier destino",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxONF9tTnNua1lyNXM3WUpTbTQ5R2tMYkgxdHFNSVJJa3d1RXFIQWNlWW1OZHFIbVBUZnM0YWZtVFBOMDhxWlc2LXdWVXN1anFUd0VxM2xwSHotT0ZnY2NzbU5Gb1dSNC1WTzZDSUx4b1c3Q2tRaHZHbUhHbzU3Z3pBd0lzQ1E2c19Ud1lLWTcyOURyYVRDSTN6amJUbDJRZjhBN1NHa1VOVWtOTlpZLVVTd2JpRER5c3Q0bUxEYzV0VE90Qm5hZkJnUkFaOFA?oc=5",
-      "source": "En Linea Noticias",
-      "date": "2026-12-24T10:24:02+00:00",
+      "title": "AFA aumentó las entradas generales para 2027",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxONHBIQWRYNkExUXo0Q3MyZnJKbUpNc3FUb2w3OWoyeVZtTndnTFRQa3EtLXJWcHVzc0c3Ml9ZRnhwanEwaU4tRHBva1pCZXU4cmh2T2w1YlhhQWc2NzRVT0pQTFVtQjJ3ek45MnNGek9VZmdpdkgtUnBuYmNwTVYxYkt6d0VMeUt3ZGhxeWladU5OVTY1aVZHQUkyMjhDSUxOeTdxSlJxamtiS1EzRjJF0gG-AUFVX3lxTE9Vc3Y1UmlxNUxqNmt3LUhMUzFJWmkwOW5WcnNKVVhkNW9ONGVDbG5kQVhCU1AwVDNUUEhjWmtscGthbUVHUHByQVF2THVVU25CMXZuZm5xdXEwY2hhT0piUHp1VjFUR0xzTUhFQzhPUFJzamtVOHpid05uLVVuWUFNcDVkbnFYaGc4eVBkcVhvTlpJOHJrdkx2VDg4eElyWmdfNHFlTWJRMy1aTmN5eGlSbUM5cEdwdEkwSXRwZFE?oc=5",
+      "source": "Agencia Noticias Argentinas",
+      "date": "2026-12-24T18:39:29+00:00",
       "country": "AR",
       "mentions": 1,
       "score": 59.69
     },
     {
-      "title": "Amid financial mess, Paterson-based NY Cosmos soccer team disbands",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQTzFnNmdwWnE0Rk1ndlF6TEJ4RUROVlB4dzVjS0dEUDdRV1ZwMTFhTzB3cEVrX1J4cUY2SzFPeTZTTUFtcXExcVRJTHE2Rk0zR1BscWtSOUhoSUUzOXNrLVdUSTlGUjdqdzBOX1hrNVFMdDdPLXV5dWZ4M1BLMXg4ai1NNkhNS2RuQVRqeUE0N3JtZHE3Q2FvRzJhOFpsNXd1U2htTmJLbjBVckxUNE1CUDN0cDk4RllWbHphdHF6SkYwcnl5cV9tSE9fMHRmOWE4NzZGVQ?oc=5",
-      "source": "Bergen Record",
-      "date": "2026-12-23T22:23:00+00:00",
-      "country": "US",
-      "mentions": 2,
+      "title": "Nacional y el fichaje que busca para 2027: llegaría un goleador",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOZHZVWThxUmJIQU10QUlUVjNvZW82QzJMelVod2JMUWZNTERnYno5WGd0VUdiNTU3NUhleHIwM1BZYWRfNDUyWS1yWVpmOVhYZm5ZNjVhenN3MUZVWjlrWmhEZ2lKNG80ZklUUURRNlU4Zm9RWTdOWDdmN1VZd0dJUmMySDRYdmR4VzNjVTVaYUZJa1JIcEpaR3dKYzU3WFhkb0JPS1ZFamFFTWhOMlpuUDNmM2gzYjA?oc=5",
+      "source": "Colombia.com",
+      "date": "2026-12-24T18:38:13+00:00",
+      "country": "CO",
+      "mentions": 1,
       "score": 59.67
     },
     {
-      "title": "Boxing Day Football Preview: Six Big Games And A Free Shot At £20,000 With OLBG Predict",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNaVY5cjJIcFA0dTZ1MWpibkJMUDNXZkNELWQzelNqLTJmN3Iwa2RCUUQ0cWN0bXdtR25sbjk4U2EwWFRjSHppbGd4QjlHVW1WcG5MejRHRUdJMEROUkY4eWVlV1BHZDM0Um5lVjRoc1Q3eGlTbWt5MzZseV95UTZlamlkMW5DNTN2a1BuSTk0T0c2bENqTUo5UjlGSVlWbnpDT3c?oc=5",
-      "source": "OLBG",
-      "date": "2026-12-24T10:20:53+00:00",
-      "country": "GB",
+      "title": "Atlético-PI anuncia zagueira paraguaia Naomi De León, ex-Libertad, para a temporada 2027",
+      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNX3BfVXRiT1VIb3JtdmtHbkN0REVCVEhSOUNGY1hYZVNpOXliNEFBWXduS1V5M3lFbmhBbzdncFhsb3FvRGxaVGdyZHJONF81b2VLNmJ6Z0lnNlNXekFBNXZLeVdCWjU4aWRnT0VXS1Noc0xRNHFxRnQwT0R6QzJOc1liWTVWTDVTNWwyd2FfcGdPb3JaeG1wQVFESkR3RFRoNGZ2TTF0TDBPQ3BuZUN1SUNGY3JnQjdYSWU0MURUblBldTBad2lFRG1FSmp0NkUwQi1Sa1ktOV83QzFTNEE4MFI2ZExXMUI2YzZaT2tONFpVd3c?oc=5",
+      "source": "ge",
+      "date": "2026-12-24T18:36:27+00:00",
+      "country": "BR",
       "mentions": 1,
       "score": 59.64
     },
     {
-      "title": "Calcio, tre punti d’oro per il Qco a Pianoscarano",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFA3VW84bUREeVVON3NvN0JMMDFUazBTRXRHb3VCUXhzOUJOZGFMOXZnUzlwR1lJM0tlTmZyY1RqQU9jWnk5cGludU1TSGszcEx2TU5Wdm5jbTU3VG1Ra3hvNWcxRVVXWlFkU0JMN3JDb0ltdHUxWG9QWXo3cw?oc=5",
-      "source": "TRC Giornale",
-      "date": "2026-12-24T10:19:33+00:00",
-      "country": "IT",
+      "title": "Premier League GW17 Boxing Day Predictions, Including Tottenham vs Bournemouth",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQZ1RSVmVMMWY1ZFBZM2VvVnB4YXp1UjktQm5ENmY3Ym1SWGlrWkRPcVBfdHVnMi1sNU1ERzBTd3dKR3M0NUp1SmxLd29RS2JJeG5wWFZIb3JkV0RWaUhVYW1JT0lkd3JyMzlWQUdEalVEU19uWjZJM0MzZEt3OC1jei04N2pVTjV5ZXFhS1RnQQ?oc=5",
+      "source": "Yahoo Sports",
+      "date": "2026-12-24T18:35:08+00:00",
+      "country": "AU",
       "mentions": 1,
       "score": 59.62
     },
     {
-      "title": "English football needs Ipswich’s gamble to pay off",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZE5vY1VoaWM5TWpremYyczJvT3NJeXhCb0VILXEwYTAtcXFiQm5vRTRQYXJHV0FEMTVTMzBHZUJZTWJHS2hBdFhxeEtpMThRYVhNWTRKV1ZXR3FFbmRSc0d1WkVUU1VrSEdRNG1RcmhOSkZ3ZVd2dzI2UU1YczZydGFvdTBhYTJ3?oc=5",
-      "source": "Substack",
-      "date": "2026-12-24T10:19:16+00:00",
-      "country": "GB",
+      "title": "Un talento argentino pronto ad affacciarsi sulla Serie A: Tomas Fernandez puntato da Napoli e Came?",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPZXhLU2dCVEZrNHkyNEtveEk1XzlRZWd6a1dsMzZEcEJFdkJuQXkwcHZjTVpIQTEwblVvOGZna3NENDI5Rk1QSVNTaVRpaTI3VjdXcHVscjhXWExYMlFweEhlYm9XcVN5MUstcE10TXBzMUxGbVRJdkVMeWM0M1dqM2k0MXgxTHRabXNvTGRKUjhNekw3bTlvblRJM2pha1Rnd1lidU1ZOFgtU0Y0NXIyRHBDOGdlVkluZkFsV3QxQXN1NmIzVWpFMWV4Yw?oc=5",
+      "source": "Calcio a 5 Anteprima",
+      "date": "2026-12-24T18:35:00+00:00",
+      "country": "IT",
       "mentions": 1,
       "score": 59.61
     },
     {
-      "title": "Alan Shearer's Premier League predictions including Man Utd vs Nottingham Forest",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPWkFlNTRYallIN0dOdmFRdklfTmMxam5ZcUpTb0RfNEJMdW5IdEVMSlFVUWVXeHcxeDZaWG5sVC0wS1FBNENKU1F2bkx3Rm1pdnlraGRLejhmSXg4THdYdU9LakpqU3RfMWlwQmtPc3hXclNWYXRTbUdFMDN5R25DSHRiUjFRaGtiWFVkYU5US1d2STNPOVVWbEphUjdlREp1TFU0eGtpM1A4Y0Z2c0YtU291SVhSSV9sRE5Mc9IBwgFBVV95cUxQSG9mSFFPWVdXN251OXVUd0tpWkZOYzlHalZFRzBiVGNGMUhucm1YbEowUW51NW1XLVQ3UlpHNHFyQ0dqamxYd1ViN2JGdFlub2t4RVhpMTc5c3QwSV9MRGl5LU42U0FmOWNLX09xTU5QRkVtek16NEVMSk9IR2tYd1pOUTVYUGZKdDVndnNLRE5RU1F4UWw5ODN5YU5CMG84c2lnclgzZHc5RVRsYkphcHBFLVV3bnBDcmRYZXpzY3JQdw?oc=5",
-      "source": "Metro.co.uk",
-      "date": "2026-12-24T10:19:00+00:00",
-      "country": "GB",
+      "title": "Racing e Independiente renuevan la ilusión con Barros Schelotto y Álvarez al mando - Noticias - 20",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQTDVjX05GWS1WZnVXSkpHcTRMVWxIMjN1c1hBRzFtREkyRHlBTTRudlhFcXk2bUtIa3RwUDdyMVhrUWJVTGN1UU81bnZROFFjMkFPOUN1RkhCM3pvRUpHTnVwRXNTVUN3UGpvV1NMei1ZaklJZkhXdExKeWJNWDJiTlNBMll4THBPRnZBdGktZmFsenNmRUlnNEk5b0xIR2NzMXI0RE9ocTlyWWNEQXVDbEUtV2N6NTRSbVZHY2Z5OExzenY1VDgtNlJR?oc=5",
+      "source": "Cadena 3 Argentina",
+      "date": "2026-12-24T18:34:53+00:00",
+      "country": "AR",
       "mentions": 1,
       "score": 59.61
     },
     {
-      "title": "Rafael Leão abre a porta à Arábia: “Nunca se sabe...”",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNMVJhMDl0SzlWUFlvTk5idFhKeWVHODlrS0hYTWstTkJQVXJ0VHIzM3Z2YWJmUl9qVlpoQll6cy1sNjlfVTg0QXFfRndOYWpOQ0VVNTFMZDRjSVM2a3FLVW1pZDk1d0NrdzdrSVhfclRaQmI1T3lWT3NjV3l0eU1YeDFtaWthbjlVZW82QXdrOXF0UjRaNXAzTQ?oc=5",
-      "source": "Maisfutebol",
-      "date": "2026-12-24T10:18:38+00:00",
-      "country": "PT",
+      "title": "Independiente Santa Fe adquirió a Franco Fagúndez",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNdmRnZVBVaExnZ0YxSXBTTXMwVXhJSnlFRXJOc1ZiQ0hCeGhIQlBUYW9xaW52cnJfaXM0LVlNbkJzS05meGRWRmdwc2RtaGFvVnJTNXlnREpGWlBsQ0dZLTUwdDJjRjhUZDVxY2JRWTktaW9RTkJZSG4ySVVVSmVXS1ZNbmtJX19nYmwtUQ?oc=5",
+      "source": "Caracol Radio",
+      "date": "2026-12-24T18:33:40+00:00",
+      "country": "CO",
       "mentions": 1,
-      "score": 59.6
+      "score": 59.59
+    },
+    {
+      "title": "Regarder CS Bamako vs. Afrique Football Elite en Direct Live | DAZN FR",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQNHA2ZVIxMkxrQ3F5TWxmYTFVVnU2ZWlTNHIxOVItcnV5cElmbnhibGxMcjJVdER2U2hNUnM3Z2hrWFJDQ2kxUXhpa2dEZjJaUDJ6UzloSi1CZHJndUNDSDZUc1ZRcnVnMlQ3S1NwSWRyaS1SdFk0TC1qOFVURTdKSGc3cEwzVG4wbjRGWQ?oc=5",
+      "source": "DAZN",
+      "date": "2026-12-24T18:32:03+00:00",
+      "country": "FR",
+      "mentions": 1,
+      "score": 59.57
+    },
+    {
+      "title": "Alle Jahre wieder: Weihnachten steigen Diebe bei England-Stars ein",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNaGVmdGYzcjFJWXNTMWN0RUs4UUlzdzVqNlNHYlFoOXVyX3BORUstbkVHZVkxZDVOZWRYYkIxRDJ6ckZ5V2d4SlJlSnhUbG9EcmFfVVB1cVctTGJWWjh1NUpuMHFHWmR2ZURxamNRaU90SmhoVnMzTzIyNjFDMzc4QldGTVdFbjk3MjVmYjJPcDZDeGhwblliTDE2RWtIQVEyMzloUTFLckM4d2dyWnlYR0s4NGVTWkhuaXdUNVBJY0RZOVk?oc=5",
+      "source": "BILD",
+      "date": "2026-12-24T18:31:26+00:00",
+      "country": "DE",
+      "mentions": 1,
+      "score": 59.56
+    },
+    {
+      "title": "Los Santa Claus del fútbol en 2026: jugadores que más asistencias regalaron en el año",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxORjdDQmFHdmxpeTB5X01JYXVDemhWNEpxbU55Wm1NdE43TnFZUzlNNEo1VkhTaF9QTkdKYWxOcTdPVkNmZnRfM0cxT0FGZmk2NG9qRWMtNmpBU0g1ektrM0huSDl3VW42S00tcmxxelV3WUFHQjlfY3RBY01hNlZXOENxa2RBYjZOSkJMaFM2djRBdVhuaWg0RGNtaXRXX1hMME53YTFCbjlCd0FiVkZUckpBQ21hNEtYLTNWOWxEOHZSUQ?oc=5",
+      "source": "Claro Sports",
+      "date": "2026-12-24T18:31:15+00:00",
+      "country": "MX",
+      "mentions": 1,
+      "score": 59.55
+    },
+    {
+      "title": "Saturdays Matchball Sponsor",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBzYXpyeVUtMU1BZFp2RU9sNWRReFR3QXl5UV9RSkhyUUVCTTNLejl4SzNMLUQyNlB0bUJOeXgzZGl6eEwwX1V3U2pvMjJZd09SWEdzUnB3TldUS1dQS3NlcDBPWlp6QnNIcnRv?oc=5",
+      "source": "Darlington Football Club",
+      "date": "2026-12-24T18:30:48+00:00",
+      "country": "GB",
+      "mentions": 1,
+      "score": 59.54
+    },
+    {
+      "title": "James Rodríguez, elegido como el mejor jugador del 2026; el '23' destacó en importante ranking",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQZ1AzOTFxTlNBLXota3JQeFh4bHNzQ0dNRVFCVUpRNUxJcS1EWENPTlpJV25IR3c2R2R5Q0FhRnpINmRJaWFFcHJSMkh5c2pvR2NYOWp0SEFfUDZscnlQdDV6SzRrWGprcE5NSjhuOWpBQTYteExIb2ZGbmNlWGEwY2M1TXRWZlAwVlFCRUcwNGFnMDhFMmVZVGZjTHRpeFoyNXh0VzVyOWIwSUk3aHliYnRqS3lFLWpIZW0wX3d2OEhjUVFmR1dSRFlsTkZvTmtiQjFsS0JEMWZfazQtMlJmY0NWTzdhX3U1LUpqadIB-gFBVV95cUxQaHVVZEhuRlhOX1RZNFRVbHplbFNWSVNIS2Rid3NZOGFRTGVITGVkdGFQNWNINUlIYmpnN0hwX2FaclRTODVOdWU0bmRNOHpYWDhfRFcyeWFPbzB0UmdreVFmeUExbnpLUWVoQUYyMlVZdmticVI3ZUllVkE0NzMtcDV5YWhGT1ZETDBUVDhlcHc4TG5GcmhSRHQyMFF4SjB4bDJHc19qdkRoU2x4cjU0U1B3aUZaQzlncGE0RFNaMzFDU3BTV2VOMmNsbTRFMUxRVDZHS1N6aDY2aHNNUURMWjNYa0VDREpDTXFUbE5kb0d5X0JQUm5oa3Fn?oc=5",
+      "source": "Noticias Caracol",
+      "date": "2026-12-24T18:30:00+00:00",
+      "country": "CO",
+      "mentions": 1,
+      "score": 59.53
+    },
+    {
+      "title": "¿Sacudida en la FMF? César Ramos podría presidir la Comisión de Árbitros, según reportes",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOZ2tPVEhKTTdCak1HNlpWZHVGeGFjWC1lcndmWW5TeTRTWjljTEpDMm5JZHgyVVBVUkdOZ1BpV2NSNDZlakFzQTZLMzNGd043R2hTTWR6X0dseVpCTG9kRVhHZk85dEtzSklBMkJOay1QMk5wWFBlY0ktbVRWY0V4b1pHN3c1TFM3UDFMV1BjbkVtQ2UySGxNTnBnZW9XQVBWTzZfaGlR0gGmAUFVX3lxTE5RLUJvV0RzN3hRNnZjbHpIekNhclkzTXdNY0ZzeTBMTU5XTFZSYUxSRmdmV2JKcTR2UGlnWk5HVUs5Y0xUaHNRalhUYUVjZ1RnRkJkU0VHSWpLTTM4ZHlnUEtMSzdmLVQyUklBX3Y3bDQ5dnBQQjFrSVZJQVZ3U0ExbG1LTng4NUFfM2VRekNtZHQ3YjRJbFdGRWFnaVROMzlYMkhBZlE?oc=5",
+      "source": "Mediotiempo",
+      "date": "2026-12-24T18:30:00+00:00",
+      "country": "MX",
+      "mentions": 1,
+      "score": 59.53
+    },
+    {
+      "title": "Bayern Munich, Sven Ulreich both open to an extension",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOOXh2bzhpVmoxOG1oaHIxcjRwU0FRcTB6QmcwY3Q2WUZoQWpKTHJLWkZmblcwQ2I3dzY5Ti11QmFnRGhWeFhhdDY3UWhScHFvNUFucEZ5U0MwaVEwRkljLTQ4NHpCVFBCNVJNUjdCdjZtZXFKb2NtS1BYOVVleHFlRTMxbjR5bFV2Z2FDVll5RlY?oc=5",
+      "source": "Yahoo Sports",
+      "date": "2026-12-24T18:30:00+00:00",
+      "country": "US",
+      "mentions": 1,
+      "score": 59.53
+    },
+    {
+      "title": "Atletico Madrid will challenge Juventus for La Liga star",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNRFEwcEJZcVVNZzRkSEV2dkJYTkFBdmVqdlJDRHotdHRHVUxydXVqYkluTkNGQVpPZm94NVkwdkJmajM0TnhJZmNKcHNzV1VUSVd4S0F3UkNJbkxFUER5ZF94OUxXczJZTWJqQ2pIeWlUQm5ZSnFPb0haNDMzd0JDWnZpZDNnbzE4blg4eTFVdTRZTU41U0tYRw?oc=5",
+      "source": "Yahoo Sports",
+      "date": "2026-12-24T18:30:00+00:00",
+      "country": "US",
+      "mentions": 1,
+      "score": 59.53
+    },
+    {
+      "title": "Nathan Ngoy: Man United enter January race for Lille defender",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxONU9uMENwXzRsNkNjd3dmSVMwN3Z3T0ZoTEZoVFNBZGFrYTliaXlUSkQwM05ZNHRCc0xQUGh6REFrQnU1NmdlcHduX0o4NjFVX0w4cnR1aUw2MV9ka2JBb3NoTUVsc1N5X0xzWUxNZnBLUWVhMGo3SG5ReUtFdHJ0dFpVUzdlclpxRmhxWg?oc=5",
+      "source": "Yahoo Sports",
+      "date": "2026-12-24T18:30:00+00:00",
+      "country": "US",
+      "mentions": 1,
+      "score": 59.53
+    },
+    {
+      "title": "Asolo. Calcio in lutto: addio a Marcello Agnoletto, fu tra i primi azzurri trevigiani",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQOW9DMVNwSVZZMTN1ZmlGQ0c1YnZ3b1VJQm1NRW1yTUZNS1BEMzczbS03U0FDbFNYNkItdG9Xb21VTzBvSTJ5RE1PdGdnRVpKZm5laFV5OFBaQUdXempMdXJUWlgtdnhFSHAzTDhtUjNRTTZZemE4QUttWFhZVU9IRC14X0QwamhKaHVDd290TGZ0U09wTmpKUGh1WTU5bGw2RVdVMzdLbmU2RjhLaEZTX2x3?oc=5",
+      "source": "Qdpnews",
+      "date": "2026-12-24T18:29:46+00:00",
+      "country": "IT",
+      "mentions": 1,
+      "score": 59.53
+    },
+    {
+      "title": "El shooter que 'se convierte' en un juego de fútbol para conmemorar la Tregua de Navidad",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZzI1Z0pOQklQRXhrdXdHNXlvOU5qWThtcXA2OWNxRThiTmhjYmR5Zy1fVHBCaDE3QTh5OFNTZ3RwT1lQbmhTaGJsM1RkNWphcEoxVUFWcThqOW1kVkdsaTJZVFBlVUEweGJhYnBHQlJmNWVmOUFzd1F2ZE5TUlFOcUtxSDhPc0U4Y2F6Z28xUXQ5dGxNbU9MQnN4bHZLWGZBRU9iTU56UTBaUlRCeXVoTkFuSdIBswFBVV95cUxPSlhXTzRDdlRTZFdnU3FwblBNbGF4YzhPZDYxOVBJRVZwLVZtR2Izd1FFa3ZtdVhqSWtjZHJtVk1ZdFBmb3VIT1BJX3l0cFlBV1docG1yQTc0cDhheHNwOVR2U0Z5dG54SmZxYmswNTBVWVVvR3ItZE9wblM5TEVKQXpFQlY5VXRueHY4VUxEbGpjMXpzQnZocFZ5c2Z4dm5JVFNIbm9YSXJmN3VuQkRVOWx4UQ?oc=5",
+      "source": "MARCA",
+      "date": "2026-12-24T18:28:22+00:00",
+      "country": "ES",
+      "mentions": 1,
+      "score": 59.5
+    },
+    {
+      "title": "Preocupación en Gimnasia: se postergó la pretemporada por deudas",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPODdudlgxMzlQekF4c25kYU9NNWcyTWtWWGd3czhrUmpwMlJldjJRWUNLMFp5emo2b3BfNEdyR2pwVUljR1I2S2JTbUdqRWQ4dUhjRnBNNzFGRkUzWHd6ZEZlczlJZENzVlN4UWJneTRpVWwtVXpMRWJHQ05IaURBOEMyX0Fxc1lNUXlnZUJjcGhKMDF4SXNqWE9vSThoa2hLSnRBUFAyWV9ZdzFTNGNUS3RmQ2tsb2hxNmd3WFdjckxLSE5CSjFzd1p2a0xXQdIB0wFBVV95cUxNT1MyQ0FxTmlpMDFDQkZzZ3h1NWM3T1dlZlFyc2tKOEh6OEp0dFNXX2xRbzdPa1Z6clVydDN2NzBGanBOSFkweXd5d2tNTGV2SkgwRC1aaXFpOEg1NE90Uy1zVk1qRnlKM3VRSHdGbkNLbXdNZ3V3ZU5iX05iakRlUGtsRlo1eDZoallzbXhfUFhwUVV4ZFMzV3U4UzN0NEUtVm5uU2dNYjlVU1VRNHVDVFMtU2VoWTdib1JzVGE2RjM0MTlTNHZWVmU1bE15eUJxbmlB?oc=5",
+      "source": "Olé",
+      "date": "2026-12-24T18:28:20+00:00",
+      "country": "AR",
+      "mentions": 1,
+      "score": 59.5
+    },
+    {
+      "title": "José Juan Macías quedó sin equipo en Liga MX y su precio de 17 millones divide a Chivas",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOdDBhczVvY0pfRGtaMndqWS1HSWxEbnh0NjhiQ3pBcUhHUGtqVnZYVnFlQXc4Qlg4bV9vcGxLOTFXMEtHUlNVcEozaXF4MnFxMW8tbW9TSzVpLWxPRG9sQVM3eDhROTU3SjFCNXlDRUJZUkRoOXF3OXdybXFnRDRBZEh0aUVTVm1yZVRPcUp0MHpRWS1SSGllSFZTSjFiMVVzdldLWjVzREt3clk5ZElxbWdFR2pndnVBV3JEc0s3UUtZbGVxUUVoemVKeDNGR0FVMjRhdFI1dHpPbV9KQnJMS1p3?oc=5",
+      "source": "Somos Chivas",
+      "date": "2026-12-24T18:28:18+00:00",
+      "country": "MX",
+      "mentions": 1,
+      "score": 59.5
+    },
+    {
+      "title": "Real Madrid analiza cortar el préstamo de Franco Mastantuono en Fiorentina",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNY1JTR21EY3BmNGU3TUJ3b3FNc0R4cmhKeEVILUJjbk9VLXg1NFAzblgxLWxNUmJhYW9rRGI1RnhvQUkyNnhMamE1SUtYc1VtcWxTSFJRMmJmb0E3RlZQVk5JVzUxMHFkMV9HSEt0QnpkVXR4M0ZQNFpJWVBNdGhiUE5CZ19fSXg1aDlHSUNHc2JZckpjbUd6SU5kX3d3N0lQb1pfQ1c2VzVtUUJwZGdYdEZleWdsWjTSAbcBQVVfeXFMTWNSU0dtRGNwZjRlN01Cd29xTXNEeHJoSnhFSC1CY25PVS14NTRQM25YMS1sTVJiYWFva0RiNUZ4b0FJMjZ4TGphNUlLWHNVbXFsU0hSUTJiZm9BN0ZWUFZOSVc1MTBxZDFfR0hLdEJ6ZFV0eDNGUDRaSVlQTXRoYlBOQmdfX0l4NWg5R0lDR3NiWXJKY21HeklOZF93dzdJUG9aX0NXNlc1bVFCcGRnWHRGZXlnbFo0?oc=5",
+      "source": "Diario Popular",
+      "date": "2026-12-24T18:27:00+00:00",
+      "country": "AR",
+      "mentions": 1,
+      "score": 59.48
+    },
+    {
+      "title": "Mercato: arriverà un centrocampista; il Sudtirol vuole Roversi, che però non si muoverà",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5zYVFCem1GNTRYdTVpVmtYSVNJUnV5WUhzOUMzQWx0ME1ENWRVMGl5NWxiQXYwbHkxczVIVjItd1BIQjFFVTNwUDBEQ1RwRVE4cE1BSm92d05DWjkwc1lKTEtiLVJtVGxfVjhRLU9mUjY5Rk5iOXNlRQ?oc=5",
+      "source": "Crema News",
+      "date": "2026-12-24T18:26:00+00:00",
+      "country": "IT",
+      "mentions": 1,
+      "score": 59.46
+    },
+    {
+      "title": "Palmitinho define neste domingo os campeões do Campeonato Municipal de Futebol 7",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOVktxMXYtN0RNNHk0S1BSSlJ4djc3UG5BdmhrcjdiMU5PQlc0VTY5QzFWMzRXdEFOOXN3TWZudExGMVBZTXlFa3FDdUlhNm0zMFpCVFhGenJ6SjctYWRhRjFuajJiTDFPblJpeFgwMW1ieEJHWnRGZmNUWFg0aHJNLWNPeFY3WmNqMzFobUN0MC05ajc2bHB4MmpicVNwZjJJUzNrUUFtOVUwRzF1UUM4dG5LWERPR00t?oc=5",
+      "source": "Grupo Chiru",
+      "date": "2026-12-24T18:25:19+00:00",
+      "country": "BR",
+      "mentions": 1,
+      "score": 59.45
     },
     {
       "title": "Premier League predictions & Jones Knows' best bets: Manchester United vs Nottingham Forest, Crystal Palace vs Arsenal and more!",
       "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPZWtuazVVMHhxMlF0R01mSDJ1T1M3NlYybVpGcG9hTWIwd2Ixb3dkdEFzNEQyckNJTTVNRnY5NTdSaHFaOW8xVEVfOVVvNGF3QkRfR3JrS3RlS2cwWVBqMW9FdVhTRVZfaklyZmRwcEMtdTY3ZFlCZVY4VFE4dHYtUFNKTUZFTmotZjhNZXRsTUNyUk4wZFI5bERSWFR5M3lSWVJlcGF0VU9acEIteDhNcHFtZDF0OUdNM0s4OGk4eU5SS1BVb0VVX3pkd09mT05ydDA4dFBtSjZMSnhtRWNKeXlIRld5cFlkbThHUUplcnNPV29kS0lITW1vTlhoVW9JS1drak1n?oc=5",
       "source": "Sky Sports",
-      "date": "2026-12-24T10:18:28+00:00",
+      "date": "2026-12-24T18:24:22+00:00",
       "country": "GB",
       "mentions": 1,
-      "score": 59.6
+      "score": 59.44
     },
     {
-      "title": "Zalazar em ponto-Luz: criativo reencontra no dérbi a vítima preferida da carreira",
-      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPZ3YzUmk5UzdnaXJRV0o3MzBqUFIwR1hfME5kS1hCSVBEVzZhRWNBcEhqLVVvQXM3MmVQRGoxMVJaOVdLalJ6ZTVrb3VBTWhxZkdXc2k4bERtMmh5ZnNscEkwMHdvZ0YwbmRsNWc4VEJPTFR3QW5CLTdLZTBDRDRHN2ZEMjctRnVEeDdIX1VWczNUWVpZUVBKekNBM1VVT1dDWVIzY0lnclM4OERITWdEcGhKNmlBckJ2alJUZUZGX1dWSXZPVUNZbTNvaVJ6Qk05QzFpOVN6N1c2U1JMWUZkY0NDeUMzR3ZsY2hfOHRB?oc=5",
-      "source": "Record",
-      "date": "2026-12-24T10:17:43+00:00",
-      "country": "PT",
-      "mentions": 1,
-      "score": 59.59
-    },
-    {
-      "title": "Boxing Day, la tradición navideña que convierte el fútbol inglés en protagonista",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPMDBiVTEwaVRDTlBLYUNTVEZCZGFHdUdfcV9kQnhBVEQ4Z09KU3dJN0x1X0hnUUh6TmgtUVNmYXA5X0ZKbWJaLUMtLU1PbUkzZkgxaW1nbHdWY01JOUN4RnlDZVFfdTBrS0UyaUNxUWVsU0RCTUJVcEQtLUo4WmQ2S05Odm9peGhhenJXSkZYd1FmbGI4QklRaGRJQ0hQR2hCSkZGU1k2NmZ3RWR5Z1N0MmFUdllNLTlIb1FOWVJqRHc1eXdJNDVudw?oc=5",
-      "source": "Tribuna de Valladolid.",
-      "date": "2026-12-24T10:17:24+00:00",
-      "country": "ES",
-      "mentions": 1,
-      "score": 59.58
-    },
-    {
-      "title": "Pelo menos 10 mortos em atentado à bomba durante funeral no Paquistão",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPaDE1SWlxcEltNTZjSm5uUlkzVWlJT1YyUWhhMXAwM011T0tqczZYdzBxZ0RRTzJYQTludVh0T2JQcmFrS3Fia2VFcFhBWENTVWhHeTdDekdOOW1pUWg3d3pKX3dDRjFzR1MxMFFzWUZHZjE3cy1aU1otdFBzcFF0QVNtbW1fRjZfcXNrcTJqbGpJVjJUQ2VpMkhmeUMyNFRlRHY4RmNLZnNOUTlfdzQtbUdvMFE5NXM?oc=5",
-      "source": "LUSA",
-      "date": "2026-12-24T10:17:00+00:00",
-      "country": "PT",
-      "mentions": 1,
-      "score": 59.57
-    },
-    {
-      "title": "Real Federación de Fútbol del Principado de Asturias",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQRFhoLTlUdENQZFdQUVBuT1VPWkpJVGExOFNEcS1DaTF0SE1fVUJwUkJubVZucEI5c3ljQnJTbkpWWnVmQU40bHlDZEZDT2J6alV0UGhOc3QxTDNLM3hYbWNQWnFDTzRUVlZrTENtbE9RRkFLY3lDdDVjYVJJeFRBWVRKVmNRbXRPeEZHUzBROUtwTHlQNWFmYTJlWlh1SS1CenhJ?oc=5",
-      "source": "Real Federación de Fútbol del Principado de Asturias",
-      "date": "2026-12-24T10:16:56+00:00",
-      "country": "ES",
-      "mentions": 1,
-      "score": 59.57
-    },
-    {
-      "title": "Messaggio di auguri di Natale del Presidente C.R. Campania FIGC LND Carmine Zigarelli",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOSmtCV3hVUFZ5eWxjWWpYOHhkNm5iaTJxaW1iZjRPbUdNczlYaGdqUDFVSU0xa0IxNVhvLTg4X0hnZG5JcHQ3TnAydk1fR2x1SVhaLURSQmdRM3dOZXdUbmp2NXNJZXE5TEwwSTdXYUp4UnRBX1k2MThFOVZXYnNEX0o0ZHBvR0hmbEt0WFhOMGltWTlGZkdWYjBteC1aZ1FoZ3Y5QzRzbktsSERHamc?oc=5",
-      "source": "LND Campania",
-      "date": "2026-12-24T10:16:07+00:00",
-      "country": "IT",
-      "mentions": 1,
-      "score": 59.56
-    },
-    {
-      "title": "La Selección de Fútbol de Argentina tiene una nueva gira confirmada: qué se sabe de los tres amistosos",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQUTlmLTlsTlBOcDRTaUFOcWhyaEl1X21VN1lXVlJDdS00TjNQNlhnekRqYTJ5b0VVYjRiZEgxR1pUMGwwUjgzZ0tIbnFWekNDZzJJUU1SaTRCb2xqT3hXMURENGlYVGFHSGJQQ1ZjZTJha21hRVV2b2J3SHRLcFhoRmt3Z1lHalpxRWpQVEFOWmVOX3VWM2RoTUh3YUkzd0NUWVQ1elJsUjJXbDlLY2NrTDB0aWlzcnQzNUlfVGVIcThGUkEtMjBBWldFWVgwZ290ZUcxcGpIT1FzS1J0MFM40gHkAUFVX3lxTE92OXpKaWNuamNhalNGN1pXa1ZETjBJQWxDU2lQQm1URUtVam84dWJBUDFVNldxYlJnRzMwWlM1Zjd4NTBNWkZyOTVMa09GODROSkl3TXdvMHh4dW10cmU0UEtXNXhEdG5CazJGdEtuYzlrTHR1VFRPT3ZwZXBxZk1UMERNUVpZRjJCeWpiV2t6WjNaZjVVM1FybVdSNFdxWXBjblR5dGs4T1pKNi02cVZXR294bDk3VnUyZTFhdGZBNHFXd2toV2lrWFpMTzBjdzNyaTFlWi1PQ1RXTDQwMENvOVJvUw?oc=5",
-      "source": "Sitio Andino",
-      "date": "2026-12-24T10:16:00+00:00",
-      "country": "AR",
-      "mentions": 1,
-      "score": 59.56
-    },
-    {
-      "title": "FIFA lifts transfer bans that threatened Corinthians with relegation",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPTDZvVXQ1N09Uc0w2THFVVkR3Y0hPWGdvblBlU2dRN253bnk5Q2Z1VUpOaUZ6czJ2YTVrZ2FMWGxKc3dNbTAtZHlrR3drTVh1TEI0WTNna0tra2NwT0JGWEV3SGxfUUNaXzI5NXdwU1JkdGs5QTZqd0RyQnp5REpERVlzMDM3N3oxakNSVk9CUDRPaUtZUVE?oc=5",
-      "source": "Yahoo Sports",
-      "date": "2026-12-24T10:16:00+00:00",
-      "country": "AU",
-      "mentions": 1,
-      "score": 59.56
-    },
-    {
-      "title": "\"Quero conquistar muitos troféus e continuar a desfrutar do meu futebol\"",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOYjJHYl8zNXQ1WXF4X3JfaWo1d1plWkdia2UyZGxUVUh0MVJtRDdObE1xUDVXc1UxQkROOFFfMFd4WGF0TUJlQ0RlaEFUTVRLblcxc01QZjl2S2tjaW5KdEdTaksydzZZTGZ2S1FhdGx0MXV1OGpna0JwNnE5MXFIZW1FdzMxOVhNSnhQZmdtMVJ1RW9NeG9ZSzZPZWFrb3lNVUYzRG1B?oc=5",
-      "source": "Site Oficial do Sport Lisboa e Benfica",
-      "date": "2026-12-24T10:15:00+00:00",
-      "country": "PT",
-      "mentions": 1,
-      "score": 59.54
-    },
-    {
-      "title": "Prestianni prolonga contrato com Benfica até 30 de Junho de 2031",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNTEk4c0JlNHlYNDFTMUhtcU9NOTNaazlIRnlscUpnemswRFloNGFyY2tmWUw0QjNLNE8zZzU3TTBOQTdwV25BSGRzWjJXd1V2a3FqYlFOdWluaGkwVGpmV2FFMWJhYlE3U3k1WXRONTRBeVVGWEZhelI2Nm1NMi1CZFN4WDZSWUg2cWFRaUR0YzN5VDE3RjhhUVVUeG5QUUZUYTd4Y3Aza2NjMUc3cEMxQW1ySQ?oc=5",
-      "source": "Público",
-      "date": "2026-12-24T10:13:05+00:00",
-      "country": "PT",
-      "mentions": 1,
-      "score": 59.51
-    },
-    {
-      "title": "Mais 5.000 pessoas deslocadas em Moçambique em outubro - Unicef",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPYVAxZDlfQjNEVVVNekZnX3AzeWx4OTc0NFFySE44UjY3Y3pQMkVFQkxhUkQ5NGZiV0RGeTZzeWg4cVdrZ21IalhlTVM3Z0gtSjRPOXJCanhheW1EcFdNSnRIWUJPQ0Q0Nkk1ZkpnRU9iN0xHOGNVWUFEc2hWa2NYYkRhbG9fenIxQ1VrZ0pIcTBVbkNzUS05OEJSd3ZoWGd4QXdMYkJn?oc=5",
-      "source": "LUSA",
-      "date": "2026-12-24T10:11:00+00:00",
-      "country": "PT",
-      "mentions": 1,
-      "score": 59.47
-    },
-    {
-      "title": "O negócio do futebol português não cabe numa camisola",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQYUd1aFFZbjFzNWpfd2RHOV9rTy16ZUFBeGQyZzZyZVZTZnJ6dWRLSlNpUV95ODVyT2l6aEFBOVNKRXFCZWlSOV8zNW5ZREpsM3lSYUJNT01hdVJxVUxGOWwtVUFSUUJiNkhzUnhpN2RnSWZ2dGtrOXZSOXRaMTdNQWswR1pybnktUkpvWFBLUzl6QTdPWE1Ld0ppZ1JnMnlhcU00ZVNB?oc=5",
-      "source": "A Bola",
-      "date": "2026-12-24T10:10:00+00:00",
-      "country": "PT",
-      "mentions": 1,
-      "score": 59.46
-    },
-    {
-      "title": "Sur les traces du premier Ballon d'Or de l'histoire, Stanley Matthews, le « sorcier du dribble »",
-      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNcVBpMHg2YTZNMl9pbHB0OEozdC03X2RaWEpvc3l4NEppWEVWdFpBbmY0UlVKdlgtOFRURVhGbGJjbUlhWTN6X2hGcUd3R0xIejRkS2NsY0dxT29FdERyVzc2LWtwX3E2VXoxb2lfVGxCaXp3MEtGOFA3VksweXlRZmcwS1d0TFAxLVNFbXpSWHdZZy0yMk1ESnB1eUNnZXBsS19ranA5RGY0RDVrR2hBeE5ITzNCeVVGdzI4eGV6TmFLYVFhMG1MRWpIMkNJTk9zZTlNeWxOWlhfRFJHTndQRHhyTERMdUw2TVVjT1dB?oc=5",
-      "source": "L'Équipe",
-      "date": "2026-12-24T10:09:43+00:00",
+      "title": "Sainte-Foy-lès-Lyon. Trois présidents au sein du club de football",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNYmtYbnJBcF9uWUlFN2NVdGo5bnNjWFpVemdhcmJiV0N2WWZWN2Zvb3REN3duMzZSWFJHQk9rdDdGaFE5UWJWLXVWN2J2a3ZJZnB3bmlGVW5PR0dOTW9oSVhCT1RzVUcxN2o5VUl1LWU2R1RLLXJLYzRqVEJZS3pvcUZ1emNHVGROelpaSkR2TQ?oc=5",
+      "source": "Le Progrès",
+      "date": "2026-12-24T18:22:30+00:00",
       "country": "FR",
       "mentions": 1,
-      "score": 59.45
+      "score": 59.41
     },
     {
-      "title": "Scheda squadra Camisano Calcio 1910",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPbDN4YVlwY0p1STQ3TEJlMFBnc1pGUk1wWG5mNW1rbjhsei14TWpDaTFxUGp6WGctSnU4YzNxTGdBWXlKdVhiWW9HOGM1TUpZX0tldjBJMXNBLTl1Y3VNTFFJQ3c0MG9yeVVYdlptMWI3eDRicFIzY1pOSDVkN1RsR0V6ZVQ2anpLWWZyajl0Y0tlblJIUjE2QWFhZ1l1amM1YmFpX055T04wanNnd25HcXB5ZnZfZDA0YWpDdFhBTUZqQm8?oc=5",
-      "source": "Tuttocampo",
-      "date": "2026-12-24T10:09:21+00:00",
-      "country": "IT",
+      "title": "Vê Espanyol x Betis em Direto Online | DAZN PT",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNNjA4N2xBS3M0aGRGYWZISUZyT3hWRkNXeEpWdHBPLTJSaWJsbjV0MU83ZVg4dlFXOW1TRjJIR3V3ZzhJblA3V1RCcUVzVE94RWkydXJ1QUQxc0NqZzlwVG5fVi1PZHQ4ZVEtTWk0Uy1EejRSbXdHWTdZRFhqT2x2dUxTVHJhbzZ4dTdQaw?oc=5",
+      "source": "DAZN",
+      "date": "2026-12-24T18:22:10+00:00",
+      "country": "PT",
       "mentions": 1,
-      "score": 59.45
+      "score": 59.4
     },
     {
-      "title": "La insólita suspensión de la AFA a dos futbolistas de River: por qué casi no tendrá impacto",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOWFNKQ0xBcGMzVzFSSkhFdUFiemNZYThjOUUwaHdmV3hvbU5KZ1Ata2ZSbzVOcnEybFRuVnprTHFocVIxU2MyRGZtV1NpdHFqRE1xcnNWTEppblpCYmFoMy1hQ0M1dzh1RGVuVFRSOFlUUDBnRURzMDA5UGFuN0w2T2lPX19RWGs5d0pvSWpiLURBWl8xRU5tN1BzS2hnRUdIZGowS25jSS0xaU1Pd2tmTHBOUnpJd2NpblNud0hRdXlKOUNKTXdkQkdTdjkzM0tFcURZ?oc=5",
-      "source": "La Nueva Provincia",
-      "date": "2026-12-24T10:07:30+00:00",
+      "title": "Vê Sevilla x Celta Vigo em Direto Online | DAZN PT",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQdzdyRGlZQkozdkNGbDNvcVFybkJuU0hUWW13TWJ5ME11OGF5TGxidUhKVEJEZ0hNbFN1VWJDYUJ1OEJGbUM4aFlzS1AtUzJIdmk0ZEJZSi1Qck9qaHluT3I2TWxxYnpIY2QtaFlHUnlXZjltN1ZYdEptQkhFaWY0dlNldkUtTF9yRDhmcQ?oc=5",
+      "source": "DAZN",
+      "date": "2026-12-24T18:22:10+00:00",
+      "country": "PT",
+      "mentions": 1,
+      "score": 59.4
+    },
+    {
+      "title": "Vê Athletic x Villarreal em Direto Online | DAZN PT",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxONk1aM0JlRWhxZmw3ME9YTDV1a0hScVZ4T21xZzdCRGdqdVc4cnMtMGFxTmFjbnBFOWZZNERiQlpaVmZBMmRlUXphc0NaQzFoU20xTGthVUZwczg4by15YjYyU040OGQ1SzhHR1ZCRHl0eXBUZlVGUUVLVVNKeGg0bV9WRzktQ3M1eGlpLQ?oc=5",
+      "source": "DAZN",
+      "date": "2026-12-24T18:22:10+00:00",
+      "country": "PT",
+      "mentions": 1,
+      "score": 59.4
+    },
+    {
+      "title": "Vê Atl. Madrid x Santander em Direto Online | DAZN PT",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPR1h0dzhwaXBRTkdPM1FvQXR1M1BxNXBNWWNLYVB2OEtPVGJlbEZldTc4UW9hTHdXdkJFZzF2UTdHcHo2MlAzbHVvVE1VVkZ6LVlKSVRVS3RpOWJjZWY0dC1qQlpGX1hTVWFsYlJQaEFGc2l2TXV5MkEtbDBWNnlEZHR0RjBqd2FvVTk5dQ?oc=5",
+      "source": "DAZN",
+      "date": "2026-12-24T18:22:09+00:00",
+      "country": "PT",
+      "mentions": 1,
+      "score": 59.4
+    },
+    {
+      "title": "Vê Deportivo x Rayo Vallecano em Direto Online | DAZN PT",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNSXh6TjN2NWU4ckhCTklKMWlQbDVxdUZYRUc1QlcxcEZaZEJDQnM0WVpwaGVzcjFGTTlNd0ROZGxPMUw2SlA2VE5sUTlKRGpVNXVzQ1h6V3l3dThsR1k4aHBuQXdoeTlvaXRaMTR6d3FFUVp3b3pZWjVzNzNnUUc1aFA5YmVDMGhyTmN0bA?oc=5",
+      "source": "DAZN",
+      "date": "2026-12-24T18:22:08+00:00",
+      "country": "PT",
+      "mentions": 1,
+      "score": 59.4
+    },
+    {
+      "title": "Vê Alavés x Real Sociedad em Direto Online | DAZN PT",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOajZiakprNThXeXZYVjBMZTE4T2NsYmdGU2trdDZ1X2pQYm1SUEVCNEpOU01nQ3NzNU1PSE1JYWhNRWoxQ2VYWWZmY0dVc210ZHhDYXAtbGd1M01JNk9Zamg4czNnOUhRYWlfVzh3N09Ldk9rc0xhaTNmOXRtTHQ3S1A1RjJCNFh3RHkxQQ?oc=5",
+      "source": "DAZN",
+      "date": "2026-12-24T18:22:07+00:00",
+      "country": "PT",
+      "mentions": 1,
+      "score": 59.4
+    },
+    {
+      "title": "Vê Elche x Getafe em Direto Online | DAZN PT",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQbjBWdGE5UVhjY0VhZURtZmlYeG5lay0zV3RFWU9NSjF3THByalRWdmcxYlZ6UkV3S2RIQ010MTgxYVhiZDlLZDlyNkR6UjBBYnRHMzRqaVBiZFplajFzQXc2aUZhTE9SYXpIZTBpbk9jNUY4X0owbC1DLXd1dnFsWFlTSzZxdFVQSWg2NA?oc=5",
+      "source": "DAZN",
+      "date": "2026-12-24T18:22:07+00:00",
+      "country": "PT",
+      "mentions": 1,
+      "score": 59.4
+    },
+    {
+      "title": "The Story of FC Santa Claus: The Most Festive Soccer Team in the World",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQcDhsUm5lSVAteGloTEZPN2ZJcTIyQ0pSbzFnMlJ3UW1vaFZpY05URlBBb1RmS3RzR3NpQ29yQUNHbWxVVFFHa0xPMUJ0czJINXFBZlBCZUsxdm00X2VIeEY0R1VfdURMS1BsZkRiT1U3LVVrbE5LR20xV2hDRkkwdEpJQ2wxaG1MS2JnV0VzaXRkLU5UUllscURkbEpONEF2QUZVbTFVT0RrY2dsSmx2RzdSSG5nTXAzcnZDalpaLTNTbDk3LUlwag?oc=5",
+      "source": "beIN SPORTS",
+      "date": "2026-12-24T18:21:47+00:00",
+      "country": "US",
+      "mentions": 1,
+      "score": 59.39
+    },
+    {
+      "title": "Rubens Menin manda recado a Cadu Santoro, novo diretor de futebol do Atlético",
+      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOQzA3UXY3ZDN1akZTQjgzNjVTaEV3YVhORHF1b1cwcHRzbXBIZGU0YnRjdDRVajRyaGFZT3VmelVNUGRiTTVVaUVJZWtlTzFWeTNUNlRRME1RMkp0bk1vVzRaaGVTNUlyN0lkTFlHdGtwVGxqbDRpUHVqYkVOMjJCSW1wZ0NlUFNrWi0zVXF5eTJSeGNPdzh1bTRqcS16WVhrMmFsVTBES1dETzJoS2xOMXdDNmtZV3F1dEpvRERpX1NkMDJTdzBDQWFaTnJ4ZHA1MjNXTkRKQy1VTEJpVE5VUGNLNVZuWVMwUWtnMUZBRjZDcXBDelhXYg?oc=5",
+      "source": "No Ataque",
+      "date": "2026-12-24T18:21:36+00:00",
+      "country": "BR",
+      "mentions": 1,
+      "score": 59.39
+    },
+    {
+      "title": "VIDEO | ¡TODOS LOS GOLES DE TIGRES en la Liga MX! | Clausura y Apertura 2026",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPdmR1RXNGQVRyQWNFNHF3TFpjWENPbnNTeEtJS0loMHlhUTlRYTRHeHljdmRXNTluLVZ0bVN4c0hUNVFDbXNzaWgtRF93WFNISVVtZURGWTVsa21PRnRUSVN0eUgtS0VZSU04dE01ZkgyLV9Zdnp0M3ZBSjEza2xHX2RzYWRVNEFUbzNqd1psd05QYk8yRUpvNDVtVF8xcUdUNG42X2dDdzVqT1pCZjd3R3ppV250NkE0?oc=5",
+      "source": "TV Azteca Sinaloa",
+      "date": "2026-12-24T18:20:03+00:00",
+      "country": "MX",
+      "mentions": 1,
+      "score": 59.37
+    },
+    {
+      "title": "www.lusa.pt",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBIV2dYSEZ6bFJheW5TOTJZeFJQTnBIa0tpb01uM3BtbDFLbE9LVTlXQVBQQzVkLWpXdWdhNzJ1d2F5WjdoS2ExVmZsbXVzOTN4YkdIcw?oc=5",
+      "source": "Lusa",
+      "date": "2026-12-24T18:19:31+00:00",
+      "country": "PT",
+      "mentions": 1,
+      "score": 59.36
+    },
+    {
+      "title": "Cristiano Encarnação é o treinador do Feirense Futebol Clube para temporada 2027",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNUVN4T3llQ1h0Y1A1amVtSEFnWXg3MUhLWk9QZWxwRmdkVEJkUW14MU9VUnl4Z0szNUJGLXRYZzA1Y1hLNnNDXzRjOXFFNm1vWlhVOXhOck5rMWF5bE9XeW8tbWJSR1I4VjZQS0FDZkh3NEpUUXo2ZFBLdXhuUTJoU0tKS1Q5Mll3T1RuSHR0MzRQeVE4OHZLaGh1dVpVWlRBaFRuNnlR?oc=5",
+      "source": "Grupo Lomes de Comunicação",
+      "date": "2026-12-24T18:19:00+00:00",
+      "country": "BR",
+      "mentions": 1,
+      "score": 59.35
+    },
+    {
+      "title": "Los jugadores de Boca y River que se perderían el inicio del Torneo Apertura por el Sudamericano Sub 20",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNUUFFWW5JYlVxODJrWWRHTENjXzEzZXdWMkxrcWZvSEdyWEVST3JtX242Rk91cXY1SFcwcTZvUXZFYUNQckVQczZQTk5GdWYzd2o5bGlaRVB2MmR4LVJhQlY4emFNVThYcGZmNkdYNFV5OEJlcDZoT0R1RXB6RVI4aDFLcTlfTVVPX2k2SGZnMnFUdmZEQkstSkozVFZwdzZoYkQ1b3doUGx2dXBLblliRl8xSVNzeTJvWHVuY05hbUJBM2xHMFMySzRFQzM2S19USnhVcHZLdzdiQdIB3wFBVV95cUxNRE9KVDFLNVdtZjZ2eWpHdXl0RWl1d1JHWHFLOUktMVVIUFl4amkyOVFQUTZwTnNkbnlRYm92Y3NpR2ZwWXRXTUh0VU9fTDJUZEYwdXBpd09GLWFEYmRtRDloS1UyVDNXODBOUWJPRkdqUjM0OENYc0lQRTZINXk1OGFTU0xfZVBJT0VlSHBVeEY1RFhCTnloSnBuM1Y4RXlLZ09oRmxDQWVaekRNLXhUYldxY2EwQ1NzWVpmMkFTZEllRFZmYkFOelFuOWtwVC0zYmdVd1d0MmFlWktzV3Mw?oc=5",
+      "source": "Bolavip Argentina",
+      "date": "2026-12-24T18:17:56+00:00",
       "country": "AR",
-      "mentions": 1,
-      "score": 59.42
-    },
-    {
-      "title": "Gassama Signs Contract Extension",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5ZTW1BcVpsTTNhcHV1eWJHN3hoV3E0UVM4NDltQ1FiaTYwanNiVnBKVHBCRHJJcDE1Zk01Um02VC1WOE1rVXdaY3JBVGRINF9DcFY3Skc0amVtTUNOMGE4Tm5lNVhXNW5hR2hDSkotTjI?oc=5",
-      "source": "Rangers Football Club",
-      "date": "2026-12-24T10:07:30+00:00",
-      "country": "GB",
-      "mentions": 1,
-      "score": 59.42
-    },
-    {
-      "title": "'Right place for me' - winger Gassama extends Rangers stay",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9QTlhzWU40cXRJZ1lyV3JmZ0Jzc01wbUx6Y2JrN2U5TS01UEJVMDZvNTdHQUl5Y2F2TFFrX1B3Q0s1MmxwNmg4b0Z6UC1BOFc5NS04UlRhY29wS21tV1JsOG0zTnp5eUoySE1Z?oc=5",
-      "source": "BBC",
-      "date": "2026-12-24T10:04:16+00:00",
-      "country": "GB",
-      "mentions": 1,
-      "score": 59.36
-    },
-    {
-      "title": "ALEX CROOK PREVIEW: Premier League Boxing Day – Football & Racing News",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPUDRmdUJTT2FFMFNKRTlkSjBIejRITjM4U29JZlNmQm9UWEh4SFF5LW9GZk1udXlCZzkzTXlBRnY5cTVDR1N6UWZqZnlJeDZhRVRsdVM1bGE4TlFuWHVhTmdhX1dXWG1YVGNVbEY0b2MyLU84ZE1UTjZDVzdxZTFYdFByZ3hBQQ?oc=5",
-      "source": "Star Sports",
-      "date": "2026-12-24T10:04:14+00:00",
-      "country": "GB",
-      "mentions": 1,
-      "score": 59.36
-    },
-    {
-      "title": "Chelsea January Transfer Window Preview: What do Blues need and who is being linked?",
-      "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPSUtJZVIzWndEVllWeVAxVk0wZUR5S2k5UjBIdktmM2dHYXV2M2RobzdVUlVvS21JZ2VRTzNZMy1WRWZRMF9XaV9CNXRLY1hWOVplVjNLTklyYml1N1ZSWVNLSEZIMGh0aTA1eGRSWXRFQ2NyN0dmNTRxaUl0dVNRR1lMbWctbDdld2I4eUxQSloxTklxYzVQeU03MmkxOVN4d0FFMlk3Q3lKUjhQM3lueGxuTlpfQzlpdW01ZkdZaW13X0c1RGhwdWF3amtocEo4Y014U2JVVDl3bHJuSUIxcnJlZmJUZ3R6SHc4WEVLWnBKTVZyMkRtcTBzcWhwMHF6WElRS203TQ?oc=5",
-      "source": "TNT Sports",
-      "date": "2026-12-24T10:04:00+00:00",
-      "country": "GB",
-      "mentions": 1,
-      "score": 59.36
-    },
-    {
-      "title": "Real Madrid can still catch Barcelona, Bernardo Silva insists, as silverware remains the only standard",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOSUMzMTdQdGh3TmsxNm1EcnAtdnNKZ21kZ1RJREh2aEg1bzdEN000dVljUEdQNDhHaGxHT0k3MkRianpsZ0hRZlhmbHdTZ0NLTGFkVHhQQXpaU2RqTjFuR2liWW9mNGJUXzhRampQQlZUU3VMcW1rcW92S2FKMmhTVDVoOFdXaGZrWWlNdHdxVW9vaUE?oc=5",
-      "source": "Yahoo Sports",
-      "date": "2026-12-24T10:04:00+00:00",
-      "country": "AU",
-      "mentions": 1,
-      "score": 59.36
-    },
-    {
-      "title": "Quique Sanchez Flores interview: Alaves coach on man-management, tactics, passion and Jorge Valdano's influence",
-      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOVGs2Q2tVZXV2bGFMR1BDMHpNU3JzZWg5ck4zbGhtUktPYS1iTFdPdjVCWlZzdjBuLW9nSjZtdVNpb3F4Zko4c0hGTjNKWVVnWTlHUWQ4ekhLM3dMZkRKTnFkcHduODNGQnpHOWxtWVVZaVl2SGF4VExPRndqOWM0akJvQmNfOWNSYThtYWJjdGRwOEtZcXZyaWtpNHBCR2pCcTZqb2FDMlphdm9SMnFJR3V2dnkzOHdNakhJdV85WnR6VmZGYWFwRmRGTmV5VS02S0otdGRwaURWUC16QWNQYVhSVnJ4b3FXUzRENg?oc=5",
-      "source": "Sky Sports",
-      "date": "2026-12-24T10:03:28+00:00",
-      "country": "GB",
-      "mentions": 1,
-      "score": 59.35
-    },
-    {
-      "title": "Vols had stars in the stands! Celebrities at football games in 2026",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNa25XRUQ2ME9FWWZPdGp6M2xMalJvSEdCanpncFFONDZmTE1EdlJpRkhVWmpEajFJNWNhcVRHLVV2ajVTSkdqZE1nR2pSQmtQT2RDVlVmUlhxR0FTaEdTNllveGxFajkzOGpVSDJOSW1idVNWYkl2SmhGbGVBbnFTUU9CTW4wZlpDcE04VFpteHhxdkdSbTdJelNSNHZfbFM4?oc=5",
-      "source": "Yahoo Sports",
-      "date": "2026-12-24T10:03:19+00:00",
-      "country": "ZA",
-      "mentions": 1,
-      "score": 59.35
-    },
-    {
-      "title": "Former Celtic boss Ange Postecoglou delivers first trophy for AI-Nassr",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPSXVKU1hua2V6QkRsV2xKX3podXZTVlRfdTgwTFpaUE9IMXp2dTF3WlRjb3VZY2RiWkJpLVJRMG9pbnY2V2RNZ2k2WUtKR1J6RllBd3BkckRIdVpzMk5KY0JhcTUyaXg4Zll5SXJnaGx3Z2dMby1RcXRGSzZ0SUlYR3dUNktwVThYdmR6eXdiSTB0TzlOaFE?oc=5",
-      "source": "Yahoo Sports",
-      "date": "2026-12-24T10:03:00+00:00",
-      "country": "AU",
-      "mentions": 1,
-      "score": 59.34
-    },
-    {
-      "title": "Camisetas falsas de fútbol: 131.071 prendas incautadas y siete detenidos",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPRUJVWldnWGx5VzZmd1JmdWZPUWhFX3c1dHRDakdXalhjT3dvbVI0SUpDaHIzVU10QmlpTjNDQmh5QVJLSlA5d0t3a3UydjJzWDI0ZVhqT2dfQW04Z1pNUHEzOGJ1bWU3UTNpR1hiNFl4N2wtZWJJTzUyWjVwbFZPLWFlTmZMeXRsbEY3bGREZDlxWUlDN2VRNUVydVRLTUprTC05QkNvdXB4TW93dGdUSXUxSXFlNnlNaGJ4XzEyOGFXR1laLU1Hb294NXN6QQ?oc=5",
-      "source": "Sport Aragón",
-      "date": "2026-12-24T10:02:20+00:00",
-      "country": "ES",
       "mentions": 1,
       "score": 59.33
     },
     {
-      "title": "Have Arsenal been underwhelming? Three big questions for the Premier League leaders",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNU29RS2gtRGp1QUxWRXNHRTdUcDhFaWhyNnNtdVV1NWt2eFk4SFpyU3JscjZWR0pmRF92elgzQ0xIY0NNbFlvSTJNa1NlUFpwN0czM3k5RGtJck02YVc0Wl8tak9tbUc1bjZvcXB3M21SWHNZMTVpeVVtTEtkUlF5cWRqd0FQQkwxMXNDNjdyUTJ4X0p3ZXJJYzQxREgyQ0U?oc=5",
-      "source": "The Guardian",
-      "date": "2026-12-24T10:02:00+00:00",
-      "country": "GB",
+      "title": "¿Llegarán a la Liga MX? Los rumores más fuertes de fichajes de clubes en México: ¿Julián Palacios al América?",
+      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxObl9YNFFQdVQ5RTFrRnFvSm53WmNnQjdZXzFOV3JlN1B5MnhhSmFSN0FiSWtQNnhISjlLRHdGN3E0UXpDS3hXQTNvZFlvWU8wMnN1Tk9pQm9SUVpxaGtpOXNNVGxyNWFha2VpYVhtVFNqMlo2b1JDNzcxMy11RGExcmhadnVIb0piTkJIcEVGTXI3Q1Fod09Fd1dJdWhrYUlPWC0tM3VEeW5sek9VT2NWUHYwa2dyNmh5T1dGcV9JZXJZeUJYWHFMdWZDQndNSVBra0JLQVRCZW8ySXlvQVdnMGxjdU01TFJzYzc2ZDdTY05Id9IBhgJBVV95cUxPS2ZONVZXbFZvdVFBY0ZGYUZEenNkSFh2NVYwTzh5UDZXZkdhNHNzZExVZ3dXSUNnZmFmdUNOeEhRc1M4WlBnVHJIdl95T1BJWTQxR2lpVXpiZDNPdzJndzNLT0t6RVdiaGlVT3F3SVlCeS15eGFidlFFcFhUa01YZWJ3dERHU0U2WmVkQUI5LUloYzhJUUw0djdNblpYYXg1WHFudnRueUpFMXRUMUZmazVBRTJsc25XRnBqcnU0MERhLTJSQVlFZ2hKaGtRRzBCYUZDbFRtUmRIYUVwUWxHUFJMOEVVX3M1cjJ4dnVudkdSc1JhRHFsaV9VS1RVbnJDT28xMkln?oc=5",
+      "source": "AS México",
+      "date": "2026-12-24T18:17:41+00:00",
+      "country": "MX",
+      "mentions": 1,
+      "score": 59.33
+    },
+    {
+      "title": "Man Utd Eye Real Madrid's Militao As Jose Mourinho Reaches Sale Decision",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQWnVNZDBjQTlwbFR0dGUwSmw0bi16SWhGNVZrN2xFYlFsWUMtRkEzTTFWQTFuTy1Fb19kNEF3d05TQjZURl8tRlF6ei1Wa3JTOHJESkVLd3V3dVdhaXg4SDhLRUE0RXZRWDk0elJ4d3A4YjhwS3VVYXAyeEpWeGNUQ3RPcE1HaG8?oc=5",
+      "source": "Yahoo Sports",
+      "date": "2026-12-24T18:17:18+00:00",
+      "country": "US",
       "mentions": 1,
       "score": 59.32
     },
     {
-      "title": "SERIE A ENILIVE | LECCE-PARMA: INFO PREVENDITA SETTORE OSPITI",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOaDkzTFpxeC1yQjRUTjJ1OHpLU1ZvZUVQWkRRYnlzUHJUd3BXNHdnbHBWMHJvdXhsYWFEZ1BMQ0VjanZqMThSQnRYT01ncTc4c3djdXIwWWwyejRwZHdGYktXMEFleEh1T3RXcEUyak9YT0lpazd0alc2ZXNVREo4MUVSYXNheVdGcWR1dnFIWElESGtrbjhVS3BHd1A0dw?oc=5",
-      "source": "Parma Calcio 1913",
-      "date": "2026-12-24T10:01:55+00:00",
-      "country": "IT",
-      "mentions": 1,
-      "score": 59.32
-    },
-    {
-      "title": "Boxing Day football: three doubles near Newcastle United",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNRmctQXM0WXRpXzkza25GcnBtMnFNSldlbkJrVmVLY0o4V1lmbE1TbzZuZDVmOFA2Q19CQms2LVZYbnVMa0J5cWtnLS1YTFRNNHVQdXJqU0k5ZVAyY0ZhcERKMk10LWd0b1ZTczgzNGdhc05qY0VYalZael9CX1NtT2VLVUlCRFNn?oc=5",
-      "source": "Football Ground Guide",
-      "date": "2026-12-24T10:01:53+00:00",
-      "country": "GB",
-      "mentions": 1,
-      "score": 59.32
-    },
-    {
-      "title": "Cerveja e futebol: vereador que venda de bebidas nos estádios de Votuporanga",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQdzFxeVNLcHM1bk53Uy1rZVVQWG1OdEVBZzhtTnQyWjRtM1dXOG02QU1jaGwxYVdTTjU2dG1ucnZKMWd0Z0h2dEJWNW43QkhwenFwYXVib3FXX3pTQ1dzNGRNTzdXaE1uaEZydnREVkVncUtRSkJUZ3F5R1BReGdMY1dRMHNLYUp5TmpKcWhaNXB1VVB2THNJV0pxSlJxN2xTbHgtVVZ6a1VCNnJTemh0OHVVcnl3R1VCcjVsOWplclNpaEVYMXkyanpXUQ?oc=5",
-      "source": "A Cidade de Votuporanga",
-      "date": "2026-12-24T10:01:48+00:00",
-      "country": "BR",
-      "mentions": 1,
-      "score": 59.32
-    },
-    {
-      "title": "Lateral Reginaldo chega ao CAV após experiências no futebol brasileiro e europeu",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNMG5ETzVVaUhhbzlpdUJ0OFlMM1ltbHlwUmRpblZMWU53RkRZRDF3OW9ZZl82aWRHNmFBa1pET0o0Y0Z3NTMzMGljRjJMUHJwV28zNUJ6dk5GdXBkTWt3YXRsSmpsUUM3bzh4Ym94TkxkUHdNSXowV0FieDJtOS1UUWNvZXdQZXFVcjRhQWpIbnRfWkJheEZ5QmVkWURlRC05TEJ1YmlVd3o4SElkY2VVUWJnak12b29HaDFoSldQS3JkUkNaVVcySmQtUWJaeHNWT3U4?oc=5",
-      "source": "A Cidade de Votuporanga",
-      "date": "2026-12-24T10:01:47+00:00",
-      "country": "BR",
-      "mentions": 1,
-      "score": 59.32
-    },
-    {
-      "title": "New York Cosmos, ex-time de Pelé, encerra atividades um ano após retomada",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQR1V4RWZ4b1QxMG44dmxqRFNSMFgzWjJfVDUtM1dITzBxWkllUVN4cVhqazd2OFM1eXhqeVhzZkFzYUhFZ3JVb0pUeDJoaTNTUHVKZzdMLVd0cHlBSDRMN1FpVUV4WExWZXFsaHZjTnV6YWtCRWlZWm01TnV1bUdIdTU0MWJLX2hwM1dubE9sMXlfRjNQTTZHakFDcVBGSlNSQlNfajRKMnBkbzEtSEp0aFN3eEhuU2FUV2ZMN0pKNXg1VDlfaTZFendBUzNRZ29ETk03bzdCaw?oc=5",
-      "source": "CNN Brasil",
-      "date": "2026-12-23T22:01:31+00:00",
-      "country": "BR",
-      "mentions": 2,
-      "score": 59.32
-    },
-    {
-      "title": "Sportjahr 2027: Fußball-WM der Frauen und Co. - diese Mega-Events dürfen Fans nicht verpassen",
-      "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNSmVUUVdGOEoyS3RSOFU1dlZlZkRxWUppRkdvcU9WOEdqVm9Jb2NUbEhpSktRZ3hESUkzZkMyS00ycXNRMEVGQ2ZVM25FR3NQRWdoVlA0dzFHalkyN1U1NjRfeUFfTnFEYl9iOHV3VXIwU3o5SUdLUC05NnFueGNBUS1yQjhlVEVqaVY3YlFIcDQtZjIyNThrUGY2bFp6WllrV2VoaWxoOWk4RV92STJoZTZNamgtdWtmMnhXMjNzc043T3k0R3E1cTNnYTJvUmZ1SDdpaW1LNURZYjczcVlvR1Y4R3JwR3B5b3JCSHpBa3hJb0l2UV9SazgzZ0Ewd1BRTUIyXw?oc=5",
-      "source": "News.de",
-      "date": "2026-12-24T10:01:02+00:00",
+      "title": "Teuta - KS Egnatia Rrogozhina",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNM3ZtWGRVTGNXVVd0RHpad2hPTTZTNlY2N01lcjlVajdpTlBHVXZndTdEOW85Nm1NZjBfQ05GQmFTb0dqbk9NVms4SUN3XzY1YUdWbzNFaU93cEJ6ajZjRmx5ZEU1U05feW90eEh0M0ZONC1DWVJsRU1IMURjNE11MHphRFQwWF9KMG9BVFB5ekxPMlY5Yl9LcHNEWXNoeG1CRm1lYXhTS3RCa3NXTEo1QmE2dw?oc=5",
+      "source": "Eurosport",
+      "date": "2026-12-24T18:16:36+00:00",
       "country": "DE",
       "mentions": 1,
       "score": 59.31
     },
     {
-      "title": "Près de 2 milliards d’euros de dette… la bombe financière qui menace Chelsea et Strasbourg !",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQYnBYQnFhYzRZVkZIRzVYcFpzeU1Rd2t2VzhVODZJR3ZSamVQNW5CMWhnS2ZBM2d2bXUtWVNpSUV2V1dlUmJKc2FGMEhvWnpmd2hTLXFXWHNjTUpfczBJbGFTaUFqOGFXUFpxek1Ub1V2dmNjd2xZaUlaRmx6TFp3dDUtalA0Z1Q1bjB0R3k4MWRjcFkwb3BtN1RYNWJfYWhBajRwMlEwUC01NTdJYUdBbnhjSE5IZUN4cVRJX2pveWZGdDQycXBWUHlSNV9xQktyUXBR?oc=5",
-      "source": "Foot Mercato",
-      "date": "2026-12-24T10:00:57+00:00",
-      "country": "FR",
-      "mentions": 1,
-      "score": 59.31
-    },
-    {
-      "title": "Football. National 2 : le gardien Killian Dupuis quitte l’US Thionville Lusitanos pour rejoindre le leader APM Metz",
-      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQRUxTSDJlcVh2MEJoamVBUkhwZUd0MllGLU1iem5MVVlTbTB5ZlRPcTllX1lxVV9oVm10cFNQUmpEQ2NzOVYzYkdTemc0LWFQZ1VNUlZWVGJwQjRLSHpCbmN0UjYtTWstN3pHeUsyV3JCM3Jrakt5czNRbFFsLXRUTUdHeWpocUN5S0I5Y01IbHpxZkhaRWpvS0xHMHh2OUl4UUhIT1g4LW05dWJ4MW5MdHBSdXktTkNRTzVfSFlDcGFmWGJRbzV2TF9EOER2U1ZMc0kyYXlJaTNuUlFEcm9iT3VaNDF1eHNrMDQ0?oc=5",
-      "source": "Le Republicain Lorrain",
-      "date": "2026-12-24T10:00:42+00:00",
-      "country": "FR",
-      "mentions": 1,
-      "score": 59.3
-    },
-    {
-      "title": "El 11 ideal de los argentinos que quedan libres después de fin de año :: Olé - ole.com.ar",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNMFloR2d0dEs0aFBtRWxJcVV2WkhsUFUybldxazkzZkU3Y1RJdFNLX01zY0tKTHhqTi0zaVpLU0U0SW01UjJMMnBtc3Vid1lOWjVHWXJCMW8wTVl1NDFEYTdoTkN3VDl3RlVwLWJfaC13WGx0RjBoQjlxMThpYjQtMm5wWkhVVnpPU3lNc2ZXZ2t0YThMeW9UTmE3WjZ5Qk1yTHEyc2k5OG1SNTgxdERv?oc=5",
-      "source": "Olé",
-      "date": "2026-12-24T10:00:34+00:00",
-      "country": "AR",
-      "mentions": 1,
-      "score": 59.3
-    },
-    {
-      "title": "Notre Dame Football Playoff Christmas Wish List",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNRzc2MW9veG1TeThaSm1fWnEyV2gzZ1dlVUg3Vm9YVWFsVHlnWE9iUWVIbG1QM2JaNkh0ZTNodTIxb3I5cy1DVHYtWWNxRi1wQm1QcG1WVTB2cUk1QXRsbW1kMUQ4Z2xldVZxVlJfeElnZUdCWDZ4NkRLd1NVdEpxYWhtcTVLdUFZWFJCeHVLdlhnelRYT19tYTJZUC13S2RSY1I1dGJn?oc=5",
-      "source": "Yahoo Sports",
-      "date": "2026-12-24T10:00:34+00:00",
+      "title": "Cannon Montgomery appointed as Lion Football Offensive Coordinator/Quarterbacks Coach",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPTGNEZS1BQ0VlM3haYTJGMXk2b2dEWWhYTnJxaHpXVS1FNm5YT0FGVHhyZUx2cEhfbXFjT1hsRXFYUE1MRU16MzY5VWJ6cnJ6R2lxdG42WVFscVdjanZmY1NSR3VUX1F3TkhDSERqZ2xGZk55R2JJZndrd2NWNnR4U2o5YmxYdC05WmhfYjNzeDJPOGdBcm1BcERhendfMEI1YVFDa0phOFpIUXRsVjZsc0hTc2VaVmFFZzAwX1FuaUdfazBXQmlONHdpWGs?oc=5",
+      "source": "East Texas A&M University Athletics",
+      "date": "2026-12-24T18:16:01+00:00",
       "country": "ZA",
       "mentions": 1,
       "score": 59.3
     },
     {
-      "title": "Charlton renew partnership with Westbury FM",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5RRnhLb3J1TkZKSEhCaExBakZRMU9NQkZ6ay1kS01yLXA3R2NYdjJObmM0cWtxWnkycHl0SFR2TEtoQ2R1cEhHVXowVzdKNnU2VTZPSC1aQVRxLXktRFhlZU5nZFhzMDQxc2JQbXFURDBTUnpY?oc=5",
-      "source": "Charlton Athletic Football Club",
-      "date": "2026-12-24T10:00:33+00:00",
+      "title": "Ben’s back, and he’s here to stay!",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1pSEUxQzlXMUJQUHFTbjFQZmdXZlZPcWtlUy1PUlFvTm5kTk4xS0RSNzdBRVRUOWZ3RmRpLVczWGx0VEtDRUM4Z3pGMUxjVjhEZHZrWmJCYjNNSXRITDY1c1U0ZDZBdm1OcmRsRThBXzJVU1JQSFZKWEFmQ3dTZw?oc=5",
+      "source": "Boreham Wood Football Club",
+      "date": "2026-12-24T18:15:24+00:00",
       "country": "GB",
       "mentions": 1,
-      "score": 59.3
+      "score": 59.29
     },
     {
-      "title": "Dal Fossano alla Juventus: il sogno che si realizza di Nathan Fankam Malong",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOY1l2SmN2Wk9oZ1g0SGQ0b1RRNkx1RU16TEZ0MzZjOVp0dmwzZ2I1Q2Z0QVJFNllZZjZhR3FpTXV5V1dRQXZvaGtKaWVVLW01RjNqbXZVcVhxOU1Nenp3RVB0WWhBNVFxdHIxNjFwY3lzYm9tWURlNXRFdnFiYkYwUE5ZRlNpa2hQdmYwbUZoTWc0aFlmaktCMzNxWjdPVGd6eGRjLW05ME9IMTBYUDB2YVpuRWxPM2RqNXI3cFBNcw?oc=5",
-      "source": "La Fedeltà",
-      "date": "2026-12-24T10:00:01+00:00",
+      "title": "Paulo Sousa entre os favoritos para assumir comando técnico de histórico do futebol italiano",
+      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNeWh4b2h5VVl5bV91YWFlYUR0RkU1SjcxWVpJa1VwOTFNQWZ4X0FtbzJHZW10cjlOWGZLV0tINWYtcmRheWowbW5OUnFsNEZTenc0UmNyQzZBZE10V2c1Qlo1TU56b2NRZWZmSG9LNDFTbnNrRmdiLWx4Unh3REl6REdhNnBhMFJRUEg2LTh6clF2eFgtTUMxTVJKLWhUTmcyT3dDYXpINk1sdUVmRGpVV2xUa29jUFdzRk1DOWl4X1JuUFRRNDI1YWRULUtRYTY4WE51aVJmSUFFQTZWU3JIRTUzQnVKM0Z3MzZPT0pBUE5zckNfVmNDeDJ4YU5OOUk?oc=5",
+      "source": "SIC Notícias",
+      "date": "2026-12-24T18:15:12+00:00",
+      "country": "PT",
+      "mentions": 1,
+      "score": 59.28
+    },
+    {
+      "title": "Glentoran ace is an advocate of summer football but admits Boxing Day scraps are highlights on the calendar",
+      "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPM0ltSVlwOGQ0U2dsb09La18zb3hOSFA2VEhQNHVzNXo2YjFmTFJDY2Z1aTMwRmVHclhFdHM4MkxyMFBsaldsOHlNQURuM1FXMmEwZ19wbGFPZGdrT01UUGlJUWRaTWRUdkN0VzZtQUdSUXR0M2dpLWludXNzQWZXc1Zrak1BX2ZDQ3ZXT1IybUU1VW5PNUJBM1J0emhjX1pmdVcwTTVSR2NuN2ltYUpGdjdtaXd1Y1J2amxNODZ6S0hOV095bFl4NWxwX2pkMV9vdDZXVko5VHhXYXdzMWFnVnR1dUtjSnJodHZrVDl4SXh1UFhqS3kzRzVUa0tPcjZfb0w0cjVhX05vZG1xVDhWWUNmRjBiUQ?oc=5",
+      "source": "Belfast Telegraph",
+      "date": "2026-12-24T18:15:00+00:00",
+      "country": "GB",
+      "mentions": 1,
+      "score": 59.28
+    },
+    {
+      "title": "Liverpool considering triggering permanent buy clause for Barcelona loanee",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxONU1NRUlVV285ZkU2VThwbk1zXzlrakJuOWg4eXlMRTlsclZkY01YNmdCY3RwczZSNkxYNllHdXhkZW1Mbzd1a2tZV2NFYlVtREV2bDktNTBsZmx4TmRzSlJZdWVhbXRVQmhQYkRoVGMycDdsSXRNcEtfcXY0aHVBQjhMdlZRcEhtemZ4RnRyMDFiNG9zZnVQdjZMNVhnRHhVWUdDeQ?oc=5",
+      "source": "Yahoo Sports",
+      "date": "2026-12-24T18:15:00+00:00",
+      "country": "US",
+      "mentions": 1,
+      "score": 59.28
+    },
+    {
+      "title": "Rodri reveals his main goal at Barcelona",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNcHAzN3ljRnV5cU1VbmVsTkhiaUZvSTJlY1FuVmJCWlJEN3JMMERMTzM2dlhjOHR1NTNlcGo0VldGdHFoa2Q4OUh6ZnVBbGRRYnZvYjRyTERjc3lHcThuVmZNaUZZTVJmanBKU2gxVzZzT0pLNlZCRmdKRVdnUUJXcGUzcm1WRW1weEVjb2ViVDJGTkk?oc=5",
+      "source": "Yahoo Sports",
+      "date": "2026-12-24T18:15:00+00:00",
+      "country": "AU",
+      "mentions": 1,
+      "score": 59.28
+    },
+    {
+      "title": "Treze se prepara para a Copinha São Paulo de Futebol de 2027",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQVG50bWNXOG5YUURtOTVnWDlkODRqZWxpWXpBc0Iwc2tiemxfX1VJVWpCT09zcGY2d1lNOHlRUmNQN1pDbUhXMHp0UGl1NWZTTzgzTUJtRHNtT25rQzNyWkdTZnllSWUtcDJGN0tuOGV5a3FKZUNXbWN6T3FFczZwU3lRRXViN0N0cklTQ2Nibw?oc=5",
+      "source": "SóEsporte",
+      "date": "2026-12-24T18:14:41+00:00",
+      "country": "BR",
+      "mentions": 1,
+      "score": 59.28
+    },
+    {
+      "title": "Aviso de caos: Medellín despide a cinco jugadores, entre ellos ¡sus dos arqueros!",
+      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNRldpS1ctVk9VMHdsbXVrTUNzWGFzbVBmSTZSZjhSMThQVnhGNllkUV9VYWIxS19OSTRHMzNabThLR3lRcFZjLWNqX1pRNDBvbnFQX0Z6a0E4cDBxVS1fWEltX1k1UVo2MnZ0NnRxN01MZmxnaGc4azN1eEYxaWE1TXphVUU4YWdoalhUa2V2NFJSNDUzaXFzRE9PRTJXanlQUVRyR3Frbk8yN0lkVkNJdG5HTVRobktLRVlhLWFUMVQ2QzRyemdSMk9LTmZDQ1V4WUp2aVVXY1p2a2FNYXlvbTMtT3djSU5kUklvQlpDYWRVekI1R3fSAfsBQVVfeXFMTlFKYXBQRlpLZVpxRVRvTXVSLWk3Tzd4MV9VOW9zZkx6aUVBT0tHZXEyajBfdENDOHYzMUNuamdfMFJxRzY4M0l1djc2dmtySEFoV1lQbHFuWk0yaEhpbmtsdFlWM1lUWDVlcTVIQkhaS0gwMThRX01JcGw5RTVMX1hQdlh6RFRVdXp6c05IZHBTR0lUaXB4SEJpOF9SV19PeURKWWZvUnYzcy1WTXdSUzBPMUVGQnJjbFgzbzRNR3Z5Z3QyU3pzblRORHp0ZWViUElodENFbzlPeFRvZ2NDN04tcXJ6VndrM2pWdVlGZmtTRUxBSXJ3a1hacDA?oc=5",
+      "source": "Futbolred",
+      "date": "2026-12-24T18:12:18+00:00",
+      "country": "CO",
+      "mentions": 1,
+      "score": 59.24
+    },
+    {
+      "title": "Concórdia anuncia dois reforços para a temporada",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPYzRnTFhTN2xNa3QzRHVWSVVqVWItM1RoM0ZQZWloRWt5V3FQOWJZaU9zUVZoZzJrMHcxUjNlcm1PNWxCNWlxam1uUzV6d1hCMk9SNWtkMlRUMHZmbWx0U25TQ2UxMjlrVG1OMXdwTnJ6YnpkeUdBc2o5VWhPXzVmU3RTM0FkVWQ5WVhkUHUwWmFwMTd1SFB5bFIyMEY3ZzJBbXR6eHNYMVF0MmNuaXpSZmpHcFFrLWlEbkdnaG1R0gHMAUFVX3lxTE9JamozOGFXdzJfdjltRFYtMnJEd3ozVHF4dVhhSURhUUlwRm91UENwanZHeW5mQlUzdTF1WVk0MkpFVnZpc1B1aVlybmN2NXJiNVNsM3FtSF9YMFMxQWlCVUNNWEdSYThoMk04ZUFTYWsyekN1SmwtQmNpTEVPMlVIT2dlSWpoenk5a2Y5cDZ6ZElwMFFHWTduN1hKbl9KWjBtR2hrUVZnVEFCd2MwYTJNYTlnYWdjNUtUeTNBRmxOdUtqdDhMcFc2MHNNVQ?oc=5",
+      "source": "ge",
+      "date": "2026-12-24T18:11:35+00:00",
+      "country": "BR",
+      "mentions": 1,
+      "score": 59.22
+    },
+    {
+      "title": "Edwin Cardona dejaría Atlético Nacional por sorpresivo club de la Liga BetPlay",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNb1FvMTExWG5UMmNFczN6Y1UyWDVXdFN2bTkyV2MwaVhZektIaGR4NWRMTm5hS2dKVHJVS1BjbzM1M0g4bUNBbVpxb1hRajRvS2hvSVRTNHl4M2FBNVh3Nl85bG1DTmJCZlhpUGZIdWtzNnp1YWtZVGdNMlUtX21iNHhOZVFUcHpYV2I0amhNY3FwQUJrdmJMdVd6cWVScFN3X21hQlo4Mnl1dnR6a3FZSV8wbWbSAboBQVVfeXFMT3lmNTl0VEhZbXF2ZFVBWTRaeDRHazNJUU1GcmdFQmJDb0JEMWV4OUp0LS01VDBhaUcxX1N5bEVyNTM2XzlHTzFMN3djdFE1OXJPakRNMVhWWkEyNF9CUGd4dUxSUEtSMmRSNnVQWXh3czE3Wk44ZFFrS2N2N0ZWSGZwODN4Vzd0YlN6X3NCZzhPeXJKX3RKY25MZjBZX0xmdjVEQ1ZGa0p0SHRUaHZPRVk5VmV0ZTkyanJ3?oc=5",
+      "source": "Bolavip",
+      "date": "2026-12-24T18:08:38+00:00",
+      "country": "CO",
+      "mentions": 1,
+      "score": 59.18
+    },
+    {
+      "title": "Calciomercato Milan, chi può arrivare a gennaio 2027: obiettivi e priorità | DAZN News Italia",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPUGtidkJCU1JtWHpoektkdG5ZOEpqT3RjaXpjYXBISDUyR3Q2VVFNd2I5NlBhbTV2VnZvRG5hb3JBZHBJa3k0eVpJcTRpSXZ4OERVLXpCRm13WFdTYnhLaWJNNWdpUURYYU5ZNHNmY0lXc1h5NnRFVFhBQUVfaGdtS0JxY3ZNY2JENV9VYWJ5LUl0Z2JmSE1Zc1dBWXNMUDRsclhsa2k5OERvajBMRlFCbUVJSms1bHYzWlhuS3hLT3dVa19Xb0RoZUc4c1pfMU1PcTVJRkhRMHRuTUlX?oc=5",
+      "source": "DAZN",
+      "date": "2026-12-24T18:08:00+00:00",
       "country": "IT",
       "mentions": 1,
-      "score": 59.29
+      "score": 59.16
     },
     {
-      "title": "¿Por qué no hay fútbol navideño en España?",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNUi1UOS1pRnZ4SWtpTXdqd0FJbW9FNUZFci1UQ3VvMTR2RDUwd2l3bnMzZVU0X1V3YWdYVDRZcE1IbUs5dGZpZktvY0dxQ0k0S3F2WTMtVHByV1BNOHlDbDdxZ19JelVUeGtkX3hCSWlpNmR4Nkp3bkhBMW5YNl9sdVRjcENMVm1FZ21PLVo4WF9oT2ptTXZIb2FR0gGuAUFVX3lxTE50UGZRc1JpazAwb0dQZGoyekx1SlZaQ3RqQVlIQzUzbmtNYXMtczJPUzVVRkMxdWJ5c2Nka0ZBdmpHLTdoQ1Z1eXgwOVJPd1ctNUxTZmJMYW5FOTFHTzBqZVU0MXFIeHVOcmI1elVHUXc2dk9FYUIwOHZkbVJzWWNweVBibzdYQ3BicGo3X0RlYjJ2S2cwZ2xEMVctOFp6T2hOa3J2bzVMT01qWmRfQQ?oc=5",
-      "source": "Cadena SER",
-      "date": "2026-12-24T10:00:00+00:00",
-      "country": "ES",
+      "title": "Vê Real Madrid x Levante em Direto Online | DAZN PT",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQU1JScVB5U1RndUVXcWUzaUQzTXY2UWphOURzV3VaV3didFZENFZELUZoSXY1QmV3OUtZZWRnSDUyNV9XeTNjRWVaN1dpam8xOUdxUzFqbEphbllVckhmNHp3TF8zT2haNmdpeElfRnFzUEttTjh1SFBqbXdqZXg2a0xTNHdNZ0RWT3JWYQ?oc=5",
+      "source": "DAZN",
+      "date": "2026-12-24T18:07:58+00:00",
+      "country": "PT",
       "mentions": 1,
-      "score": 59.29
+      "score": 59.16
     },
     {
-      "title": "Pino, el goleador que superó a todas las figuras de Primera y puso al Tomba en lo más alto",
-      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOd1prelplbFZocVJEM3dGMWVSSGo4bTlqRlpSSXlRaUxjcklrcU5JSzJTU3JiVDdEaE9SaHRpRmFiQ2Zqa1lFbTdGVHBvdGVvdXFNY01TeGxlcWxCM1pDODBHcWdwbC12ZVNEWFpuLTJYZ1RzT2hvN2hXdUxzRm55Sm8yLUN2ZGoxeUdYejJJV0EtSXNEUjJucjJNNWZRTVdSbEtyYlF6TW5aZm1iZU5EMGNTdk95U2VLNGFRdnJmNjFNRUI5MmV1Q1hVLUhZOUdRenBKUVhnSXFUcGY0VHlMaWZwSXhJaU05LU9V?oc=5",
-      "source": "MDZ Online",
-      "date": "2026-12-24T10:00:00+00:00",
+      "title": "2026-27 college football bowl game schedule, scores, TV channels, times",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPZ3JTZ1c5enUyMmpFYzVRZjRROEZVTURKVDRlcW9xclFSTF84cVVMVDNuc1oycmZkeG11NEN4NXVpXzdzRE9reXhFbjVrYkJhbzdmSlc1UWlxbFprOEhpelcxNU5WdnVoSXI0aHdiMkxfcWlqX2tQeVdmZkhHdi1Lbzc2b1RxOUU5WDdvc1hkTTFNc2JQNnRTNjhxbXdlQ0JQZVV4RmZYQjlpMUFoZGRWWllVdXc3TnlBSzJLMkFUVdIBxAFBVV95cUxQUW02bEdvcW14NWdNWnhMZGNreUFaTU9qaVA4a1c5bUVDUno5RGoyUUNrdXUyTGkzd0tTRGdjamIzWlpxeUhUOEVuR3ptSUxPN05lR2ZxYzUwT2hOUVVFUEhyeWF0WnVnQi1kaWg2em91bGpKUUcwb3BnbTk3Unp2Qk1QLVc1bXU0Vm5nLWpueEgzajAtZGpSWC1INDc3Uy1NRExRY2FyMFRCbUMzbGFRWGlWMzNzdFpfeEFTZmlvVHdXdE1L?oc=5",
+      "source": "NCAA.com",
+      "date": "2026-12-24T18:05:41+00:00",
+      "country": "ZA",
+      "mentions": 1,
+      "score": 59.13
+    },
+    {
+      "title": "El equipo de Bolmaro dio detalles sobre su salud luego de que sufriera una conmoción cerebral",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOSm5mM2o0UHJQVDBFT1d4eU1VUjdrblFZRWxPSHZQcHV2Y2tQVTBLNUtOdER2Y2FXd3VQQjl0YUFTN0tSVXRjT1lRd3dETnl5T2gzUmFhZ3pBUUEzdDV1dXptUVRrNkpjeVB5SnEwekRNRUhua2twNUtaa01KamIwY2hIdDhKbUE4Tk1xYlVjYlN5M1RPQzNBOTlxZU5kSVB6dVBwa1hjZnptYzh0RWpuZTJxOUloUUZMQWkzcWVNU0tzd2w2QnlRYS1XV1E1RzVpNy10ZFJQY9IB3AFBVV95cUxNTGZrS2p4YmRoUU9WQU9OVHVTWkQ3X1Z3azVFYXNoWVJlSWNHVnpTRjk0OUI1andNN213bnhfTnNtYVl1R012SEZZOGJDcVM2TnhhdGRIVEZOLWhEYjFrelctUTVtVG1UYkowbzZMZ2thVGZ0WDdSOVRLX0dIX3AtN3JOcHRnMGRhM3VJdFJ5dVFDS1dBX0R5ODNIaW1PQzAzWFJSYldkRzhrV0pOR3VuYW01LU1kS3l5dFhpd2UzbWs1T2lKczF1MW1KX0J2Z1dZbjl4WUNVSzBXVlBG?oc=5",
+      "source": "Cadena 3 Argentina",
+      "date": "2026-12-24T18:04:56+00:00",
       "country": "AR",
       "mentions": 1,
-      "score": 59.29
+      "score": 59.11
     },
     {
-      "title": "Supervisor de futebol deixa o Corinthians em meio à reformulação do departamento",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQWUthNXRuaVlxUVQwSGFsb3V2bGx0ZWhPejBUeG1obEJ6NFZ1X0hRSk5sak1XNHVzdng0VTlVWUlTbm9lakpkMU0zaWZjWUxtT1FMQlBCS2duaHNVbXNCempqRXpWcld3Y1YyQURsNVRuY3AyblFPb0VDMGhZUnUzUnNjbF9CbzBsWDJGNjRTMGxPNUxRWXZueXhoREJNT0JxU3FBNm5fS3FnWVBIZ2xoOEM2NTV6dzRNSXdwdVdGaw?oc=5",
-      "source": "LANCE!",
-      "date": "2026-12-24T10:00:00+00:00",
-      "country": "BR",
+      "title": "TCU football makes major coaching staff moves on Christmas Eve",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOVVVYSVUzbVVXdE9GcWZidEFtS3prWEpnMVdQV2c4ZUZOUDlKbEhIcUhtZzczS0Z6SDlXeW5odUE4NHV6NFZGTWxsU2lmMmduZkloSUdZd3BfdEkwbXNMMGl0WFRyU3c0VlFnRkRTZ29YeXVpLWhNRnJVcFp3Q0U5akd2NDFzbDlsMXpweGY1eVdBbGhJYWZnWVNEQXVQbEhMdHfSAaIBQVVfeXFMUEM2b0lwekdhVHFZZjJCcEFVZlltS3Vpb0ZhdjUwX0NWal9BMmR2amNuUC1ySHBLOEU5UG00NEFKSmxvdkZBWkZMTE42ZHRLNWFHVWRqY04zUjh4LTY1YmRDNWhWaVdETHROcklhVUVHbEoyLWFRR01acXliNnJraFlES3BsUVBMdG1VcngtY19ab0NVTVc2UVl1QVBsMld6aUVn?oc=5",
+      "source": "Fort Worth Star-Telegram",
+      "date": "2026-12-24T18:01:51+00:00",
+      "country": "ZA",
       "mentions": 1,
-      "score": 59.29
+      "score": 59.06
     },
     {
-      "title": "Furacão Araucária conquista o título do Sub-09 na primeira edição do Futebol 7 Brasil Kids",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNNzM1aWFTekkyOXNLNFVDcVJicDZQREsyVUhyRjcxd0xzLW54emdRb01mSzBMeTZlZlpFNFBDOHFPdFY2a2ZxLUUxNDdLRm1ZUmU5YlRLVmJaUlhOUk5oVlU5MndjLWpaOVRYZGxvcjZpelBRdENsY1B4ZVRoamNUU0R4M3F1cXlqMENocDRtWmlfYUlIVDVkRWVNby1iVkV6dkR0UDZwTFBnRld6VzEzWUQyQ1NZSTRaYk1oczhzMndpbFZfc2tNR0hwTE9penBMeFNJ?oc=5",
-      "source": "Futebol 7 Brasil",
-      "date": "2026-12-24T10:00:00+00:00",
-      "country": "BR",
+      "title": "New Era For Northern Soccer Begins With Korman Named Head Coach",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOTWdxZUpPcWVwVEJfUHZwNUZjcjVUNTVhZ2Q5V0E1SzB6bFNNRW9EQTdmQXV5aVAyM0tXUGNHX2VYR2JQOVdGMlZwUGNNbHNMZWxlYXpjNGV2d1JvckRKeU5xeUs4cFhvUW5fNHRxRl9OSF9GR2JEZ0Y1Xzg4SFdzSFRuRGYyRnY3dnAtdG9QaDllbmlNOXFR?oc=5",
+      "source": "Aberdeen Insider",
+      "date": "2026-12-24T18:00:59+00:00",
+      "country": "US",
       "mentions": 1,
-      "score": 59.29
+      "score": 59.05
+    },
+    {
+      "title": "Merry Christmas from Football Italia!",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5xcmloWEVMUnU1NDRFUTNJWjVyekRGMXNJcUF3MWwyRlplTENGd3N0ZU5mNTVabl9LelUxVVd6Z2t1SmVjR3Vjc0FSazVjTER1RFNrUkM5ZXRFZm1vYkpJcGUwa0w5NWpFVGctbUFZaWw1enpfXzYtS0hR0gF_QVVfeXFMTml6UUhxSDFSRXpMMzNrNGhmbzRLaWpmY0pvTDByY0h0ODZwVzNxQnRUNDFRMDJBRW12ZVp6bnQ1Y2MzVXI3R08yWGlFaEFHTEJWd1UzNWY0YnNoTktBTmdtY0s3aXNxWjNwdDNBU01uMXBwMElRSHU0MkR5VjVTQQ?oc=5",
+      "source": "Football Italia",
+      "date": "2026-12-24T18:00:55+00:00",
+      "country": "GB",
+      "mentions": 1,
+      "score": 59.05
+    },
+    {
+      "title": "Chivas va con todo por una joya de la Selección Mexicana para competir por el título en la Liga MX",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNNHM2cGNXUnYxMTZqUDBUWnZ4anB6RUh1NV9LX0tCczY0VVppVVJLcm5yNlZMdHFnQW54aVV1TC1reFd0RlI5dEkyeXIzVEFVVVcwTXNoeXNPSnVkZWFjcmk5TjVjejVud1RKMWZYYXVHektGc2JqV3VycFlvTWpUdk9rNlVOT0psdkZndGI5Uzh1RGJ5QnFvUjhzNU9jMTR1dFZRMHpYXzJxUk1Rc1hSUV9CcERiU0R5cEdLbU5nOHBBaXFvcjM5VTBxTmZGQ0NQdFkxaG1TU25tOU5l0gH3AUFVX3lxTE1pV01zSy1MVmtDemhYQWZDMEJHM1h6UUQtNFNPZm5ySk1oRTR5TjZDOGc0a05lb2FKd0NVVWkxaEN6Z1NoaDE1a0o5UjVnY3pxMWlKcEJnVzJtdmFOb0l2MDFDS2c0MXpxZ1R3MTBkLUp3N3BkNnVRSHp3eFo3T3Q5eWFQRnpfa3BRZHBtZUx2N05uQ3BQOHQ0U2JvNl96TmhDeVluLW5iUlBFWTRoSWFraGNPN1Y5WHdoX3FIcE5ocXpkZ1k1ckJIQzcxc2g1YzhfQlV2MzUxTFp1OWVKb29fS1c0SlljdGNWUXNEVFVxZ0gzcjd3NkE?oc=5",
+      "source": "La Razón de México",
+      "date": "2026-12-24T18:00:00+00:00",
+      "country": "MX",
+      "mentions": 1,
+      "score": 59.03
+    },
+    {
+      "title": "Manchester United can look to rivals Forest for a sane recruitment strategy",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPaWViNGoyeG1DbFptWkt2a1RqS0J6QmRtSEY3MXZYay1aQjl5ZVJmRFpJSGFYVFh5akJXR2dXMFFTRWxWVVZmSVViTHBwMmp6ajdpZ2xDV0d4enhUNlZnaGlpalAtdGlha05VSUxuTU12ZnZRQ0lFNHNuamN6Z3dmYVk0R0JhY1c1UjRCeENKNVpiNVlHaFcweW1TWHlBVWFWV0N1Y0p1V0ZicHRUc3cxNlhiVnl0em01X3g4RQ?oc=5",
+      "source": "The Guardian",
+      "date": "2026-12-24T18:00:00+00:00",
+      "country": "GB",
+      "mentions": 1,
+      "score": 59.03
     }
   ]
 }
