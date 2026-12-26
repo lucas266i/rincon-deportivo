@@ -1,6 +1,39 @@
 {
  "rows": [
   [
+   "2026-12-25",
+   "Cheyenne Dunkley",
+   "Solihull Moors",
+   "Chesterfield",
+   "End of loan",
+   "",
+   "Inglaterra",
+   "",
+   ""
+  ],
+  [
+   "2026-12-25",
+   "Carter Pinnington",
+   "Solihull Moors",
+   "West Bromwich Albion Academy",
+   "End of loan",
+   "",
+   "Inglaterra",
+   "",
+   ""
+  ],
+  [
+   "2026-12-23",
+   "Nikola Petkovic",
+   "Charlotte FC",
+   "Seattle Sounders FC",
+   "Free Agent",
+   "",
+   "",
+   "",
+   ""
+  ],
+  [
    "2026-12-22",
    "Noah Allen",
    "Inter Miami CF",
@@ -24,6 +57,17 @@
   ],
   [
    "2026-12-22",
+   "Malachi Jones",
+   "New York City FC",
+   "Nashville SC",
+   "Transfer",
+   "",
+   "",
+   "",
+   "€ 0.375 M Transfer"
+  ],
+  [
+   "2026-12-22",
    "Houssou Landru",
    "Charleston Battery",
    "Athletic Club Boise",
@@ -43,17 +87,6 @@
    "",
    "",
    ""
-  ],
-  [
-   "2026-12-22",
-   "Malachi Jones",
-   "New York City FC",
-   "Nashville SC",
-   "Transfer",
-   "",
-   "",
-   "",
-   "€ 0.375 M Transfer"
   ],
   [
    "2026-12-22",
@@ -101,6 +134,17 @@
   ],
   [
    "2026-12-20",
+   "Yahav Gurfinkel",
+   "Without Club",
+   "Beitar Jerusalem",
+   "Transfer",
+   "",
+   "",
+   "",
+   ""
+  ],
+  [
+   "2026-12-20",
    "Cody Baker",
    "Seattle Sounders FC",
    "New England Revolution",
@@ -116,17 +160,6 @@
    "Maccabi Petach Tikva",
    "Dalian K'un City",
    "Free Agent",
-   "",
-   "",
-   "",
-   ""
-  ],
-  [
-   "2026-12-20",
-   "Yahav Gurfinkel",
-   "Without Club",
-   "Beitar Jerusalem",
-   "Transfer",
    "",
    "",
    "",
@@ -211,10 +244,10 @@
   ],
   [
    "2026-12-17",
-   "Michele Marano",
-   "Without Club",
-   "Trento",
-   "Transfer",
+   "Manuel Pisano",
+   "ASD Imperia",
+   "SCD Ligorna",
+   "Free Agent",
    "",
    "",
    "",
@@ -222,10 +255,10 @@
   ],
   [
    "2026-12-17",
-   "Manuel Pisano",
-   "ASD Imperia",
-   "SCD Ligorna",
-   "Free Agent",
+   "Michele Marano",
+   "Without Club",
+   "Trento",
+   "Transfer",
    "",
    "",
    "",
@@ -398,9 +431,9 @@
   ],
   [
    "2026-12-09",
-   "Millar Matthews-Lewis",
-   "AFC Fylde",
-   "Burton",
+   "Sam Lavelle",
+   "Hartlepool",
+   "Grimsby",
    "End of loan",
    "",
    "Inglaterra",
@@ -409,9 +442,9 @@
   ],
   [
    "2026-12-09",
-   "Sam Lavelle",
-   "Hartlepool",
-   "Grimsby",
+   "Millar Matthews-Lewis",
+   "AFC Fylde",
+   "Burton",
    "End of loan",
    "",
    "Inglaterra",
@@ -515,39 +548,6 @@
    "",
    "",
    "Italia",
-   ""
-  ],
-  [
-   "2026-12-06",
-   "Heui-Kyun Lee",
-   "Ulsan HD FC",
-   "Gimcheon Sangmu",
-   "Loan",
-   "",
-   "Corea del Sur",
-   "Corea del Sur",
-   ""
-  ],
-  [
-   "2026-12-05",
-   "Luke Hutchinson",
-   "Harrogate Town",
-   "Bolton",
-   "End of loan",
-   "",
-   "Inglaterra",
-   "Inglaterra",
-   ""
-  ],
-  [
-   "2026-12-05",
-   "Isaac England",
-   "AFC Telford United",
-   "Shrewsbury",
-   "End of loan",
-   "",
-   "Inglaterra",
-   "Inglaterra",
    ""
   ]
  ]
