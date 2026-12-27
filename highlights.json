@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T13:29:34.986478+00:00",
+  "updated": "2026-12-27T19:51:12.248691+00:00",
   "leagues": {
     "Premier League": [
       {
@@ -62,6 +62,11 @@
     ],
     "Serie A": [
       {
+        "id": "vDR4GxfGd4A",
+        "title": "EVERY GOAL Scored By LAZIO So Far This Season | Serie A 2026/27",
+        "published": "2026-12-27T14:00:10+00:00"
+      },
+      {
         "id": "N_7N44fYIk8",
         "title": "EVERY GOAL Scored By Marcus Thuram So Far This Season | Serie A 2026/27",
         "published": "2026-12-26T14:00:23+00:00"
@@ -95,11 +100,6 @@
         "id": "k1UWnh_oU_E",
         "title": "La Lazio É Supercampione! | INTER-LAZIO | HIGHLIGHTS | EA SPORTS FC SUPERCUP 2026/27",
         "published": "2026-12-23T07:36:16+00:00"
-      },
-      {
-        "id": "y-M5ZV1b3ec",
-        "title": "Lazio End Trophy Drought! | INTER-LAZIO | HIGHLIGHTS | EA SPORTS FC SUPERCUP 2026/27",
-        "published": "2026-12-22T23:07:33+00:00"
       }
     ],
     "Bundesliga": [
