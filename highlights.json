@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T17:42:48.975643+00:00",
+  "updated": "2026-12-27T13:29:34.986478+00:00",
   "leagues": {
     "Premier League": [
       {
@@ -19,6 +19,16 @@
       }
     ],
     "LaLiga": [
+      {
+        "id": "ekt7I28J2iw",
+        "title": "The best saves of the season so far 🧤🔥 #LALIGAAmerica  #laligaeasports #laligahighlights",
+        "published": "2026-12-27T05:00:25+00:00"
+      },
+      {
+        "id": "jgV1WDgZWDo",
+        "title": "The best goals of the season so far ⚽🔥#laligaamerica #laligaeasports #laligahighlights",
+        "published": "2026-12-26T23:00:06+00:00"
+      },
       {
         "id": "4pS_giMvHoU",
         "title": "The Highlight Hattrick of MD17 by Goalitos LALIGA!",
@@ -48,16 +58,6 @@
         "id": "Y4707hCQ3as",
         "title": "RC DEPORTIVO 0 - 3 REAL MADRID | RESUMEN LALIGA EA SPORTS",
         "published": "2026-12-20T22:06:25+00:00"
-      },
-      {
-        "id": "kqgtiQ4Fnpk",
-        "title": "GETAFE CF 1 - 0 LEVANTE UD | RESUMEN LALIGA EA SPORTS",
-        "published": "2026-12-20T19:47:58+00:00"
-      },
-      {
-        "id": "0rOsyl858kw",
-        "title": "DEPORTIVO ALAVÉS 2 - 0 ELCHE CF | RESUMEN LALIGA EA SPORTS",
-        "published": "2026-12-20T19:33:26+00:00"
       }
     ],
     "Serie A": [
