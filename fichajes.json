@@ -2,6 +2,17 @@
  "rows": [
   [
    "2026-12-25",
+   "Carter Pinnington",
+   "Solihull Moors",
+   "West Bromwich Albion Academy",
+   "End of loan",
+   "",
+   "Inglaterra",
+   "",
+   ""
+  ],
+  [
+   "2026-12-25",
    "Cheyenne Dunkley",
    "Solihull Moors",
    "Chesterfield",
@@ -13,12 +24,23 @@
   ],
   [
    "2026-12-25",
-   "Carter Pinnington",
-   "Solihull Moors",
-   "West Bromwich Albion Academy",
-   "End of loan",
+   "Ollie Dewsbury",
+   "Bristol Rovers",
+   "Truro City",
+   "Loan",
    "",
    "Inglaterra",
+   "Inglaterra",
+   ""
+  ],
+  [
+   "2026-12-25",
+   "Gadafi Wahab",
+   "Kitara FC",
+   "Jamus",
+   "Transfer",
+   "",
+   "",
    "",
    ""
   ],
@@ -57,17 +79,6 @@
   ],
   [
    "2026-12-22",
-   "Malachi Jones",
-   "New York City FC",
-   "Nashville SC",
-   "Transfer",
-   "",
-   "",
-   "",
-   "€ 0.375 M Transfer"
-  ],
-  [
-   "2026-12-22",
    "Houssou Landru",
    "Charleston Battery",
    "Athletic Club Boise",
@@ -87,6 +98,17 @@
    "",
    "",
    ""
+  ],
+  [
+   "2026-12-22",
+   "Malachi Jones",
+   "New York City FC",
+   "Nashville SC",
+   "Transfer",
+   "",
+   "",
+   "",
+   "€ 0.375 M Transfer"
   ],
   [
    "2026-12-22",
@@ -134,17 +156,6 @@
   ],
   [
    "2026-12-20",
-   "Yahav Gurfinkel",
-   "Without Club",
-   "Beitar Jerusalem",
-   "Transfer",
-   "",
-   "",
-   "",
-   ""
-  ],
-  [
-   "2026-12-20",
    "Cody Baker",
    "Seattle Sounders FC",
    "New England Revolution",
@@ -160,6 +171,17 @@
    "Maccabi Petach Tikva",
    "Dalian K'un City",
    "Free Agent",
+   "",
+   "",
+   "",
+   ""
+  ],
+  [
+   "2026-12-20",
+   "Yahav Gurfinkel",
+   "Without Club",
+   "Beitar Jerusalem",
+   "Transfer",
    "",
    "",
    "",
@@ -244,10 +266,10 @@
   ],
   [
    "2026-12-17",
-   "Manuel Pisano",
-   "ASD Imperia",
-   "SCD Ligorna",
-   "Free Agent",
+   "Michele Marano",
+   "Without Club",
+   "Trento",
+   "Transfer",
    "",
    "",
    "",
@@ -255,10 +277,10 @@
   ],
   [
    "2026-12-17",
-   "Michele Marano",
-   "Without Club",
-   "Trento",
-   "Transfer",
+   "Manuel Pisano",
+   "ASD Imperia",
+   "SCD Ligorna",
+   "Free Agent",
    "",
    "",
    "",
@@ -431,9 +453,9 @@
   ],
   [
    "2026-12-09",
-   "Sam Lavelle",
-   "Hartlepool",
-   "Grimsby",
+   "Millar Matthews-Lewis",
+   "AFC Fylde",
+   "Burton",
    "End of loan",
    "",
    "Inglaterra",
@@ -442,9 +464,9 @@
   ],
   [
    "2026-12-09",
-   "Millar Matthews-Lewis",
-   "AFC Fylde",
-   "Burton",
+   "Sam Lavelle",
+   "Hartlepool",
+   "Grimsby",
    "End of loan",
    "",
    "Inglaterra",
@@ -526,28 +548,6 @@
    "",
    "Bélgica",
    "Bélgica",
-   ""
-  ],
-  [
-   "2026-12-06",
-   "Nicolas Firmino",
-   "Lexington SC",
-   "Colorado Springs Switchbacks FC",
-   "Free Agent",
-   "",
-   "Estados Unidos",
-   "Estados Unidos",
-   ""
-  ],
-  [
-   "2026-12-06",
-   "Federico Vazquez",
-   "Without Club",
-   "Virtus Francavilla",
-   "Transfer",
-   "",
-   "",
-   "Italia",
    ""
   ]
  ]
