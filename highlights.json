@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T01:16:08.075712+00:00",
+  "updated": "2026-12-28T22:35:32.502495+00:00",
   "leagues": {
     "Premier League": [
       {
@@ -67,6 +67,11 @@
     ],
     "Serie A": [
       {
+        "id": "GOfdqT4wac4",
+        "title": "EVERY GOAL Scored By Pio Esposito So Far This Season | Serie A 2026/27",
+        "published": "2026-12-28T15:00:04+00:00"
+      },
+      {
         "id": "vDR4GxfGd4A",
         "title": "EVERY GOAL Scored By LAZIO So Far This Season | Serie A 2026/27",
         "published": "2026-12-27T14:00:10+00:00"
@@ -100,11 +105,6 @@
         "id": "eP_cHSqdVU0",
         "title": "INTER-LAZIO 1-2 | EXTENDED HIGHLIGHTS | EA SPORTS FC SUPERCUP 2026/27",
         "published": "2026-12-23T16:00:11+00:00"
-      },
-      {
-        "id": "k1UWnh_oU_E",
-        "title": "La Lazio É Supercampione! | INTER-LAZIO | HIGHLIGHTS | EA SPORTS FC SUPERCUP 2026/27",
-        "published": "2026-12-23T07:36:16+00:00"
       }
     ],
     "Bundesliga": [
