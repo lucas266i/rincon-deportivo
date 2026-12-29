@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T22:35:32.502495+00:00",
+  "updated": "2026-12-29T17:21:37.053059+00:00",
   "leagues": {
     "Premier League": [
       {
@@ -24,6 +24,11 @@
       }
     ],
     "LaLiga": [
+      {
+        "id": "xmng8GaFGNU",
+        "title": "TODOS los GOLES del FC BARCELONA en 2026 en LALIGA",
+        "published": "2026-12-29T17:00:09+00:00"
+      },
       {
         "id": "ekt7I28J2iw",
         "title": "The best saves of the season so far 🧤🔥 #LALIGAAmerica  #laligaeasports #laligahighlights",
@@ -58,11 +63,6 @@
         "id": "k3wn3ls1-UQ",
         "title": "RC DEPORTIVO 0 - 3 REAL MADRID | RESUMEN LALIGA EA SPORTS",
         "published": "2026-12-20T23:00:05+00:00"
-      },
-      {
-        "id": "Y4707hCQ3as",
-        "title": "RC DEPORTIVO 0 - 3 REAL MADRID | RESUMEN LALIGA EA SPORTS",
-        "published": "2026-12-20T22:06:25+00:00"
       }
     ],
     "Serie A": [
@@ -109,6 +109,11 @@
     ],
     "Bundesliga": [
       {
+        "id": "Q-Fbm23a1Mo",
+        "title": "All goals and assists of Antonio Nusa in this 26/27 season so far 😮‍💨",
+        "published": "2026-12-29T11:00:19+00:00"
+      },
+      {
         "id": "qR4RD_9RRCs",
         "title": "No Christmas Gifts From Hoffenheim! | UNION BERLIN - HOFFENHEIM | Highlights | MD 14 – Bundesliga",
         "published": "2026-12-20T23:00:40+00:00"
@@ -142,11 +147,6 @@
         "id": "OA_c_rJB9ls",
         "title": "LAST MINUTE-Decision in Derby! | SC FREIBURG - VFB STUTTGART | Highlights | Matchday 14 – Bundesliga",
         "published": "2026-12-20T23:00:05+00:00"
-      },
-      {
-        "id": "LHSg2egUcxo",
-        "title": "Instant Reply! | SV ELVERSBERG - HAMBURGER SV | Highlights | Matchday 14 – Bundesliga 2026/27",
-        "published": "2026-12-20T23:00:04+00:00"
       }
     ],
     "Ligue 1": [
