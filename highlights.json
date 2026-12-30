@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T17:21:37.053059+00:00",
+  "updated": "2026-12-30T17:05:21.913051+00:00",
   "leagues": {
     "Premier League": [
       {
@@ -24,6 +24,11 @@
       }
     ],
     "LaLiga": [
+      {
+        "id": "xiMAfzXrS5k",
+        "title": "TODOS los GOLES del REAL MADRID en 2026 en LALIGA",
+        "published": "2026-12-30T11:00:04+00:00"
+      },
       {
         "id": "xmng8GaFGNU",
         "title": "TODOS los GOLES del FC BARCELONA en 2026 en LALIGA",
@@ -58,14 +63,14 @@
         "id": "FmAEostCPEQ",
         "title": "CELTA 0 - 2 ATLÉTICO DE MADRID | RESUMEN LALIGA EA SPORTS",
         "published": "2026-12-20T23:00:36+00:00"
-      },
-      {
-        "id": "k3wn3ls1-UQ",
-        "title": "RC DEPORTIVO 0 - 3 REAL MADRID | RESUMEN LALIGA EA SPORTS",
-        "published": "2026-12-20T23:00:05+00:00"
       }
     ],
     "Serie A": [
+      {
+        "id": "lDc_u95uh48",
+        "title": "EVERY GOAL & ASSIST By Adrien Rabiot This Season | Serie A 2026/27",
+        "published": "2026-12-29T13:00:11+00:00"
+      },
       {
         "id": "GOfdqT4wac4",
         "title": "EVERY GOAL Scored By Pio Esposito So Far This Season | Serie A 2026/27",
@@ -100,11 +105,6 @@
         "id": "HPaZuGmNyzw",
         "title": "MAXI SINTESI INTER-LAZIO 1-2 | EXTENDED HIGHLIGHTS | EA SPORTS FC SUPERCUP 2026/27",
         "published": "2026-12-23T16:00:27+00:00"
-      },
-      {
-        "id": "eP_cHSqdVU0",
-        "title": "INTER-LAZIO 1-2 | EXTENDED HIGHLIGHTS | EA SPORTS FC SUPERCUP 2026/27",
-        "published": "2026-12-23T16:00:11+00:00"
       }
     ],
     "Bundesliga": [
