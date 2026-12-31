@@ -1,7 +1,12 @@
 {
-  "updated": "2026-12-30T23:41:50.003309+00:00",
+  "updated": "2026-12-31T17:17:05.216824+00:00",
   "leagues": {
     "Premier League": [
+      {
+        "id": "Czmqy_hln3M",
+        "title": "EVERY Goal from Matchweek 18 | 2026/27 Premier League Highlights",
+        "published": "2026-12-31T01:17:30+00:00"
+      },
       {
         "id": "q2NAxZXM52w",
         "title": "EVERY Goal from Matchweek 17 | 2026/27 Premier League Highlights",
@@ -67,6 +72,11 @@
     ],
     "Serie A": [
       {
+        "id": "WZ3wlp1z_ok",
+        "title": "EVERY GOAL Scored By COMO So Far This Season | Serie A 2026/27",
+        "published": "2026-12-31T14:00:35+00:00"
+      },
+      {
         "id": "I9OlvWlY7P8",
         "title": "EVERY GOAL Scored By MILAN So Far This Season | Serie A 2026/27",
         "published": "2026-12-29T13:00:35+00:00"
@@ -100,14 +110,14 @@
         "id": "hK9QOjSHU-M",
         "title": "EVERY GOAL Scored By Gustavo Varela So Far This Season | Serie A 2026/27",
         "published": "2026-12-24T07:35:03+00:00"
-      },
-      {
-        "id": "rZpKslcuZUI",
-        "title": "5-STAR PERFORMANCE ⭐ | INTER-LAZIO CINEMATIC HIGHLIGHTS | EA SPORTS FC Supercup 2026/27",
-        "published": "2026-12-24T07:32:53+00:00"
       }
     ],
     "Bundesliga": [
+      {
+        "id": "yecV3bxC6wc",
+        "title": "Bundesliga players reveal their personal highlights of 2026 🙌",
+        "published": "2026-12-31T11:00:39+00:00"
+      },
       {
         "id": "Q-Fbm23a1Mo",
         "title": "All goals and assists of Antonio Nusa in this 26/27 season so far 😮‍💨",
@@ -142,14 +152,20 @@
         "id": "meaj6KWearc",
         "title": "ALL HIGHLIGHTS | BUNDESLIGA | MATCHDAY 14",
         "published": "2026-12-20T23:00:13+00:00"
-      },
-      {
-        "id": "OA_c_rJB9ls",
-        "title": "LAST MINUTE-Decision in Derby! | SC FREIBURG - VFB STUTTGART | Highlights | Matchday 14 – Bundesliga",
-        "published": "2026-12-20T23:00:05+00:00"
       }
     ],
     "Ligue 1": [
+      {
+        "id": "v_1e7FaaVM4",
+        "title": "TOUS les BUTS du mois de DÉCEMBRE | Ligue 1 Mcdonald's saison 26/27",
+        "published": "2026-12-31T09:00:21+00:00"
+      },
+      {
+        "id": "IgGRny6jQNQ",
+        "title": "Todos los resúmenes · Jornada 14",
+        "published": "2026-12-14",
+        "externalOnly": true
+      },
       {
         "id": "4PriN7AocXk",
         "title": "PSG – Paris FC · beIN SPORTS",
@@ -159,12 +175,6 @@
         "id": "rGB9-EadeCE",
         "title": "PSG – Paris FC · resumen corto de beIN SPORTS",
         "published": "2026-12-12"
-      },
-      {
-        "id": "IgGRny6jQNQ",
-        "title": "Todos los resúmenes · Jornada 14",
-        "published": "2026-12-14",
-        "externalOnly": true
       }
     ]
   }
