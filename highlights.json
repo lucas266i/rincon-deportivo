@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T17:31:15.698558+00:00",
+  "updated": "2027-01-02T16:22:19.851408+00:00",
   "leagues": {
     "Premier League": [
       {
@@ -29,6 +29,11 @@
       }
     ],
     "LaLiga": [
+      {
+        "id": "ShkDJshylGk",
+        "title": "RAYO VALLECANO 1 - 2 ATLÉTICO DE MADRID | RESUMEN LALIGA EA SPORTS",
+        "published": "2027-01-02T15:08:44+00:00"
+      },
       {
         "id": "fC0QxNXc05s",
         "title": "CELTA 4-1 RC DEPORTIVO 2016/17 | Resumen ampliado",
@@ -63,14 +68,19 @@
         "id": "wlUWVkHApts",
         "title": "TODOS LOS GOLES de la JORNADA 17 | LALIGA EA SPORTS 2026/27",
         "published": "2026-12-22T11:00:31+00:00"
-      },
-      {
-        "id": "4Xh2J4SzQk8",
-        "title": "ATHLETIC CLUB 2 - 1 REAL BETIS | RESUMEN LALIGA EA SPORTS",
-        "published": "2026-12-21T22:13:39+00:00"
       }
     ],
     "Serie A": [
+      {
+        "id": "xYyK_HAqFxE",
+        "title": "Doppietta di Sugamele all’Esordio! | CAGLIARI-GENOA | HIGHLIGHTS | SERIE A ENILIVE 2026/27",
+        "published": "2027-01-02T14:14:29+00:00"
+      },
+      {
+        "id": "nbdGSHQ2aKI",
+        "title": "Sugamele at the Double on Debut! | CAGLIARI-GENOA | HIGHLIGHTS | Serie A 2026/27",
+        "published": "2027-01-02T14:10:21+00:00"
+      },
       {
         "id": "-BMTjK1KAtM",
         "title": "EVERY GOAL & ASSIST By Nico Paz This Season | Serie A 2026/27",
@@ -100,16 +110,6 @@
         "id": "vDR4GxfGd4A",
         "title": "EVERY GOAL Scored By LAZIO So Far This Season | Serie A 2026/27",
         "published": "2026-12-27T14:00:10+00:00"
-      },
-      {
-        "id": "N_7N44fYIk8",
-        "title": "EVERY GOAL Scored By Marcus Thuram So Far This Season | Serie A 2026/27",
-        "published": "2026-12-26T14:00:23+00:00"
-      },
-      {
-        "id": "VMvLkZup99s",
-        "title": "EVERY GOAL Scored By ROMA So Far This Season | Serie A 2026/27",
-        "published": "2026-12-25T15:00:31+00:00"
       }
     ],
     "Bundesliga": [
