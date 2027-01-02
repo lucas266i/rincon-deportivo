@@ -1,0 +1,30 @@
+name: Control diario de periodistas
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 18 * * *'
+  push:
+    paths: ['.github/workflows/periodistas.yml', 'scripts/periodistas.py']
+permissions:
+  contents: read
+jobs:
+  control:
+    if: github.event.repository.private == false
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Revisar catálogo y candidatos
+        run: |
+          python3 - <<'PY'
+          import json, pathlib, re
+          html = pathlib.Path("index.html").read_text()
+          data = json.JSONDecoder().raw_decode(html.split("const journalists=")[1])[0]
+          assert data
+          ids = [j["links"].get("X / Twitter") for j in data]
+          users = [re.split("[?#]", u)[0].rstrip("/").split("/")[-1].lower() for u in ids if u]
+          print(f"Registros: {len(data)}. Sin X: {ids.count(None)}. Usuarios repetidos: {len(users)-len(set(users))}")
+          PY
+          if test -f scripts/periodistas.py; then python3 scripts/periodistas.py; fi
